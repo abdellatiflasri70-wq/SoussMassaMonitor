@@ -27067,5 +27067,89 @@
     "title": "الناخبون الإسبان يتوجهون إلى صناديق الاقتراع للتصويت في انتخابات تشريعية مبكرة",
     "status": "excluded",
     "checked_at": "2026-11-29T20:36:59.030443+00:00"
+  },
+  "https://www.chtoukapress.com/308999.html": {
+    "source_id": "chtoukapress",
+    "source_name": "اشتوكة بريس",
+    "title": "الحزب الشعبي يفوز بالانتخابات الإسبانية",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
+  },
+  "https://barlamane.com/%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d8%b4%d9%87%d8%af%d8%aa-%d9%86%d8%b3%d8%a8%d8%a9-%d8%a7%d9%82%d8%aa%d8%b1%d8%a7": {
+    "source_id": "barlamane",
+    "source_name": "برلمان",
+    "title": "الانتخابات الإسبانية شهدت نسبة اقتراع بلغت أكثر من 78 في المائة - برلمان.كوم",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
+  },
+  "https://ar.le360.ma/politique/4IXWFVRXQZELFOZ6PPDBRMTGJA": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "بعد إدانة الدرهم بالسجن النافذ.. الأغلبية مهددة بفقدان أول مقعد برلماني",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
+  },
+  "https://fr.le360.ma/politique/espagne-feijoo-et-abascal-au-pouvoir-quel-avenir-pour-les-relations-avec-le-maroc_D7LFTP43YNFQPNQXVFQVPE3WIM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Espagne: Feijóo et Abascal au pouvoir, quel avenir pour les relations avec le Maroc?",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209146/espagne-jusqu-ou-peut-il-peser-politique.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Espagne : jusqu’où Vox peut-il peser sur la politique marocaine de Feijóo ?",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209130/espagne-droite-tete-elections-apres.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Espagne : La droite en tête des élections après une campagne ciblant le Maroc",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
+  },
+  "https://al3omk.com/1215383.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "انطلاقا من سد أكدز .. 30 مليون درهم لمواجهة العطش بـ12 جماعة ترابية بزاكورة",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
+  },
+  "https://al3omk.com/1215380.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "منظمة حقوقية تستنكر استمرار العزلة بدوار إغيل نكران وتطالب بتدخل عامل إقليم طاطا",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
+  },
+  "https://al3omk.com/1215328.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "اليمين يقترب من إنهاء حكم سانشيز.. الشعبي وفوكس يحصدان 185 مقعدا في انتخابات إسبانيا",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
+  },
+  "https://www.assahifa.com/%d8%a7%d9%84%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d8%b4%d8%b9%d8%a8%d9%8a-%d8%a8%d9%82%d9%8a%d8%a7%d8%af%d8%a9-%d8%a3%d9%84%d8%a8%d9%8a%d8%b1%d8%aa%d9%88-%d9%81%d9%8a%d8%ae%d9%88-%d9%8a%d8%aa%d8%b5%d8%af": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "الحزب الشعبي بقيادة ألبيرتو فيخو يتصدر نتائج الانتخابات العامة الإسبانية.. وسانشيز يهنئه هاتفيا",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
+  },
+  "https://www.assahifa.com/%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b4%d8%b1%d9%8a%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d9%80pp": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "الانتخابات التشريعية الإسبانية.. الـPPيتصدر وحزب سانشيز ثانيا وفوكس أكبر الحاصدين لمقاعد جديدة",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
+  },
+  "https://thepress.ma/%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d8%b3%d8%ac%d9%91%d9%84-%d9%85%d8%b4%d8%a7%d8%b1%d9%83%d8%a9-%d9%82%d9%8a%d8%a7%d8%b3%d9%8a%d8%a9": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "انتخابات إسبانيا تسجّل مشاركة قياسية بـ45.75% عند الثانية ظهراً",
+    "status": "excluded",
+    "checked_at": "2026-11-30T08:32:20.312189+00:00"
   }
 }
