@@ -1,5 +1,387 @@
 [
   {
+    "id": "d9eb179e91b73911",
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مجلس المستشارين يعقد الخميس والجمعة المقبلين جلسات مخصصة للدراسة التصويت على مشروع قانون المالية لسنة 2027 - أكادير انفو - Agadir info",
+    "url": "https://agadirinfo.ma/136453.html",
+    "author": "اكادير انفو",
+    "published_at": "2026-11-30",
+    "first_seen_at": "2026-12-01T02:18:46.932122+00:00",
+    "last_checked_at": "2026-12-01T02:18:46.932122+00:00",
+    "language": "ar",
+    "excerpt": "خبار بلاديمجلس المستشارين يعقد الخميس والجمعة المقبلين جلسات مخصصة للدراسة التصويت على مشروع قانون المالية لسنة 2027 يعقد مجلس المستشارين، يومي الخميس والجمعة المقبلين، جلسات",
+    "word_count": 156,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "التصويت"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "مشروع قانون"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "بلاغ"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 4,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: الانتخابات والاقتراع, السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_d9eb179e91b7",
+    "stance_analyzed_at": "2026-12-01T02:18:46.932122+00:00"
+  },
+  {
+    "id": "bf8fe3c8bf5c69d3",
+    "source_id": "alyaoum24",
+    "source_name": "اليوم24",
+    "title": "نبيل اليزيدي في «المايك مفتوح».. قانون المحاماة والحكومة ومستقبل الحركة الشعبية وقيادتها – اليوم 24",
+    "url": "https://alyaoum24.com/videos/%D9%86%D8%A8%D9%8A%D9%84-%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%AF%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%A7%D9%8A%D9%83-%D9%85%D9%81%D8%AA%D9%88%D8%AD-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7",
+    "author": "Alyaoum",
+    "published_at": "2026-11-30",
+    "first_seen_at": "2026-12-01T02:18:46.932122+00:00",
+    "last_checked_at": "2026-12-01T02:18:46.932122+00:00",
+    "language": "ar",
+    "excerpt": "شريط الأخبار « جحيم العابرين »… رواية أسامة المسلم تتحول إلى فيلم سينمائي يصل إلى القاعات المغربية مصرع فتاة قاصر إثر سقوطها من الطابق الرابع",
+    "word_count": 116,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "MP",
+          "name": "الحركة الشعبية"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: الحركة الشعبية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "MP",
+        "target_type": "party",
+        "target_name": "الحركة الشعبية",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_bf8fe3c8bf5c",
+    "stance_analyzed_at": "2026-12-01T02:18:46.932122+00:00"
+  },
+  {
+    "id": "199b91a91639399b",
+    "source_id": "barlamane",
+    "source_name": "برلمان",
+    "title": "أخنوش يستعد لمغادرة رئاسة جماعة أكادير.. استقالة مرتقبة تنهي مساره بالمجلس الجماعي - برلمان.كوم",
+    "url": "https://barlamane.com/%D8%A3%D8%AE%D9%86%D9%88%D8%B4-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%AC%D9%85%D8%A7%D8%B9%D8%A9-%D8%A3%D9%83%D8%A7%D8%AF%D9%8A",
+    "author": "Khalid Anbiri",
+    "published_at": "2026-11-30",
+    "first_seen_at": "2026-12-01T02:18:46.932122+00:00",
+    "last_checked_at": "2026-12-01T02:18:46.932122+00:00",
+    "language": "ar",
+    "excerpt": "علم موقع “برلمان.كوم” أن عزيز أخنوش، رئيس جماعة أكادير ورئيس الحكومة السابق، يستعد لوضع استقالته من رئاسة وعضوية مجلس جماعة أكادير، خلال الأيام القليلة المقبلة.",
+    "word_count": 165,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": [
+        {
+          "id": "person_032",
+          "name": "مصطفى بودرقة",
+          "tier": "secondary"
+        }
+      ]
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي",
+            "رئيس المجلس"
+          ]
+        },
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالة",
+            "استقالته"
+          ]
+        },
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "الاستحقاقات",
+            "استحقاقات"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "رئيس الحكومة"
+          ]
+        },
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "مرشح"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 7,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: عزيز أخنوش",
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي, الاستقالة وتغيير الانتماء, الانتخابات والاقتراع"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 1,
+        "evidence": []
+      },
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 4,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 2,
+        "evidence": []
+      },
+      {
+        "target_id": "person_032",
+        "target_type": "person",
+        "target_name": "مصطفى بودرقة",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_199b91a91639",
+    "stance_analyzed_at": "2026-12-01T02:18:46.932122+00:00"
+  },
+  {
+    "id": "ff6f950c7bfa2c1e",
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Affaires Kamal Hachoumi: visites de terrain, entre efficacité et show devant les caméras",
+    "url": "https://fr.le360.ma/politique/affaires-kamal-hachoumi-visites-de-terrain-entre-efficacite-et-show-devant-les-cameras_557RJJF42ZE3JM3FHF22B4E4ME",
+    "author": "La Rédaction",
+    "published_at": "2026-11-29",
+    "first_seen_at": "2026-12-01T02:18:46.932122+00:00",
+    "last_checked_at": "2026-12-01T02:18:46.932122+00:00",
+    "language": "fr",
+    "excerpt": "Selon le quotidien Al Ahdath Al Maghribia dans son édition du lundi 30 novembre, le débat s’est enflammé autour de la visite que le ministre",
+    "word_count": 393,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "إنزكان أيت ملول"
+      ],
+      "primary_places": [
+        "أيت ملول",
+        "إنزكان"
+      ],
+      "secondary_provinces": [
+        "اشتوكة أيت باها"
+      ],
+      "secondary_places": [
+        "ماسة"
+      ]
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "ministre"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "estime"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_ff6f950c7bfa",
+    "stance_analyzed_at": "2026-12-01T02:18:46.932122+00:00"
+  },
+  {
     "id": "6c540b969c03cc74",
     "source_id": "al3omk",
     "source_name": "العمق المغربي",
