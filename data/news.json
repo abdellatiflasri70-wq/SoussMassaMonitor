@@ -1,5 +1,905 @@
 [
   {
+    "id": "83d739a54f005b78",
+    "source_id": "agadirino",
+    "source_name": "أكاديرينو",
+    "title": "«تنميرت أخنوش».. أشنكلي يودع رئيس جماعة أكادير برسالة تقدير وامتنان - agadirino.ma",
+    "url": "https://agadirino.ma/2026/12/01/%D8%AA%D9%86%D9%85%D9%8A%D8%B1%D8%AA-%D8%A3%D8%AE%D9%86%D9%88%D8%B4-%D8%A3%D8%B4%D9%86%D9%83%D9%84%D9%8A-%D9%8A%D9%88%D8%AF%D8%B9-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D9%85%D8%A7%D8%B9%D8%A9",
+    "author": "Driss Driss",
+    "published_at": "2026-12-01",
+    "first_seen_at": "2026-12-02T02:45:36.313916+00:00",
+    "last_checked_at": "2026-12-02T02:45:36.313916+00:00",
+    "language": "ar",
+    "excerpt": "وجه كريم أشنكلي، رئيس مجلس جهة سوس ماسة والمنسق الجهوي لحزب التجمع الوطني للأحرار، رسالة شكر وتقدير إلى عزيز أخنوش، عقب تقديم استقالته من رئاسة",
+    "word_count": 248,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "ماسة"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        },
+        {
+          "id": "person_003",
+          "name": "كريم أشنكلي",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالته",
+            "استقالة"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي",
+            "مجلس الجهة"
+          ]
+        },
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 5,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: عزيز أخنوش, كريم أشنكلي",
+        "مواضيع سياسية: الاستقالة وتغيير الانتماء"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 1,
+        "evidence": []
+      },
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 6,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 4,
+        "evidence": []
+      },
+      {
+        "target_id": "person_003",
+        "target_type": "person",
+        "target_name": "كريم أشنكلي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_83d739a54f00",
+    "stance_analyzed_at": "2026-12-02T02:45:36.313916+00:00"
+  },
+  {
+    "id": "8f87f770d5e8c90e",
+    "source_id": "chtoukapress",
+    "source_name": "اشتوكة بريس",
+    "title": "رئيس جماعة أكادير عزيز أخنوش يقدم استقالته من رئاسة المجلس الجماعي",
+    "url": "https://www.chtoukapress.com/309055.html",
+    "author": "Chtouka",
+    "published_at": "2026-12-01",
+    "first_seen_at": "2026-12-02T02:45:36.313916+00:00",
+    "last_checked_at": "2026-12-02T02:45:36.313916+00:00",
+    "language": "ar",
+    "excerpt": "قدم عزيز أخنوش، رئيس المجلس الجماعي لأكادير، صباح اليوم الثلاثاء فاتح دجنبر 2026، استقالته من رئاسة مجلس جماعة أكادير لدى السلطات المختصة، وذلك بعد خمس",
+    "word_count": 144,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي",
+            "رئيس المجلس"
+          ]
+        },
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالته"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 4,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عزيز أخنوش",
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي, الاستقالة وتغيير الانتماء"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 3,
+        "editorial_segment_count": 3,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_8f87f770d5e8",
+    "stance_analyzed_at": "2026-12-02T02:45:36.313916+00:00"
+  },
+  {
+    "id": "b8b67f26112ed3bd",
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "عزيز أخنوش يقدم استقالته من رئاسة المجلس الجماعي لأكادير - أكادير انفو - Agadir info",
+    "url": "https://agadirinfo.ma/136461.html",
+    "author": "اكادير انفو",
+    "published_at": "2026-12-01",
+    "first_seen_at": "2026-12-02T02:45:36.313916+00:00",
+    "last_checked_at": "2026-12-02T02:45:36.313916+00:00",
+    "language": "ar",
+    "excerpt": "أكادير والجهةعزيز أخنوش يقدم استقالته من رئاسة المجلس الجماعي لأكادير أكد عزيز أخنوش، رئيس الحكومة السابق، مغادرته رئاسة المجلس الجماعي لأكادير، بعد خمس سنوات من",
+    "word_count": 176,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي",
+            "رئيس المجلس"
+          ]
+        },
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالته"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "رئيس الحكومة"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 4,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عزيز أخنوش",
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي, الاستقالة وتغيير الانتماء"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 4,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 3,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_b8b67f26112e",
+    "stance_analyzed_at": "2026-12-02T02:45:36.313916+00:00"
+  },
+  {
+    "id": "73c397d31d9a7068",
+    "source_id": "barlamane",
+    "source_name": "برلمان",
+    "title": "بعدما وضع استقالته رسميا.. أخنوش يودع ساكنة أكادير برسالة شكر ويستحضر خمس سنوات من التدبير (صورة) - برلمان.كوم",
+    "url": "https://barlamane.com/%D8%A8%D8%B9%D8%AF%D9%85%D8%A7-%D9%88%D8%B6%D8%B9-%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D9%84%D8%AA%D9%87-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D8%A3%D8%AE%D9%86%D9%88%D8%B4-%D9%8A%D9%88%D8%AF%D8%B9-%D8%B3%D8%A7",
+    "author": "Khalid Anbiri",
+    "published_at": "2026-12-01",
+    "first_seen_at": "2026-12-02T02:45:36.313916+00:00",
+    "last_checked_at": "2026-12-02T02:45:36.313916+00:00",
+    "language": "ar",
+    "excerpt": "بعد وضعه رسميا استقالته من رئاسة وعضوية مجلس جماعة أكادير، اليوم الثلاثاء فاتح دجنبر، أعلن عزيز أخنوش نهاية تجربته على رأس المجلس، من خلال تدوينة",
+    "word_count": 232,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالته",
+            "استقالة"
+          ]
+        },
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد",
+            "اعتبر"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "انتخابات"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 4,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عزيز أخنوش",
+        "مواضيع سياسية: الاستقالة وتغيير الانتماء, التصريحات والمواقف السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "unclear",
+        "label_ar": "غير واضح",
+        "confidence": "low",
+        "positive_score": 1,
+        "negative_score": 0,
+        "mention_count": 6,
+        "editorial_segment_count": 3,
+        "reported_segment_count": 3,
+        "evidence": [
+          "نجاح"
+        ]
+      }
+    ],
+    "event_id": "evt_73c397d31d9a",
+    "stance_analyzed_at": "2026-12-02T02:45:36.313916+00:00"
+  },
+  {
+    "id": "747467cda223bb32",
+    "source_id": "barlamane",
+    "source_name": "برلمان",
+    "title": "رسميا.. أخنوش ينهي مهامه على رأس جماعة أكادير ويضع استقالته - برلمان.كوم",
+    "url": "https://barlamane.com/%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D8%A3%D8%AE%D9%86%D9%88%D8%B4-%D9%8A%D9%86%D9%87%D9%8A-%D9%85%D9%87%D8%A7%D9%85%D9%87-%D8%B9%D9%84%D9%89-%D8%B1%D8%A3%D8%B3-%D8%AC%D9%85%D8%A7%D8%B9%D8%A9-%D8%A3",
+    "author": "Khalid Anbiri",
+    "published_at": "2026-12-01",
+    "first_seen_at": "2026-12-02T02:45:36.313916+00:00",
+    "last_checked_at": "2026-12-02T02:45:36.313916+00:00",
+    "language": "ar",
+    "excerpt": "علم موقع “برلمان.كوم” من مصدر مطلع أن عزيز أخنوش، رئيس مجلس جماعة أكادير ورئيس الحكومة السابق، وضع استقالته رسميا من رئاسة وعضوية المجلس، صباح اليوم",
+    "word_count": 206,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": [
+        {
+          "id": "person_032",
+          "name": "مصطفى بودرقة",
+          "tier": "secondary"
+        }
+      ]
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالته"
+          ]
+        },
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي",
+            "رئيس المجلس"
+          ]
+        },
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "الاستحقاقات",
+            "انتخابات"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "رئيس الحكومة"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 7,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: عزيز أخنوش",
+        "مواضيع سياسية: الاستقالة وتغيير الانتماء, المجالس المنتخبة والتدبير المحلي, الانتخابات والاقتراع"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 2,
+        "evidence": []
+      },
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 5,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 3,
+        "evidence": []
+      },
+      {
+        "target_id": "person_032",
+        "target_type": "person",
+        "target_name": "مصطفى بودرقة",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_747467cda223",
+    "stance_analyzed_at": "2026-12-02T02:45:36.313916+00:00"
+  },
+  {
+    "id": "e309d9481ea86f89",
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "رسميا.. عزيز أخنوش يستقيل من رئاسة جماعة أكادير قبل أشهر من نهاية ولايته",
+    "url": "https://ar.le360.ma/politique/345C2L2DJRBKPBXZKJTBHJMGYI",
+    "author": "هيئة التحرير",
+    "published_at": "2026-12-01",
+    "first_seen_at": "2026-12-02T02:45:36.313916+00:00",
+    "last_checked_at": "2026-12-02T02:45:36.313916+00:00",
+    "language": "ar",
+    "excerpt": "وتأتي هذه الخطوة قبل أشهر قليلة من انتهاء الولاية الحالية للمجلس الجماعي، لتنهي تجربة أخنوش في تدبير الشأن المحلي بمدينة أكادير، التي تولى رئاستها عقب",
+    "word_count": 209,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي",
+            "رئيس المجلس"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالة"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عزيز أخنوش",
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "unclear",
+        "label_ar": "غير واضح",
+        "confidence": "low",
+        "positive_score": 1,
+        "negative_score": 0,
+        "mention_count": 5,
+        "editorial_segment_count": 4,
+        "reported_segment_count": 1,
+        "evidence": [
+          "إنجاز"
+        ]
+      }
+    ],
+    "event_id": "evt_e309d9481ea8",
+    "stance_analyzed_at": "2026-12-02T02:45:36.313916+00:00"
+  },
+  {
+    "id": "30477c494cc7822f",
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Aziz Akhannouch démissionne de la présidence du conseil communal d’Agadir",
+    "url": "https://fr.le360.ma/politique/aziz-akhannouch-demissionne-de-la-presidence-du-conseil-communal-dagadir_6LI6AJNJ2JFU3AZEWAXPX45K34",
+    "author": "La Rédaction",
+    "published_at": "2026-12-01",
+    "first_seen_at": "2026-12-02T02:45:36.313916+00:00",
+    "last_checked_at": "2026-12-02T02:45:36.313916+00:00",
+    "language": "fr",
+    "excerpt": "Aziz Akhannouch démissionne de la présidence de la commune d’Agadir. Il occupait ce poste depuis les élections communales du 8 septembre 2021, au moment où",
+    "word_count": 85,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "conseil communal",
+            "commune"
+          ]
+        },
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "élections",
+            "élection",
+            "communales"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "chef du gouvernement",
+            "gouvernement"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "démission"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 5,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عزيز أخنوش",
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي, الانتخابات والاقتراع, السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_30477c494cc7",
+    "stance_analyzed_at": "2026-12-02T02:45:36.313916+00:00"
+  },
+  {
+    "id": "550d46041c1573cd",
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Aziz Akhannouch démissionne de son poste de maire d’Agadir",
+    "url": "https://www.yabiladi.com/articles/details/209344/aziz-akhannouch-demissionne-poste-maire.html",
+    "author": "Yabiladi com; عيسى الورداني",
+    "published_at": "2026-12-01",
+    "first_seen_at": "2026-12-02T02:45:36.313916+00:00",
+    "last_checked_at": "2026-12-02T02:45:36.313916+00:00",
+    "language": "fr",
+    "excerpt": "L’ancien Premier ministre Aziz Akhannouch a démissionné mardi de la présidence du conseil communal d’Agadir, mettant fin à cinq années à la tête de la",
+    "word_count": 191,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "conseil communal",
+            "commune"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "ministre"
+          ]
+        },
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "élection"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عزيز أخنوش",
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "unclear",
+        "label_ar": "غير واضح",
+        "confidence": "low",
+        "positive_score": 1,
+        "negative_score": 0,
+        "mention_count": 3,
+        "editorial_segment_count": 3,
+        "reported_segment_count": 0,
+        "evidence": [
+          "réussite"
+        ]
+      }
+    ],
+    "event_id": "evt_550d46041c15",
+    "stance_analyzed_at": "2026-12-02T02:45:36.313916+00:00"
+  },
+  {
     "id": "d9eb179e91b73911",
     "source_id": "agadirinfo",
     "source_name": "أكادير أنفو",
@@ -34675,6 +35575,129 @@
     ],
     "event_id": "evt_9b84b342face",
     "stance_analyzed_at": "2026-09-24T21:33:51.295410+00:00"
+  },
+  {
+    "id": "0450dcc5f415ba17",
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "أخنوش يعلن استقالته من عمودية أكادير قبل عام من نهاية ولايته.. ويؤكد نيته اعتزال العمل السياسي نهائيا",
+    "url": "https://www.assahifa.com/%D8%A3%D8%AE%D9%86%D9%88%D8%B4-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D9%84%D8%AA%D9%87-%D9%85%D9%86-%D8%B9%D9%85%D9%88%D8%AF%D9%8A%D8%A9-%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-%D9%82",
+    "author": null,
+    "published_at": "2026-08-31",
+    "first_seen_at": "2026-12-02T02:45:36.313916+00:00",
+    "last_checked_at": "2026-12-02T02:45:36.313916+00:00",
+    "language": "ar",
+    "excerpt": "أخنوش يعلن استقالته من عمودية أكادير قبل عام من نهاية ولايته.. ويؤكد نيته اعتزال العمل السياسي نهائيا أعلن عزيز أخنوش، رئيس الحكومة السابق، استقالته من",
+    "word_count": 237,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [
+        "اشتوكة أيت باها"
+      ],
+      "secondary_places": [
+        "ماسة"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالته"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "رئيس الحكومة"
+          ]
+        },
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "انتخابات"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 5,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: عزيز أخنوش",
+        "مواضيع سياسية: الاستقالة وتغيير الانتماء"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      },
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 6,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 4,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_0450dcc5f415",
+    "stance_analyzed_at": "2026-12-02T02:45:36.313916+00:00"
   },
   {
     "id": "a2c45a2c27f53ba5",
