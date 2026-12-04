@@ -1,5 +1,69 @@
 [
   {
+    "id": "9a4b09bfa4bb9207",
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "طالبة تسقط من الطابق الثاني بمدرسة ENSA بأكادير وتنقل في حالة حرجة إلى المستشفى",
+    "url": "https://al3omk.com/1216904.html",
+    "author": "حفيظ مركوك",
+    "published_at": "2026-12-04",
+    "first_seen_at": "2026-12-04T20:55:24.163550+00:00",
+    "last_checked_at": "2026-12-04T20:55:24.163550+00:00",
+    "language": "ar",
+    "excerpt": "شهدت المدرسة الوطنية للعلوم التطبيقية التابعة لجماعة ابن زهر بأكادير، بعد زوال اليوم الجمعة، حادثا مأساويا جديدا يتعلق بالطالبة نفسها التي كانت موضوع جدل واسع",
+    "word_count": 529,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد",
+            "اعتبر",
+            "انتقد"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: التصريحات والمواقف السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_9a4b09bfa4bb",
+    "stance_analyzed_at": "2026-12-04T20:55:24.163550+00:00"
+  },
+  {
     "id": "7203a7a4a03ba667",
     "source_id": "agadirinfo",
     "source_name": "أكادير أنفو",
