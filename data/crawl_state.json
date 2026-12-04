@@ -27844,5 +27844,194 @@
     "title": "Défense. Après Israel Aerospace Industries, le Marocain Al Nasr s’allie à Elbit Systems pour une holding commune",
     "status": "excluded",
     "checked_at": "2026-12-03T07:34:00.333264+00:00"
+  },
+  "https://www.chtoukapress.com/309113.html": {
+    "source_id": "chtoukapress",
+    "source_name": "اشتوكة بريس",
+    "title": "إدانة برلماني بالسجن النافذ",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://www.hespress.com/%d9%84%d9%82%d8%ac%d8%b9-%d9%8a%d8%b1%d8%a8%d8%b7-%d8%a8%d9%8a%d9%86-%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a9-%d8%a7%d9%84%d8%aa%d9%81%d8%a7%d9%88%d8%aa%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85-1850168.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "لقجع يربط بين معالجة التفاوتات الاجتماعية وتوزيع ثمار إنتاج الثروة بالمغرب",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://www.hespress.com/%d8%a7%d9%84%d8%a3%d8%b5%d8%a7%d9%84%d8%a9-%d9%88%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%b5%d8%b1%d8%a9-%d9%8a%d9%86%d8%aa%d9%82%d8%af-%d9%88%d8%b9%d9%88%d8%af-%d8%a7%d9%84%d8%a3%d8%ad%d8%b1%d8%a7-1850042.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "\"الأصالة والمعاصرة\" ينتقد وعود \"الأحرار\" الانتخابية ويدافع عن حصيلة الحكومة",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://alyaoum24.com/2062198.html": {
+    "source_id": "alyaoum24",
+    "source_name": "اليوم24",
+    "title": "طاطا تحتفي بموروثها الثقافي ومنتوجاتها المجالية في الدورة الخامسة لمهرجان أصداء الواحة – اليوم 24",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://agadirinfo.ma/136548.html": {
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مجلس المستشارين يصادق بالأغلبية على الجزء الأول من مشروع قانون المالية لسنة 2027 - أكادير انفو - Agadir info",
+    "status": "accepted",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://agadirinfo.ma/136540.html": {
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مجلس الحكومة يصادق على مشروع قانون يتعلق بنظام الضمان الاجتماعي - أكادير انفو - Agadir info",
+    "status": "accepted",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://agadirinfo.ma/136536.html": {
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مجلس الحكومة يصادق على مشروع قانون يتعلق بالنظام الجماعي لمنح رواتب التقاعد - أكادير انفو - Agadir info",
+    "status": "accepted",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://ar.le360.ma/politique/AOIDEQRBA5DMDAMULGUKHGC7LI": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "المغرب يستعرض خطته في تدبير مجالات التراب الوطني والتعمير والإسكان وسياسة المدينة بالقاهرة",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://fr.le360.ma/medias/elections-2027-laftit-devoile-le-calendrier-et-les-reformes-en-cours_NQ47ONCFE5EHBCHUQVBCDHP3OM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Élections 2027: Laftit dévoile le calendrier et les réformes en cours",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://fr.le360.ma/politique/retraites-pensions-minimales-droits-des-veuves-des-veufs-et-des-orphelins-le-gouvernement-devoile_LZR2MN73QZGGRA7MFBMB2QP24Q": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Retraites: pensions minimales, droits des veuves, des veufs et des orphelins, le gouvernement dévoile ses mesures pour 2027",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://fr.le360.ma/politique/un-memorandum-dentente-en-vue-entre-la-dgsn-et-le-ministere-chinois-de-la-securite-publique_F5GOKPH4XNE7XOWQCWVHDIDYCM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Un mémorandum d’entente en vue entre la DGSN et le ministère chinois de la Sécurité publique",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://fr.le360.ma/politique/adib-benbrahim-la-hausse-de-30-des-salaires-revendiquee-par-des-syndicats-est-excessive-et-risquee_U6RNN5B7UNDWVNI4LGXJS72FAU": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Adib Benbrahim: la hausse de 30% des salaires revendiquée par des syndicats est «excessive et risquée»",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://www.assahifa.com/%d9%84%d9%82%d8%ac%d8%b9-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%b1%d8%b5%d8%af%d8%aa-106-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%af%d8%b1%d9%87%d9%85-%d8%a5%d8%b6%d8%a7%d9%81%d9%8a": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "لقجع: الحكومة رصدت 10,6 مليارات درهم إضافية لتنفيذ التزاماتها الاجتماعية برفع معاشات التقاعد ومضاعفة معاشات الأرامل.. والاستفادة ستصل إلى 800 ألف أسرة",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://barlamane.com/%d9%84%d9%82%d8%ac%d8%b9-%d9%8a%d9%83%d8%b4%d9%81-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d8%a7%d9%84%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%85%d8%a8%d8%a7": {
+    "source_id": "barlamane",
+    "source_name": "برلمان",
+    "title": "لقجع يكشف حصيلة الدعم الاجتماعي المباشر: 75,8 مليار درهم ورفع الحد الأدنى تدريجيا إلى 1000 درهم في أفق 2031 - برلمان.كوم",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://barlamane.com/%d8%a8%d8%a7%d9%84%d8%a3%d8%b1%d9%82%d8%a7%d9%85-%d9%84%d9%82%d8%ac%d8%b9-%d9%8a%d8%b9%d9%84%d9%86-%d8%b1%d9%81%d8%b9-%d9%85%d8%b9%d8%a7%d8%b4%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%b1%d8%a7%d9%85%d9%84": {
+    "source_id": "barlamane",
+    "source_name": "برلمان",
+    "title": "بالأرقام.. لقجع يعلن رفع معاشات الأرامل إلى 100% والحد الأدنى للتقاعد إلى 3000 درهم في أفق 2030 (فيديو) - برلمان.كوم",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://barlamane.com/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%aa%d8%b5%d8%a7%d8%b9%d8%af-%d8%a7%d9%84%d8%b4%d8%b9%d9%88%d8%b1-%d8%a8%d8%a7%d9%84%d8%aa%d9%87%d8%af%d9%8a%d8%af-%d9%81%d9%8a-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a": {
+    "source_id": "barlamane",
+    "source_name": "برلمان",
+    "title": "تقرير: تصاعد الشعور بالتهديد في إسبانيا.. المغرب يتصدر قائمة المخاوف وأغلبية تاريخية تؤيد زيادة الإنفاق الدفاعي - برلمان.كوم",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://thepress.ma/%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-2027-%d8%a7%d9%84%d8%ba%d8%b1%d9%81-%d8%a7%d9%84%d9%85%d9%87%d9%86%d9%8a%d8%a9-%d9%81%d9%8a-%d9%8a%d9%88%d9%84%d9%8a%d9%88%d8%b2-%d9%88%d8%a7%d9%84": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "انتخابات 2027.. الغرف المهنية في يوليوز والجماعية في شتنبر ومجلس المستشارين قبل أكتوبر",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209608/maroc-presente-ambitions-matiere-d-ia.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le Maroc présente ses ambitions en matière d’IA au sommet Adopt AI à Paris",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209605/france-envoye-special-consacre-reportage.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "France 2 : «Envoyé spécial» consacre un reportage aux classes préparatoires d’élite du Maroc",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209592/marsa-maroc-acquiert-sntl-prend.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Marsa Maroc acquiert la SNTL et prend une participation majoritaire dans SOSIPO",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209590/yassir-zabiri-reprend-l-entrainement-collectif.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Yassir Zabiri reprend l’entraînement collectif avec le Racing Santander",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209589/marine-reaffirme-soutien-souverainete-maroc.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Marine Le Pen réaffirme son soutien à la souveraineté du Maroc sur le Sahara",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209547/zellidje-algerien-inscrit-l-unesco-sans.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Zellidje algérien inscrit à l’UNESCO sans exclusivité",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209565/maroc-ue-transport-logistique-centre-d-une.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Maroc-UE : le transport et la logistique au centre d’une réunion à Rabat",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/209594/مارين-لوبان-تجدد-دعمها-لسيادة.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "مارين لوبان تجدد دعمها لسيادة المغرب على الصحراء",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/209593/مرسى-المغرب-تعلن-خطط-الاستحواذ.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "مرسى المغرب تعلن خطط الاستحواذ على SNTL وSOSIPO",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/209574/الرباط-بحث-آفاق-تطوير-التعاون.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "الرباط: بحث آفاق تطوير التعاون في قطاع النقل بين المغرب والاتحاد الأوروبي",
+    "status": "excluded",
+    "checked_at": "2026-12-04T07:58:49.905631+00:00"
   }
 }

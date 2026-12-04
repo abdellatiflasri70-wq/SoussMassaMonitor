@@ -1,5 +1,283 @@
 [
   {
+    "id": "7203a7a4a03ba667",
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مجلس المستشارين يصادق بالأغلبية على الجزء الأول من مشروع قانون المالية لسنة 2027 - أكادير انفو - Agadir info",
+    "url": "https://agadirinfo.ma/136548.html",
+    "author": "اكادير انفو",
+    "published_at": "2026-12-03",
+    "first_seen_at": "2026-12-04T07:58:49.905631+00:00",
+    "last_checked_at": "2026-12-04T07:58:49.905631+00:00",
+    "language": "ar",
+    "excerpt": "خبار بلاديمجلس المستشارين يصادق بالأغلبية على الجزء الأول من مشروع قانون المالية لسنة 2027 صادق مجلس المستشارين، في جلسة عمومية عقدها مساء اليوم الخميس، بالأغلبية،",
+    "word_count": 578,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": [
+        {
+          "id": "MP",
+          "name": "الحركة الشعبية"
+        }
+      ]
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_031",
+          "name": "فوزي لقجع",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "alliances_conflicts",
+          "name": "التحالفات والخلافات السياسية",
+          "hits": [
+            "أغلبية"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "مشروع قانون"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 6,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: فوزي لقجع",
+        "مواضيع سياسية: التحالفات والخلافات السياسية, السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "MP",
+        "target_type": "party",
+        "target_name": "الحركة الشعبية",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_031",
+        "target_type": "person",
+        "target_name": "فوزي لقجع",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_7203a7a4a03b",
+    "stance_analyzed_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  {
+    "id": "151620ee164a7c44",
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مجلس الحكومة يصادق على مشروع قانون يتعلق بنظام الضمان الاجتماعي - أكادير انفو - Agadir info",
+    "url": "https://agadirinfo.ma/136540.html",
+    "author": "اكادير انفو",
+    "published_at": "2026-12-03",
+    "first_seen_at": "2026-12-04T07:58:49.905631+00:00",
+    "last_checked_at": "2026-12-04T07:58:49.905631+00:00",
+    "language": "ar",
+    "excerpt": "خبار بلاديمجلس الحكومة يصادق على مشروع قانون يتعلق بنظام الضمان الاجتماعي صادق مجلس الحكومة، اليوم الخميس، على مشروع قانون رقم 069.26 بتغيير وتتميم الظهير الشريف",
+    "word_count": 279,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "مشروع قانون"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "بلاغ"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_151620ee164a",
+    "stance_analyzed_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  {
+    "id": "cb8099239d8e6735",
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مجلس الحكومة يصادق على مشروع قانون يتعلق بالنظام الجماعي لمنح رواتب التقاعد - أكادير انفو - Agadir info",
+    "url": "https://agadirinfo.ma/136536.html",
+    "author": "اكادير انفو",
+    "published_at": "2026-12-03",
+    "first_seen_at": "2026-12-04T07:58:49.905631+00:00",
+    "last_checked_at": "2026-12-04T07:58:49.905631+00:00",
+    "language": "ar",
+    "excerpt": "خبار بلاديمجلس الحكومة يصادق على مشروع قانون يتعلق بالنظام الجماعي لمنح رواتب التقاعد صادق مجلس الحكومة، اليوم الخميس، على مشروع قانون رقم 070.26 بتغيير وتتميم",
+    "word_count": 278,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "مشروع قانون"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "بلاغ"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_151620ee164a",
+    "stance_analyzed_at": "2026-12-04T07:58:49.905631+00:00"
+  },
+  {
     "id": "83d739a54f005b78",
     "source_id": "agadirino",
     "source_name": "أكاديرينو",
