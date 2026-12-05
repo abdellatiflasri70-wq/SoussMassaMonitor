@@ -1,5 +1,113 @@
 [
   {
+    "id": "c5dfbd1ac8699846",
+    "source_id": "agadir24",
+    "source_name": "أكادير24",
+    "title": "نبيل بنعبد الله في أكادير: \"التقدم والاشتراكية\" يفتح ملف التقييم ويبحث عن نفس تنظيمي جديد | agadir24.info",
+    "url": "https://agadir24.info/%D9%86%D8%A8%D9%8A%D9%84-%D8%A8%D9%86%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%84%D9%87-%D9%81%D9%8A-%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D9%88%D8%A7%D9%84%D8%A7.html",
+    "author": "أكادير",
+    "published_at": "2026-12-05",
+    "first_seen_at": "2026-12-05T20:35:07.837643+00:00",
+    "last_checked_at": "2026-12-05T20:35:07.837643+00:00",
+    "language": "ar",
+    "excerpt": "شهدت مدينة أكادير محطة تنظيمية وسياسية لافتة لحزب التقدم والاشتراكية، جمع خلالها الأمين العام للحزب نبيل بنعبد الله قيادات من المكتب السياسي وبرلمانيين وبرلمانيات، وسط",
+    "word_count": 177,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "ماسة"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "PPS",
+          "name": "حزب التقدم والاشتراكية"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_021",
+          "name": "نبيل بنعبد الله",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "الاستحقاقات",
+            "استحقاقات"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 6,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: حزب التقدم والاشتراكية",
+        "شخصيات رئيسية: نبيل بنعبد الله",
+        "مواضيع سياسية: الانتخابات والاقتراع"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "PPS",
+        "target_type": "party",
+        "target_name": "حزب التقدم والاشتراكية",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_021",
+        "target_type": "person",
+        "target_name": "نبيل بنعبد الله",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_c5dfbd1ac869",
+    "stance_analyzed_at": "2026-12-05T20:35:07.837643+00:00"
+  },
+  {
     "id": "9a4b09bfa4bb9207",
     "source_id": "al3omk",
     "source_name": "العمق المغربي",
