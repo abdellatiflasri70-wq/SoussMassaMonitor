@@ -28495,5 +28495,33 @@
     "title": "مصرع 9 أشخاص وإصابة أكثر من 40 آخرين إثر انقلاب حافلة بإقليم سيدي إفني",
     "status": "excluded",
     "checked_at": "2026-12-06T20:36:51.746420+00:00"
+  },
+  "https://www.hespress.com/%d8%b6%d8%b1%d9%8a%d8%a8%d8%a9-%d8%a7%d9%84%d8%ab%d8%b1%d9%88%d8%a9-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d8%a8%d8%a7%d9%8a%d9%86-%d9%85%d9%88%d8%a7%d9%82%d9%81-%d8%a7%d9%84%d9%81%d8%b1%d9%82-%d8%a7%d9%84-1851500.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "ضريبة الثروة تكشف تباين مواقف الفرق البرلمانية بين المعارضة والأغلبية",
+    "status": "excluded",
+    "checked_at": "2026-12-07T08:22:55.172158+00:00"
+  },
+  "https://fr.le360.ma/politique/le-maroc-test-dun-arc-latin_CXSMYFAXVVBS7MWH6YZ4TS2AUY": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Le Maroc, test d’un arc latin?",
+    "status": "excluded",
+    "checked_at": "2026-12-07T08:22:55.172158+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209836/casablanca-accueille-congres-relance-flotte.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Casablanca accueille un congrès sur la relance de la flotte maritime marocaine",
+    "status": "excluded",
+    "checked_at": "2026-12-07T08:22:55.172158+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209834/sidi-ifni-neuf-morts-blesses.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Sidi Ifni : Neuf morts et 45 blessés dans le renversement d’un bus",
+    "status": "excluded",
+    "checked_at": "2026-12-07T08:22:55.172158+00:00"
   }
 }
