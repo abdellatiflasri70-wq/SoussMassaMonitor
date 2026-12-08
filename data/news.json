@@ -1,5 +1,211 @@
 [
   {
+    "id": "c3651eb18eeed8ed",
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مجلس النواب يصادق بالأغلبية على مشروع قانون المالية لسنة 2027 في قراءة ثانية - أكادير انفو - Agadir info",
+    "url": "https://agadirinfo.ma/136670.html",
+    "author": "اكادير انفو",
+    "published_at": "2026-12-08",
+    "first_seen_at": "2026-12-08T18:37:33.333547+00:00",
+    "last_checked_at": "2026-12-08T18:37:33.333547+00:00",
+    "language": "ar",
+    "excerpt": "خبار بلاديمجلس النواب يصادق بالأغلبية على مشروع قانون المالية لسنة 2027 في قراءة ثانية صادق مجلس النواب، في جلسة تشريعية عقدها مساء أمس الاثنين، بالأغلبية",
+    "word_count": 562,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_031",
+          "name": "فوزي لقجع",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "alliances_conflicts",
+          "name": "التحالفات والخلافات السياسية",
+          "hits": [
+            "أغلبية",
+            "تحالف"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "مشروع قانون"
+          ]
+        },
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "التصويت"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "اعتبر"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 5,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: فوزي لقجع",
+        "مواضيع سياسية: التحالفات والخلافات السياسية, السياسات والحصيلة الحكومية, الانتخابات والاقتراع"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_031",
+        "target_type": "person",
+        "target_name": "فوزي لقجع",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_7203a7a4a03b",
+    "stance_analyzed_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  {
+    "id": "f3f916de869343e3",
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "استئنافية أكادير تؤيد براءة مصطفى بودرقة من تهم النصب والتزوير",
+    "url": "https://al3omk.com/1217663.html",
+    "author": "حفيظ مركوك",
+    "published_at": "2026-12-08",
+    "first_seen_at": "2026-12-08T18:37:33.333547+00:00",
+    "last_checked_at": "2026-12-08T18:37:33.333547+00:00",
+    "language": "ar",
+    "excerpt": "قضت محكمة الاستئناف بأكادير، اليوم الثلاثاء، بتأييد الحكم الابتدائي القاضي ببراءة مصطفى بودرقة، النائب الأول لرئيس المجلس الجماعي لأكادير، من تهم النصب والاحتيال وخيانة الأمانة",
+    "word_count": 438,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "تزنيت"
+      ],
+      "primary_places": [
+        "أكلو",
+        "تزنيت"
+      ],
+      "secondary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "secondary_places": [
+        "أكادير"
+      ]
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_032",
+          "name": "مصطفى بودرقة",
+          "tier": "secondary"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي",
+            "رئيس المجلس"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "اعتبر",
+            "اتهم"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: مصطفى بودرقة",
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_032",
+        "target_type": "person",
+        "target_name": "مصطفى بودرقة",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_f3f916de8693",
+    "stance_analyzed_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  {
     "id": "4460d03007967534",
     "source_id": "agadirinfo",
     "source_name": "أكادير أنفو",

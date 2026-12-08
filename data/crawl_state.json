@@ -28719,5 +28719,138 @@
     "title": "تحالف اليسار يقترح عفوا عاما عن معتقلي الاحتجاجات ومتابعي قضايا الرأي",
     "status": "excluded",
     "checked_at": "2026-12-08T02:09:22.334113+00:00"
+  },
+  "https://www.hespress.com/%d8%a7%d9%84%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%aa%d8%aa%d9%85%d8%b3%d9%83-%d8%a8%d9%80%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d8%a7%d9%84%d9%8a%d8%b3%d8%a7%d8%b1-%d9%88%d8%aa%d8%b1%d9%81%d8%b6-%d8%a7-1852343.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "\"الفيدرالية\" تتمسك بـ\"تحالف اليسار\" وترفض التقارب مع \"الإسلام السياسي\"",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://agadirinfo.ma/136674.html": {
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "فاطمة الزهراء المنصوري تمثل جلالة الملك في افتتاح مؤتمر الأمم المتحدة للمياه بأبوظبي - أكادير انفو - Agadir info",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://agadirinfo.ma/136670.html": {
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مجلس النواب يصادق بالأغلبية على مشروع قانون المالية لسنة 2027 في قراءة ثانية - أكادير انفو - Agadir info",
+    "status": "accepted",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://alyaoum24.com/2063117.html": {
+    "source_id": "alyaoum24",
+    "source_name": "اليوم24",
+    "title": "تعبئة إقليمية باشتوكة آيت باها لتعزيز الوقاية من داء الدفتيريا – اليوم 24",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://al3omk.com/1217663.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "استئنافية أكادير تؤيد براءة مصطفى بودرقة من تهم النصب والتزوير",
+    "status": "accepted",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://fr.le360.ma/politique/sahara-la-bulgarie-reaffirme-son-soutien-au-plan-dautonomie_WVPUSZAADVFBTH53WOIF5CSXUY": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Sahara: la Bulgarie réaffirme son soutien au plan d’autonomie",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://fr.le360.ma/politique/maroc-espagne-les-elections-passent-le-detroit-de-gibraltar-demeure_6SXFYRZHPBEF7INUC3M5X6DKOU": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Maroc-Espagne: les élections passent, le détroit de Gibraltar demeure",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://fr.le360.ma/societe/fourrieres-de-casablanca-un-rapport-pointe-des-dysfonctionnements-financiers_C2JZS4U7Q5AMHOGTFHL5V7GE4M": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Fourrières de Casablanca: un rapport pointe des dysfonctionnements financiers",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://barlamane.com/%d8%a7%d9%86%d9%82%d8%b3%d8%a7%d9%85-%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%8a%d9%86%d8%b0%d8%b1-%d8%a8%d8%a5%d8%ba%d9%84%d8%a7%d9%82-%d8%ad%d9%83%d9%88%d9%85%d9%8a-%d8%ac%d8%b2%d8%a6": {
+    "source_id": "barlamane",
+    "source_name": "برلمان",
+    "title": "انقسام الكونغرس ينذر بإغلاق حكومي جزئي في الولايات المتحدة - برلمان.كوم",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210055/sahara-roumanie-soutient-autonomie-sous.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Sahara : la Roumanie soutient une autonomie sous souveraineté marocaine",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210041/rabat-cndh-organise-salon-contre.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Rabat : le CNDH organise un salon contre les violences faites aux femmes et aux filles",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210040/bulgarie-reaffirme-soutien-plan-marocain.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "La Bulgarie réaffirme son soutien au plan marocain d’autonomie pour le Sahara",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210035/france-syndicat-avocats-denonce-humiliation.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "France : le Syndicat des avocats dénonce une humiliation raciste dans l’affaire Hager Mansouri",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209997/chambre-representants-adopte-budget-2027.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "La Chambre des représentants adopte le budget 2027 en deuxième lecture",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/209996/maroc-vise-inscription-zellige-l-unesco.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le Maroc vise une inscription du zellige à l’Unesco en 2027",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210036/فرنسا-نقابة-المحامين-تندد-بإهانة.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "فرنسا: نقابة المحامين تندد بإهانة عنصرية في قضية هاجر المنصوري",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210004/إسبانيا-تضبط-سيارتين-فاخرتين-مسروقتين.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "إسبانيا تضبط سيارتين فاخرتين مسروقتين في ألمانيا كانتا في طريقهما إلى المغرب",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/209999/المغرب-يحصد-ثلاث-جوائز-في.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "المغرب يحصد ثلاث جوائز في كأس العالم لريادة الأعمال 2026 بساو باولو",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/209998/فاطمة-الزهراء-المنصوري-تمثل-الملك.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "فاطمة الزهراء المنصوري تمثل الملك محمد السادس في مؤتمر الأمم المتحدة للمياه بأبوظبي",
+    "status": "excluded",
+    "checked_at": "2026-12-08T18:37:33.333547+00:00"
   }
 }
