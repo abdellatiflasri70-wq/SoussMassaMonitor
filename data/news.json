@@ -206,6 +206,121 @@
     "stance_analyzed_at": "2026-12-08T18:37:33.333547+00:00"
   },
   {
+    "id": "0961460a424f9def",
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "أكادير.. محكمة الاستئناف تؤيد براءة مصطفى بودرقة",
+    "url": "https://thepress.ma/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%AA%D8%A4%D9%8A%D8%AF-%D8%A8%D8%B1%D8%A7%D8%A1%D8%A9-%D9%85%D8%B5%D8%B7",
+    "author": "ThePress",
+    "published_at": "2026-12-08",
+    "first_seen_at": "2026-12-09T11:33:07.740463+00:00",
+    "last_checked_at": "2026-12-09T11:33:07.740463+00:00",
+    "language": "ar",
+    "excerpt": "بعد ستة أشهر من صدور الحكم الابتدائي، أيدت محكمة الاستئناف بأكادير، اليوم الثلاثاء 8 دجنبر 2026، الحكم القاضي ببراءة مصطفى بودرقة، النائب الأول لرئيس المجلس",
+    "word_count": 221,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "تزنيت"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "أكلو"
+      ]
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_032",
+          "name": "مصطفى بودرقة",
+          "tier": "secondary"
+        },
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي",
+            "رئيس المجلس"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالته"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: مصطفى بودرقة, عزيز أخنوش",
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_032",
+        "target_type": "person",
+        "target_name": "مصطفى بودرقة",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 4,
+        "editorial_segment_count": 4,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_0961460a424f",
+    "stance_analyzed_at": "2026-12-09T11:33:07.740463+00:00"
+  },
+  {
     "id": "4460d03007967534",
     "source_id": "agadirinfo",
     "source_name": "أكادير أنفو",
