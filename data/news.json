@@ -1,5 +1,148 @@
 [
   {
+    "id": "12a6cf2bdebb1ebd",
+    "source_id": "agadirino",
+    "source_name": "أكاديرينو",
+    "title": "غازي يضع تقييم حصيلة الأحرار بإقليم إنزكان آيت ملول في صلب التحضير للمرحلة المقبلة - agadirino.ma",
+    "url": "https://agadirino.ma/2026/12/09/%D8%BA%D8%A7%D8%B2%D9%8A-%D8%AA%D9%82%D9%8A%D9%8A%D9%85-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D8%B1%D8%A7%D8%B1-%D8%A8%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%A5%D9%86%D8%B2%D9%83%D8%A7",
+    "author": "Driss Driss",
+    "published_at": "2026-12-09",
+    "first_seen_at": "2026-12-10T03:11:30.374991+00:00",
+    "last_checked_at": "2026-12-10T03:11:30.374991+00:00",
+    "language": "ar",
+    "excerpt": "دعا عبد الله غازي، عضو المكتب السياسي لحزب التجمع الوطني للأحرار، إلى إجراء تقييم موضوعي للحصيلة التنظيمية والسياسية للحزب خلال السنوات الخمس الماضية، والوقوف عند",
+    "word_count": 299,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "إنزكان أيت ملول"
+      ],
+      "primary_places": [
+        "الدشيرة الجهادية"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "أيت ملول",
+        "إنزكان"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_084",
+          "name": "عبد الله غازي",
+          "tier": "secondary"
+        }
+      ],
+      "secondary": [
+        {
+          "id": "person_052",
+          "name": "عمر أمين",
+          "tier": "secondary"
+        }
+      ]
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "انتخابات",
+            "استحقاقات"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "electoral_campaign",
+          "name": "الحملة الانتخابية",
+          "hits": [
+            "الحملة الانتخابية"
+          ]
+        },
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 6,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: عبد الله غازي",
+        "مواضيع سياسية: الانتخابات والاقتراع"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 3,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 1,
+        "evidence": []
+      },
+      {
+        "target_id": "person_084",
+        "target_type": "person",
+        "target_name": "عبد الله غازي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      },
+      {
+        "target_id": "person_052",
+        "target_type": "person",
+        "target_name": "عمر أمين",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_12a6cf2bdebb",
+    "stance_analyzed_at": "2026-12-10T03:11:30.374991+00:00"
+  },
+  {
     "id": "c3651eb18eeed8ed",
     "source_id": "agadirinfo",
     "source_name": "أكادير أنفو",
