@@ -1,5 +1,208 @@
 [
   {
+    "id": "a1366c52f82178f8",
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مجلس الحكومة يصادق على مشروع قانون يتعلق بالصناعة السينمائية وبإعادة تنظيم المركز السينمائي المغربي - أكادير انفو - Agadir info",
+    "url": "https://agadirinfo.ma/136738.html",
+    "author": "اكادير انفو",
+    "published_at": "2026-12-10",
+    "first_seen_at": "2026-12-10T22:54:42.144166+00:00",
+    "last_checked_at": "2026-12-10T22:54:42.144166+00:00",
+    "language": "ar",
+    "excerpt": "خبار بلاديمجلس الحكومة يصادق على مشروع قانون يتعلق بالصناعة السينمائية وبإعادة تنظيم المركز السينمائي المغربي صادق مجلس الحكومة، اليوم الخميس، على مشروع قانون رقم 059.26",
+    "word_count": 280,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "مشروع قانون"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "بلاغ"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_a1366c52f821",
+    "stance_analyzed_at": "2026-12-10T22:54:42.144166+00:00"
+  },
+  {
+    "id": "4a8477c1ba3d9ac2",
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مجلس الحكومة يصادق على مشروع قانون يتعلق بمدونة التجارة - أكادير انفو - Agadir info",
+    "url": "https://agadirinfo.ma/136730.html",
+    "author": "اكادير انفو",
+    "published_at": "2026-12-10",
+    "first_seen_at": "2026-12-10T22:54:42.144166+00:00",
+    "last_checked_at": "2026-12-10T22:54:42.144166+00:00",
+    "language": "ar",
+    "excerpt": "خبار بلاديمجلس الحكومة يصادق على مشروع قانون يتعلق بمدونة التجارة صادق مجلس الحكومة، اليوم الخميس، على مشروع قانون رقم 62.26 بتتميم بعض مواد القانون 15.95",
+    "word_count": 231,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "مشروع قانون"
+          ]
+        },
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "بلاغ",
+            "بيان"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: السياسات والحصيلة الحكومية, التصريحات والمواقف السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_151620ee164a",
+    "stance_analyzed_at": "2026-12-10T22:54:42.144166+00:00"
+  },
+  {
+    "id": "c1e542b24255fd6d",
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "ولادة ثلاثة ثعابين من الأناكوندا الخضراء بمنتزه كروكوبارك بأكادير",
+    "url": "https://ar.yabiladi.com/articles/details/210266/%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%AB%D8%B9%D8%A7%D8%A8%D9%8A%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D9%86%D8%A7%D9%83%D9%88%D9%86%D8%AF%D8%A7.html",
+    "author": "Yabiladi com; هيئة التحرير",
+    "published_at": "2026-12-10",
+    "first_seen_at": "2026-12-10T22:54:42.144166+00:00",
+    "last_checked_at": "2026-12-10T22:54:42.144166+00:00",
+    "language": "ar",
+    "excerpt": "شهد منتزه \"كروكوبارك\" بأكادير، مؤخرا، ولادة ثلاثة صغار من ثعابين الأناكوندا، مما يتيح للزوار فرصة مشاهدة هذه الثعابين الصغيرة وتتبع نموها نحو مرحلة البلوغ. وأوضح",
+    "word_count": 219,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد",
+            "بلاغ"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: التصريحات والمواقف السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_c1e542b24255",
+    "stance_analyzed_at": "2026-12-10T22:54:42.144166+00:00"
+  },
+  {
     "id": "12a6cf2bdebb1ebd",
     "source_id": "agadirino",
     "source_name": "أكاديرينو",
