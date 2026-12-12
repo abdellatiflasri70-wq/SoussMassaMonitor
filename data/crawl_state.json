@@ -29496,5 +29496,75 @@
     "title": "رخص القيادة المغربية في إسبانيا: ماذا يقول القانون بعد تصريحات سيلفيا أوريولس؟",
     "status": "excluded",
     "checked_at": "2026-12-11T15:14:42.861798+00:00"
+  },
+  "https://agadirinfo.ma/136775.html": {
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "انعقاد الدورة الثانية عشرة للجنة الوطنية للاستثمارات برئاسة فاطمة الزهراء المنصوري - أكادير انفو - Agadir info",
+    "status": "excluded",
+    "checked_at": "2026-12-12T09:40:25.010489+00:00"
+  },
+  "https://tiznit24.com/?p=197328": {
+    "source_id": "tiznit24",
+    "source_name": "تيزنيت24",
+    "title": "مجموعة الجماعات الترابية “تيزنيت الكبرى” تصادق بالإجماع على اتفاقيات إطلاق مشروع النقل بين الجماعات",
+    "status": "excluded",
+    "checked_at": "2026-12-12T09:40:25.010489+00:00"
+  },
+  "https://al3omk.com/1218517.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "صراع الشرعيات داخل الحركة الإسلامية المعاصرة: قراءة مقارنة في (الحصاد المر) و(الخونة)",
+    "status": "excluded",
+    "checked_at": "2026-12-12T09:40:25.010489+00:00"
+  },
+  "https://ar.le360.ma/politique/W7Y22H7GWZBXVBUDYXKKU6TOGA": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "تفاصيل استقالة أسماء اغلالو من حزب «الأحرار»",
+    "status": "excluded",
+    "checked_at": "2026-12-12T09:40:25.010489+00:00"
+  },
+  "https://ar.le360.ma/politique/XJUKAZJNSFD4DFXSAXXL2URFPA": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "العلاقات مع المغرب: لشبونة تعزز شراكتها ومدريد تضطرب",
+    "status": "excluded",
+    "checked_at": "2026-12-12T09:40:25.010489+00:00"
+  },
+  "https://fr.le360.ma/politique/conflit-taxis-applications-le-gouvernement-sort-de-sa-reserve_CJ4H2R74OFEQZHBWRMRAFG45VA": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Conflit taxis-applications: le gouvernement sort de sa réserve",
+    "status": "excluded",
+    "checked_at": "2026-12-12T09:40:25.010489+00:00"
+  },
+  "https://www.assahifa.com/%d8%a8%d8%b9%d8%af%d9%85%d8%a7-%d8%b8%d9%84%d8%aa-%d9%85%d9%82%d8%aa%d8%b1%d8%ad%d8%a7%d8%aa%d9%87-%d8%a7%d9%84%d8%b3%d8%a7%d8%a8%d9%82%d8%a9-%d9%85%d8%b1%d9%83%d9%88%d9%86%d8%a9-%d9%81%d9%8a-%d8%a7": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "بعدما ظلت مقترحاته السابقة مركونة في الرفوف.. تحالف اليسار يضع ملف العفو العام عن معتقلي الاحتجاجات مجددا أمام البرلمان",
+    "status": "excluded",
+    "checked_at": "2026-12-12T09:40:25.010489+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210354/israel-yair-lapid-evoque-avec.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Israël : Yaïr Lapid évoque avec Bourita la relance du Forum du Néguev",
+    "status": "excluded",
+    "checked_at": "2026-12-12T09:40:25.010489+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210343/trois-chercheuses-marocaines-recompensees-prix.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Trois chercheuses marocaines récompensées par les prix scientifiques L’Oréal-UNESCO",
+    "status": "excluded",
+    "checked_at": "2026-12-12T09:40:25.010489+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210339/maroc-sicile-signent-partenariat-commercial.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le Maroc et la Sicile signent un partenariat commercial de trois ans",
+    "status": "excluded",
+    "checked_at": "2026-12-12T09:40:25.010489+00:00"
   }
 }
