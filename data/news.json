@@ -1,5 +1,568 @@
 [
   {
+    "id": "fcb4402587db90cb",
+    "source_id": "agadir24",
+    "source_name": "أكادير24",
+    "title": "من يخلف عزيز أخنوش في أكادير؟ مصطفى بودرقة ينفرد بالترشح لرئاسة المجلس الجماعي | agadir24.info",
+    "url": "https://agadir24.info/%D9%85%D9%86-%D9%8A%D8%AE%D9%84%D9%81-%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D8%AE%D9%86%D9%88%D8%B4-%D9%81%D9%8A-%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1%D8%9F-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%A8%D9%88%D8%AF.html",
+    "author": "أكادير",
+    "published_at": "2026-12-14",
+    "first_seen_at": "2026-12-15T13:59:56.202630+00:00",
+    "last_checked_at": "2026-12-15T13:59:56.202630+00:00",
+    "language": "ar",
+    "excerpt": "أُغلق اليوم الاثنين 14 دجنبر الجاري باب إيداع الترشيحات للتنافس على رئاسة مجلس جماعة أكادير، بتسجيل ترشيح مصطفى بودرقة، النائب الأول السابق للرئيس، كمرشح وحيد",
+    "word_count": 242,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "ماسة"
+      ]
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        },
+        {
+          "id": "person_017",
+          "name": "سعيد أمزازي",
+          "tier": "priority"
+        },
+        {
+          "id": "person_032",
+          "name": "مصطفى بودرقة",
+          "tier": "secondary"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "ترشح",
+            "الترشح",
+            "مرشح",
+            "تزكية"
+          ]
+        },
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "انتخابات"
+          ]
+        },
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالته"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 5,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عزيز أخنوش, سعيد أمزازي, مصطفى بودرقة",
+        "مواضيع سياسية: الترشح والتزكية, المجالس المنتخبة والتدبير المحلي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 5,
+        "editorial_segment_count": 4,
+        "reported_segment_count": 1,
+        "evidence": []
+      },
+      {
+        "target_id": "person_017",
+        "target_type": "person",
+        "target_name": "سعيد أمزازي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_032",
+        "target_type": "person",
+        "target_name": "مصطفى بودرقة",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 3,
+        "editorial_segment_count": 3,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_fcb4402587db",
+    "stance_analyzed_at": "2026-12-15T13:59:56.202630+00:00"
+  },
+  {
+    "id": "1befc506cc48d8ef",
+    "source_id": "agadirino",
+    "source_name": "أكاديرينو",
+    "title": "السعدي ينتقد خطاب أحزاب الحكومة ويعتبر المعارضة اختباراً للالتزام بمشروع الأحرار - agadirino.ma",
+    "url": "https://agadirino.ma/2026/12/14/%D8%A7%D9%84%D8%B3%D8%B9%D8%AF%D9%8A-%D9%8A%D9%86%D8%AA%D9%82%D8%AF-%D8%AE%D8%B7%D8%A7%D8%A8-%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9",
+    "author": "Driss Driss",
+    "published_at": "2026-12-14",
+    "first_seen_at": "2026-12-15T13:59:56.202630+00:00",
+    "last_checked_at": "2026-12-15T13:59:56.202630+00:00",
+    "language": "ar",
+    "excerpt": "انتقد لحسن السعدي، عضو المكتب السياسي لحزب التجمع الوطني للأحرار، خطاب بعض مكونات الحكومة الحالية بشأن نتائج الانتخابات التشريعية الأخيرة، معتبراً أن حصول الحزب على",
+    "word_count": 316,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أيت باها"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_006",
+          "name": "لحسن السعدي",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "results_polls",
+          "name": "النتائج والاستطلاعات الانتخابية",
+          "hits": [
+            "نتائج الانتخابات",
+            "النتائج الانتخابية"
+          ]
+        },
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "انتقد",
+            "اعتبر"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "الحصيلة الحكومية",
+            "الأغلبية الحكومية"
+          ]
+        },
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "انتخابية",
+            "الاستحقاقات الانتخابية",
+            "الاستحقاقات"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 7,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: لحسن السعدي",
+        "مواضيع سياسية: النتائج والاستطلاعات الانتخابية, التصريحات والمواقف السياسية, السياسات والحصيلة الحكومية, الانتخابات والاقتراع"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 5,
+        "editorial_segment_count": 3,
+        "reported_segment_count": 2,
+        "evidence": []
+      },
+      {
+        "target_id": "person_006",
+        "target_type": "person",
+        "target_name": "لحسن السعدي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_1befc506cc48",
+    "stance_analyzed_at": "2026-12-15T13:59:56.202630+00:00"
+  },
+  {
+    "id": "d6222f894d3dea03",
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "بلاغ من الديوان الملكي: جلالة الملك محمد السادس يترأس مجلسا وزاريا - أكادير انفو - Agadir info",
+    "url": "https://agadirinfo.ma/136862.html",
+    "author": "اكادير انفو",
+    "published_at": "2026-12-14",
+    "first_seen_at": "2026-12-15T13:59:56.202630+00:00",
+    "last_checked_at": "2026-12-15T13:59:56.202630+00:00",
+    "language": "ar",
+    "excerpt": "أنشطة ملكيةبلاغ من الديوان الملكي: جلالة الملك محمد السادس يترأس مجلسا وزاريا ترأس صاحب الجلالة الملك محمد السادس، نصره الله، اليوم الاثنين بالقصر الملكي بالرباط،",
+    "word_count": 1507,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "بلاغ",
+            "أكد"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "انتخابات",
+            "استحقاقات"
+          ]
+        },
+        {
+          "id": "legal_accountability",
+          "name": "المتابعات والعزل والمحاسبة",
+          "hits": [
+            "ربط المسؤولية بالمحاسبة"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "مشروع قانون"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: التصريحات والمواقف السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_d6222f894d3d",
+    "stance_analyzed_at": "2026-12-15T13:59:56.202630+00:00"
+  },
+  {
+    "id": "b5c501af6be9a396",
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Santé. Un «affront»: la colère du Roi contre l’état «déplorable», «injustifié» et «inacceptable» des hôpitaux",
+    "url": "https://fr.le360.ma/politique/sante-un-affront-la-colere-du-roi-contre-letat-deplorable-injustifie-et-inacceptable-du-secteur_IF3XRBZAEFAEXLHIFP7A4NTHLU",
+    "author": "Tarik Qattab",
+    "published_at": "2026-12-14",
+    "first_seen_at": "2026-12-15T13:59:56.202630+00:00",
+    "last_checked_at": "2026-12-15T13:59:56.202630+00:00",
+    "language": "fr",
+    "excerpt": "Le Conseil des ministres touchait à sa fin ce lundi 14 décembre au Palais royal de Rabat. C’est à ce moment que le roi Mohammed",
+    "word_count": 1190,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أكادير",
+        "ماسة"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_031",
+          "name": "فوزي لقجع",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "gouvernement",
+            "ministre"
+          ]
+        },
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "communiqué",
+            "affirme"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 4,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: فوزي لقجع",
+        "مواضيع سياسية: السياسات والحصيلة الحكومية, التصريحات والمواقف السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_031",
+        "target_type": "person",
+        "target_name": "فوزي لقجع",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_b5c501af6be9",
+    "stance_analyzed_at": "2026-12-15T13:59:56.202630+00:00"
+  },
+  {
+    "id": "ba903ccb528c2cdf",
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Maroc : Le roi Mohammed VI dénonce une fracture sanitaire",
+    "url": "https://www.yabiladi.com/articles/details/210618/maroc-mohammed-denonce-fracture-sanitaire.html",
+    "author": "Yabiladi com; Mohamed Ezzouak",
+    "published_at": "2026-12-14",
+    "first_seen_at": "2026-12-15T13:59:56.202630+00:00",
+    "last_checked_at": "2026-12-15T13:59:56.202630+00:00",
+    "language": "fr",
+    "excerpt": "Le constat royal ne laisse guère de place à l’euphémisme. Au terme du Conseil des ministres du 14 décembre, Mohammed VI a directement interpellé le",
+    "word_count": 957,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أكادير",
+        "ماسة"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "gouvernement",
+            "ministre"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "affirme",
+            "critique"
+          ]
+        },
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "régionales"
+          ]
+        },
+        {
+          "id": "party_activity",
+          "name": "الأنشطة والتنظيمات الحزبية",
+          "hits": [
+            "coordination"
+          ]
+        },
+        {
+          "id": "alliances_conflicts",
+          "name": "التحالفات والخلافات السياسية",
+          "hits": [
+            "tensions"
+          ]
+        },
+        {
+          "id": "legal_accountability",
+          "name": "المتابعات والعزل والمحاسبة",
+          "hits": [
+            "corruption"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_ba903ccb528c",
+    "stance_analyzed_at": "2026-12-15T13:59:56.202630+00:00"
+  },
+  {
     "id": "506eb071d0500e66",
     "source_id": "chtoukapress",
     "source_name": "اشتوكة بريس",
