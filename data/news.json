@@ -1,5 +1,244 @@
 [
   {
+    "id": "e8491dd12f94cd09",
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "مشروع قانون يوسع نظام المقاطعات",
+    "url": "https://www.hespress.com/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%8A%D9%88%D8%B3%D8%B9-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B7%D8%B9%D8%A7%D8%AA-1856796.html",
+    "author": "هسبريس",
+    "published_at": "2026-12-16",
+    "first_seen_at": "2026-12-16T21:08:23.424543+00:00",
+    "last_checked_at": "2026-12-16T21:08:23.424543+00:00",
+    "language": "ar",
+    "excerpt": "وسع مشروع القانون التنظيمي رقم 078.26، الذي يقضي بتغيير وتتميم القوانين التنظيمية المتعلقة بالجماعات الترابية، نطاق تطبيق نظام المقاطعات ليشمل ست مدن جديدة. وتشمل المدن",
+    "word_count": 388,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "الترشح",
+            "تزكية",
+            "رأس اللائحة"
+          ]
+        },
+        {
+          "id": "legal_accountability",
+          "name": "المتابعات والعزل والمحاسبة",
+          "hits": [
+            "ربط المسؤولية بالمحاسبة",
+            "عزل"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "مشروع قانون"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "عضو المجلس",
+            "جماعة ترابية"
+          ]
+        },
+        {
+          "id": "results_polls",
+          "name": "النتائج والاستطلاعات الانتخابية",
+          "hits": [
+            "عدد الأصوات"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 4,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: الترشح والتزكية, المتابعات والعزل والمحاسبة, السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_e8491dd12f94",
+    "stance_analyzed_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  {
+    "id": "2e454811a26e5ab9",
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "مقرب من شوكي: الطالبي يتنصل من المسؤولية ويهدد وحدة \"الأحرار\"",
+    "url": "https://www.hespress.com/%D9%85%D9%82%D8%B1%D8%A8-%D9%85%D9%86-%D8%B4%D9%88%D9%83%D9%8A-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8%D9%8A-%D9%8A%D8%AA%D9%86%D8%B5%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A-1856706.html",
+    "author": "هسبريس",
+    "published_at": "2026-12-16",
+    "first_seen_at": "2026-12-16T21:08:23.424543+00:00",
+    "last_checked_at": "2026-12-16T21:08:23.424543+00:00",
+    "language": "ar",
+    "excerpt": "أثارت التصريحات الأخيرة لرشيد الطالبي العلمي، القيادي في حزب التجمع الوطني للأحرار، موجة من الاستياء في أوساط حزبية، وفق ما كشفه مصدر مقرب من رئيس",
+    "word_count": 711,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_028",
+          "name": "رشيد الطالبي العلمي",
+          "tier": "priority"
+        },
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "انتخابية",
+            "الاستحقاقات الانتخابية",
+            "الاستحقاقات"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد",
+            "اعتبر"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "الحصيلة الحكومية",
+            "رئيس الحكومة"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 6,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: رشيد الطالبي العلمي, عزيز أخنوش",
+        "مواضيع سياسية: الانتخابات والاقتراع"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "unclear",
+        "label_ar": "غير واضح",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 1,
+        "mention_count": 5,
+        "editorial_segment_count": 3,
+        "reported_segment_count": 2,
+        "evidence": [
+          "انتقادات"
+        ]
+      },
+      {
+        "target_id": "person_028",
+        "target_type": "person",
+        "target_name": "رشيد الطالبي العلمي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      },
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_2e454811a26e",
+    "stance_analyzed_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  {
     "id": "1a7c7a58890ad666",
     "source_id": "al3omk",
     "source_name": "العمق المغربي",
@@ -241,6 +480,68 @@
     "stances": [],
     "event_id": "evt_5028687a33e4",
     "stance_analyzed_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  {
+    "id": "f75bd7a31092692d",
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Douar Talat Zguaght: don japonais pour le financement d’un projet d’accès durable à l’eau potable",
+    "url": "https://fr.le360.ma/politique/douar-talat-zguaght-don-japonais-pour-le-financement-dun-projet-dacces-durable-a-leau-potable_QQVETIOC6JHXLIDFQV77YFZZOI",
+    "author": "Mohamed Chakir Alaoui; Yassine Mannan",
+    "published_at": "2026-12-15",
+    "first_seen_at": "2026-12-16T21:08:23.424543+00:00",
+    "last_checked_at": "2026-12-16T21:08:23.424543+00:00",
+    "language": "fr",
+    "excerpt": "Un contrat de don d’un montant de 50.083 euros a été signé ce mardi 15 décembre 2026 entre Nakata Masahiro, ambassadeur du Japon au Maroc,",
+    "word_count": 333,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "تزنيت"
+      ],
+      "primary_places": [
+        "تزنيت"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "communiqué"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: التصريحات والمواقف السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_f75bd7a31092",
+    "stance_analyzed_at": "2026-12-16T21:08:23.424543+00:00"
   },
   {
     "id": "fcb4402587db90cb",

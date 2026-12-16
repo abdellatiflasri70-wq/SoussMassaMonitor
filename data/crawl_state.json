@@ -30322,5 +30322,187 @@
     "title": "بنك المغرب يقرر الإبقاء على سعر الفائدة الرئيسي دون تغيير عند 2,25 في المائة",
     "status": "excluded",
     "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://agadirinfo.ma/136899.html": {
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "رئيسة الحكومة فاطمة الزهراء المنصوري تستقبل وزير خارجية دولة الكويت - أكادير انفو - Agadir info",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.hespress.com/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d9%8a%d9%88%d8%b3%d8%b9-%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d9%82%d8%a7%d8%b7%d8%b9%d8%a7%d8%aa-1856796.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "مشروع قانون يوسع نظام المقاطعات",
+    "status": "accepted",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.hespress.com/%d9%85%d9%82%d8%b1%d8%a8-%d9%85%d9%86-%d8%b4%d9%88%d9%83%d9%8a-%d8%a7%d9%84%d8%b7%d8%a7%d9%84%d8%a8%d9%8a-%d9%8a%d8%aa%d9%86%d8%b5%d9%84-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%b3%d8%a4%d9%88%d9%84%d9%8a-1856706.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "مقرب من شوكي: الطالبي يتنصل من المسؤولية ويهدد وحدة \"الأحرار\"",
+    "status": "accepted",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://snrtnews.com/fr/article/mme-el-mansouri-recoit-le-ministre-des-affaires-etrangeres-de-letat-du-koweit-164293": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Mme El Mansouri reçoit le ministre des Affaires étrangères de l'Etat du Koweït",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://snrtnews.com/fr/article/haute-commission-mixte-maroc-koweit-volonte-commune-de-renforcer-la-cooperation-dans": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Haute Commission mixte Maroc-Koweït : Volonté commune de renforcer la coopération dans différents domaines",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://fr.le360.ma/politique/mariage-des-mineures-a-rebours-de-lhistoire-benkirane-provoque-un-nouveau-tolle_YFG5TXO2OBDMZKG6H6QR2XL4JM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Mariage des mineures: à rebours de l’Histoire, Benkirane provoque un nouveau tollé",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://fr.le360.ma/politique/mustapha-lakhsem-condamne-pour-faux-et-usage-de-faux-relaxe-du-chef-de-dilapidation-de-deniers_34P37GOVHBDZNPUBBTA2G67OOM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Mustapha Lakhsem condamné pour faux et usage de faux, relaxé du chef de dilapidation de deniers publics",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://fr.le360.ma/politique/douar-talat-zguaght-don-japonais-pour-le-financement-dun-projet-dacces-durable-a-leau-potable_QQVETIOC6JHXLIDFQV77YFZZOI": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Douar Talat Zguaght: don japonais pour le financement d’un projet d’accès durable à l’eau potable",
+    "status": "accepted",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.assahifa.com/%d8%aa%d9%88%d8%b3%d9%8a%d8%b9-%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d9%82%d8%a7%d8%b7%d8%b9%d8%a7%d8%aa-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a3%d9%83%d8%a7%d8%af%d9%8a%d8%b1-%d9%88": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "توسيع نظام المقاطعات بالمغرب: أكادير وتطوان ومكناس ووجدة والقنيطرة أبرز المدن المرشحة للانضمام إلى القائمة.. وتوقعات بإعادة تقسيم طنجة لـ6 مجالس عوض 4",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.assahifa.com/%d9%85%d8%b2%d9%88%d8%b1-%d8%a7%d8%aa%d9%87%d9%85-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a8%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%aa%d8%ac%d9%87": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "مزور اتهم فرنسا باستهداف المملكة.. المغرب يتجه لطي صفحة الشراكة مع الأوروبيين في مجال صناعة السيارات والعمل على مشاريع جديدة تسلم الرباط مفاتيح القرار",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.assahifa.com/%d8%a7%d9%84%d8%a8%d9%8a%d8%ac%d9%8a%d8%af%d9%8a-%d9%8a%d8%b3%d8%a7%d8%a6%d9%84-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-%d8%ad%d9%88%d9%84-%d9%88%d9%81%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "البيجيدي يسائل وزير الصحة حول وفيات المرضى بالمستشفى الجامعي لفاس",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210788/salima-naji-distinguee-l-universite-catholique.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Salima Naji distinguée par l’Université catholique de Louvain",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210780/handicap-maroc-enquete-mesure-prevalence.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Handicap au Maroc : une enquête mesure une prévalence de 8,6% en 2026",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210779/smit-presente-rabat-strategie-d-investissement.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "La SMIT présente à Rabat sa stratégie d’investissement touristique 2027-2031",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210776/reforme-sante-centre-d-une-reunion.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "La réforme de la santé au centre d’une réunion des groupements territoriaux et des agences",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210775/projet-data-centers-verts-dakhla.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le projet de data centers verts à Dakhla examiné par son comité de suivi",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210757/bank-al-maghrib-reporte-ciblage-l-inflation.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Bank Al-Maghrib reporte le ciblage de l’inflation à janvier 2028",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210745/koweit-reaffirme-rabat-soutien-plan.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le Koweït réaffirme à Rabat son soutien au plan d’autonomie pour le Sahara",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210740/74software-prevoit-transferer-activites-services.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "74Software prévoit de transférer ses activités de services au Maroc à Sopra Steria",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210731/fonds-danois-moller-capital-prend.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le fonds danois A.P. Moller Capital prend une participation majoritaire dans le groupe marocain Globex",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210722/ancien-ministre-israelien-d-origine-marocaine.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Un ancien ministre israélien d’origine marocaine pressenti pour le poste d’ambassadrice à Rabat",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210732/إيه-بي-مولر-كابيتال-تستحوذ.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "إيه بي مولر كابيتال تستحوذ على حصة أغلبية في غلوبكس المغربية",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210770/مونديال-2030-الفيفا-يؤكد-تأهل.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "مونديال 2030: الفيفا يؤكد تأهل المغرب تلقائيا ويخصص 8 مقاعد مباشرة لباقي منتخبات إفريقيا",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210723/وزير-إسرائيلي-سابق-من-أصل.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "وزير إسرائيلي سابق من أصل مغربي مرشح لمنصب سفير بلاده في الرباط",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210716/بولت-تصل-إلى-الدار-البيضاء.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "بولت تصل إلى الدار البيضاء وسط صراع بين سيارات الأجرة وخدمات النقل عبر التطبيقات",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210701/العدل-والإحسان-والتوحيد-والإصلاح-تنتقدان.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "العدل والإحسان والتوحيد والإصلاح تنتقدان تعيين سفيرة لدى إسرائيل",
+    "status": "excluded",
+    "checked_at": "2026-12-16T21:08:23.424543+00:00"
   }
 }
