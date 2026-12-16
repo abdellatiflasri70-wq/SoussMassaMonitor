@@ -30133,5 +30133,194 @@
     "title": "وزارة النقل واللوجيستيك تطلق منصة MATAS لرقمنة مسطرة منح تراخيص حقوق النقل الجوي",
     "status": "excluded",
     "checked_at": "2026-12-15T13:59:56.202630+00:00"
+  },
+  "https://snrtnews.com/fr/article/sante-coordination-ressources-humaines-et-qualite-des-soins-au-coeur-dune-reunion": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Santé : Coordination, ressources humaines et qualité des soins au cœur d'une réunion ministérielle",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://snrtnews.com/fr/article/la-cgem-recoit-m-fouzi-lekjaa-pour-echanger-autour-de-la-loi-de-finances-2027-et-des": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "La CGEM reçoit M. Fouzi Lekjaa pour échanger autour de la Loi de Finances 2027 et des leviers d’accélération de l’investissement",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://alyaoum24.com/2064925.html": {
+    "source_id": "alyaoum24",
+    "source_name": "اليوم24",
+    "title": "لقجع يوقع اتفاقيات تمويل استراتيجية مع البنك الألماني للتنمية بغلاف مالي بلغ 501 مليون أورو – اليوم 24",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://alyaoum24.com/2064843.html": {
+    "source_id": "alyaoum24",
+    "source_name": "اليوم24",
+    "title": "بنك المغرب: قراءة نقدية في بيان لا جديد فيه – اليوم 24",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://al3omk.com/1219402.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "جماعة أكادير تستعد لما بعد أخنوش والسلطات تحدد موعد انتخاب خلفه",
+    "status": "accepted",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://al3omk.com/1219325.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "الجواهري: الفاتورة الطاقية ستبلغ 154 مليار درهم والسياسة النقدية لا تخضع لحاجيات الخزينة",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://al3omk.com/1219220.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "أكد التحام السينما بقضايا المجتمع.. الجباري: “الهايبوش” إنصات لأحلام الأطفال الصامتة",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://fr.le360.ma/societe/taxe-sur-lalcool-le-rni-sinterroge-sur-les-priorites-du-gouvernement_UVP6QF63EVHTHC66V6A757EKLE": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Taxe sur l’alcool: le RNI s’interroge sur les priorités du gouvernement",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://fr.le360.ma/politique/pouvoir-dachat-lekjaa-devoile-les-mesures-sociales-et-fiscales-du-gouvernement_SQDNS2CPDZAYTOTXMBGIBSR5DQ": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Pouvoir d’achat: Lekjaa dévoile les mesures sociales et fiscales du gouvernement",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://fr.le360.ma/politique/darkoum-hadi-comment-six-ans-apres-la-signature-de-laccord-tripartite-le-maroc-et-israel-font-le_75RPH2L3CNGE3BRXZV4RVQGZ7Q": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "«Darkoum hadi»: comment, six ans après la signature de l’accord tripartite, le Maroc et Israël font le plein de bonnes nouvelles",
+    "status": "accepted",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://fr.le360.ma/politique/feijoo-et-le-maroc-le-bluff-avant-meme-la-partie_FPWD7GYGZRASLI6Z4YVCJS4UKM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Feijóo et le Maroc: le bluff avant même la partie",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://fr.le360.ma/politique/zineb-bentahila-premiere-ambassadrice-du-maroc-en-israel_UBQP7LPWJBD4VNFHEBFDO4UWBM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Zineb Bentahila, première ambassadrice du Maroc en Israël",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://www.assahifa.com/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%aa%d9%87%d9%86%d8%a6%d8%a9-%d9%88%d8%aa%d8%b9%d9%8a%d9%8a%d9%86%d9%8c-%d9%84%d9%84%d8%b3%d9%81%d9%8a%d8%b1%d8%a9-%d9%88%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d8%af-%d9%84": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "رسالة تهنئة وتعيينٌ للسفيرة وانتقاد لائتلاف نتنياهو.. لماذا مر المغرب إلى السرعة القصوى في تطوير علاقاته الدبلوماسية مع إسرائيل في عهد آيزنكوت؟",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://www.assahifa.com/%d9%84%d8%ac%d9%86%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%a8%d9%80%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d8%a7%d8%b1%d9%8a%d9%86-%d8%aa%d8%aa%d8%a8%d9%86%d9%89-%d9%82%d9%88%d8%a7%d9%86": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "لجنة المالية بـالمستشارين تتبنى قوانين المعاشات.. ولقجع: زيادات 2027 مرحلةٌ أولى",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://www.assahifa.com/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d8%a7%d9%84%d8%aa%d9%88%d9%86%d8%b3%d9%8a-%d9%8a%d8%a4%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d8%a4%d8%a8%d8%af-%d9%84%d8%b1%d8%a7%d8%b4%d8%af-%d8%a7%d9%84%d8%ba%d9%86": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "القضاء التونسي يؤيد المؤبد لراشد الغنوشي ويحكم على رئيس الحكومة السابق علي العريض بـ47 عاما",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210683/escapades-d-annee-font-plein-dans.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Les escapades de fin d’année font le plein dans les montagnes marocaines",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210686/film-marocain-calle-malaga-nomme.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le film marocain «Calle Malaga» nommé aux Goya",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210671/bank-al-maghrib-prevoit-inflation-2026.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Bank Al-Maghrib prévoit une inflation de 0,7% en 2026",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210661/hamas-denonce-nomination-nouvel-ambassadeur.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le Hamas dénonce la nomination du nouvel ambassadeur du Maroc en Israël",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210666/sefrou-mustapha-lakhssam-condamne-trois.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Sefrou : Mustapha Lakhssam condamné à trois mois de prison avec sursis",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/210652/maroc-obtient-millions-d-euros-financements.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le Maroc obtient 500 millions d’euros de financements allemands pour l’eau, le climat et les réformes",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210664/صفرو-إدانة-مصطفى-لخصم-بثلاثة.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "صفرو: إدانة مصطفى لخصم بثلاثة أشهر موقوفة التنفيذ وتبرئته من تبديد أموال عمومية",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210684/إقبال-واسع-على-رحلات-نهاية.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "إقبال واسع على رحلات نهاية السنة إلى جبال المغرب",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210690/المكتب-الوطني-للسكك-الحديدية-ينقل.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر حتى متم نونبر 2026",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210654/المغرب-يوقع-اتفاقيات-تمويل-مع.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "المغرب يوقع اتفاقيات تمويل مع بنك التنمية الألماني بقيمة 500 مليون يورو",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210663/بنك-المغرب-يتوقع-بلوغ-النمو.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "بنك المغرب يتوقع بلوغ النمو الاقتصادي 4,3 في المائة سنة 2026",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210662/بنك-المغرب-يقرر-الإبقاء-على.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "بنك المغرب يقرر الإبقاء على سعر الفائدة الرئيسي دون تغيير عند 2,25 في المائة",
+    "status": "excluded",
+    "checked_at": "2026-12-16T08:38:32.587938+00:00"
   }
 }
