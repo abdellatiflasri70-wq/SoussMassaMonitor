@@ -1,25 +1,25 @@
 {
-  "run_at": "2026-12-16T21:08:23.424543+00:00",
+  "run_at": "2026-12-17T05:58:48.508650+00:00",
   "sources": 18,
-  "links_discovered": 175,
-  "known_skipped": 145,
-  "new_candidates": 30,
-  "extraction_success": 26,
+  "links_discovered": 168,
+  "known_skipped": 162,
+  "new_candidates": 6,
+  "extraction_success": 2,
   "extraction_failed": 4,
-  "new_articles": 3,
+  "new_articles": 0,
   "updated_articles": 0,
-  "excluded": 23,
+  "excluded": 2,
   "total_saved": 455,
   "events": 442,
-  "errors": 6,
+  "errors": 7,
   "source_details": [
     {
       "source_name": "Le360",
       "links_discovered": 11,
-      "known_skipped": 8,
-      "new_candidates": 3,
-      "extraction_success": 3,
-      "accepted": 1,
+      "known_skipped": 9,
+      "new_candidates": 2,
+      "extraction_success": 2,
+      "accepted": 0,
       "excluded": 2,
       "errors": 0
     },
@@ -35,12 +35,12 @@
     },
     {
       "source_name": "SNRTnews",
-      "links_discovered": 4,
-      "known_skipped": 2,
-      "new_candidates": 2,
-      "extraction_success": 2,
+      "links_discovered": 3,
+      "known_skipped": 3,
+      "new_candidates": 0,
+      "extraction_success": 0,
       "accepted": 0,
-      "excluded": 2,
+      "excluded": 0,
       "errors": 0
     },
     {
@@ -55,22 +55,22 @@
     },
     {
       "source_name": "Yabiladi",
-      "links_discovered": 21,
-      "known_skipped": 6,
-      "new_candidates": 15,
-      "extraction_success": 15,
+      "links_discovered": 20,
+      "known_skipped": 20,
+      "new_candidates": 0,
+      "extraction_success": 0,
       "accepted": 0,
-      "excluded": 15,
+      "excluded": 0,
       "errors": 0
     },
     {
       "source_name": "أكادير أنفو",
       "links_discovered": 8,
-      "known_skipped": 5,
-      "new_candidates": 3,
-      "extraction_success": 1,
+      "known_skipped": 6,
+      "new_candidates": 2,
+      "extraction_success": 0,
       "accepted": 0,
-      "excluded": 1,
+      "excluded": 0,
       "errors": 2
     },
     {
@@ -106,17 +106,17 @@
     {
       "source_name": "الصحيفة",
       "links_discovered": 3,
-      "known_skipped": 0,
-      "new_candidates": 3,
-      "extraction_success": 3,
+      "known_skipped": 3,
+      "new_candidates": 0,
+      "extraction_success": 0,
       "accepted": 0,
-      "excluded": 3,
+      "excluded": 0,
       "errors": 0
     },
     {
       "source_name": "العمق المغربي",
-      "links_discovered": 6,
-      "known_skipped": 6,
+      "links_discovered": 4,
+      "known_skipped": 4,
       "new_candidates": 0,
       "extraction_success": 0,
       "accepted": 0,
@@ -125,8 +125,8 @@
     },
     {
       "source_name": "اليوم24",
-      "links_discovered": 5,
-      "known_skipped": 4,
+      "links_discovered": 4,
+      "known_skipped": 3,
       "new_candidates": 1,
       "extraction_success": 0,
       "accepted": 0,
@@ -185,13 +185,13 @@
     },
     {
       "source_name": "هسبريس",
-      "links_discovered": 2,
+      "links_discovered": 0,
       "known_skipped": 0,
-      "new_candidates": 2,
-      "extraction_success": 2,
-      "accepted": 2,
+      "new_candidates": 0,
+      "extraction_success": 0,
+      "accepted": 0,
       "excluded": 0,
-      "errors": 0
+      "errors": 1
     }
   ]
 }

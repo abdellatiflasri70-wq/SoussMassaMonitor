@@ -30504,5 +30504,19 @@
     "title": "العدل والإحسان والتوحيد والإصلاح تنتقدان تعيين سفيرة لدى إسرائيل",
     "status": "excluded",
     "checked_at": "2026-12-16T21:08:23.424543+00:00"
+  },
+  "https://ar.le360.ma/politique/5R65U4DMIFEOHLW4LIJC6VY37U": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "الانتخابات تؤجج حرب موائد الرحمان",
+    "status": "excluded",
+    "checked_at": "2026-12-17T05:58:48.508650+00:00"
+  },
+  "https://fr.le360.ma/economie/informel-tpme-substitution-aux-importations-le-menu-de-la-rencontre-lekjaa-patronat_AGIWDB5YANH7FPQIBDDQBR2GMA": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Informel, TPME, substitution aux importations: le menu de la rencontre Lekjaa-patronat",
+    "status": "excluded",
+    "checked_at": "2026-12-17T05:58:48.508650+00:00"
   }
 }
