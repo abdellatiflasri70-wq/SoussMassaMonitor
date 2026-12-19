@@ -31036,5 +31036,54 @@
     "title": "انتخاب التهامي الوزاني نقيبا لهيئة المحامين بالرباط",
     "status": "excluded",
     "checked_at": "2026-12-19T05:20:24.320345+00:00"
+  },
+  "https://ar.le360.ma/politique/WVN55KS67BB6DCP6VCADGFGQOU": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "بنطلحة الدكالي: تبون.. وحكاية الذئب والخروف والفيلسوف",
+    "status": "excluded",
+    "checked_at": "2026-12-19T12:19:38.975613+00:00"
+  },
+  "https://al3omk.com/1220354.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "عبد الله بوصوف… من إجهاض كرسي محمد السادس للإسلامولوجيا ومكتب رابطة الجامعات العربية والإسلامية إلى تعطيل الدرس الحسني: هل نحن أمام محاسبة رجل أم صراع خفي على النفوذ داخل الدولة؟",
+    "status": "excluded",
+    "checked_at": "2026-12-19T12:19:38.975613+00:00"
+  },
+  "https://www.assahifa.com/%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d9%84%d8%aa%d8%b4%d8%af%d9%8a%d8%af-%d8%b4%d8%b1%d9%88%d8%b7-%d8%a7%d9%84%d8%aa%d8%b1%d8%b4%d8%ad-%d9%84%d9%84%d8%a7%d9%86%d8%aa": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "الحكومة تتجه لتشديد شروط الترشح للانتخابات الترابية.. منع المعزولين لمدتين انتدابيتين وتوسيع حالات إقصاء المتابعين قضائيا",
+    "status": "excluded",
+    "checked_at": "2026-12-19T12:19:38.975613+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211053/oujda-lancement-travaux-centre-hospitalier.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Oujda : lancement des travaux du centre hospitalier régional",
+    "status": "excluded",
+    "checked_at": "2026-12-19T12:19:38.975613+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211044/marocaine-tuee-balle-devant-lieu.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Une Marocaine tuée par balle devant son lieu de travail, près de Chicago",
+    "status": "excluded",
+    "checked_at": "2026-12-19T12:19:38.975613+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211039/ryanair-ouvrira-liaison-directe-entre.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Ryanair ouvrira une liaison directe entre Dublin et Tanger en 2027",
+    "status": "excluded",
+    "checked_at": "2026-12-19T12:19:38.975613+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211033/إدانة-مسؤولين-عن-استقدام-عمال.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "إدانة مسؤولين عن استقدام عمال في فرنسا لاستغلالهم عمالًا زراعيين مغاربة",
+    "status": "excluded",
+    "checked_at": "2026-12-19T12:19:38.975613+00:00"
   }
 }
