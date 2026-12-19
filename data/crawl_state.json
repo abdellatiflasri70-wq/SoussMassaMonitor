@@ -31085,5 +31085,40 @@
     "title": "إدانة مسؤولين عن استقدام عمال في فرنسا لاستغلالهم عمالًا زراعيين مغاربة",
     "status": "excluded",
     "checked_at": "2026-12-19T12:19:38.975613+00:00"
+  },
+  "https://agadir24.info/%d8%a8%d8%b9%d8%af-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%a3%d8%ae%d9%86%d9%88%d8%b4-%d9%85%d8%b5%d8%b7%d9%81%d9%89-%d8%a8%d9%88%d8%af%d8%b1%d9%82%d8%a9-%d8%a3%d9%85%d8%a7%d9%85-%d8%a7%d8%ae.html": {
+    "source_id": "agadir24",
+    "source_name": "أكادير24",
+    "title": "بعد استقالة أخنوش.. مصطفى بودرقة أمام اختبار \"استكمال الأوراش الكبرى\" ورهان النهضة الثقافية في أكادير | agadir24.info",
+    "status": "accepted",
+    "checked_at": "2026-12-19T21:24:56.264123+00:00"
+  },
+  "https://ar.le360.ma/politique/RXKNGC4FIZDTVOV6RJASJLFWT4": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "برلماني يطالب بنعبد الله بمديرية مستقلة للتكوين المهني بجهة الداخلة",
+    "status": "excluded",
+    "checked_at": "2026-12-19T21:24:56.264123+00:00"
+  },
+  "https://fr.le360.ma/politique/taxe-sur-lalcool-pourquoi-le-parlement-a-allege-la-hausse-prevue-par-la-loi-de-finances-2027_3O2S6O5LUZFG7HQJCGOMHSMQR4": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Taxe sur l’alcool: pourquoi le Parlement a allégé la hausse prévue par la loi de finances 2027",
+    "status": "excluded",
+    "checked_at": "2026-12-19T21:24:56.264123+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211062/justice-lancement-plateforme-numerique-khadamat.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Justice : lancement de la plateforme numérique KHADAMAT",
+    "status": "excluded",
+    "checked_at": "2026-12-19T21:24:56.264123+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211063/liberation-anticipee-ouahbi-appelle-renforcer.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Libération anticipée : Ouahbi appelle à renforcer le suivi des détenus libérés",
+    "status": "excluded",
+    "checked_at": "2026-12-19T21:24:56.264123+00:00"
   }
 }
