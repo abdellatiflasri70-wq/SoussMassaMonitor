@@ -211,6 +211,185 @@
     "stance_analyzed_at": "2026-12-20T12:27:10.110147+00:00"
   },
   {
+    "id": "83c2304c4775030e",
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "À Agadir, Driss Lachgar règle ses comptes avec le PPS",
+    "url": "https://fr.le360.ma/politique/agadir-driss-lachgar-regle-ses-comptes-avec-le-pps_H7KWGVXJV5C2JPLHSSJN6LGFWU",
+    "author": "La Rédaction",
+    "published_at": "2026-12-20",
+    "first_seen_at": "2026-12-20T21:40:29.428083+00:00",
+    "last_checked_at": "2026-12-20T21:40:29.428083+00:00",
+    "language": "fr",
+    "excerpt": "Selon le quotidien Al Ahdath Al Maghribia dans son édition du lundi 21 décembre, la langue de Driss Lachgar s’est déliée vendredi soir dans l’amphithéâtre",
+    "word_count": 663,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "إنزكان أيت ملول"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "إنزكان"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "PPS",
+          "name": "حزب التقدم والاشتراكية"
+        },
+        {
+          "id": "USFP",
+          "name": "الاتحاد الاشتراكي للقوات الشعبية"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_020",
+          "name": "إدريس لشكر",
+          "tier": "priority"
+        },
+        {
+          "id": "person_021",
+          "name": "نبيل بنعبد الله",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "candidat",
+            "candidate"
+          ]
+        },
+        {
+          "id": "alliances_conflicts",
+          "name": "التحالفات والخلافات السياسية",
+          "hits": [
+            "coalition",
+            "majorité",
+            "différend"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "ministre"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "électorale",
+            "communales"
+          ]
+        },
+        {
+          "id": "internal_party_election",
+          "name": "انتخاب المسؤولين والهياكل الحزبية",
+          "hits": [
+            "secrétaire régional"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 7,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: حزب التقدم والاشتراكية, الاتحاد الاشتراكي للقوات الشعبية",
+        "شخصيات رئيسية: إدريس لشكر, نبيل بنعبد الله",
+        "مواضيع سياسية: الترشح والتزكية, التحالفات والخلافات السياسية, السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "PPS",
+        "target_type": "party",
+        "target_name": "حزب التقدم والاشتراكية",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 4,
+        "editorial_segment_count": 4,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "USFP",
+        "target_type": "party",
+        "target_name": "الاتحاد الاشتراكي للقوات الشعبية",
+        "label": "unclear",
+        "label_ar": "غير واضح",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 1,
+        "mention_count": 7,
+        "editorial_segment_count": 7,
+        "reported_segment_count": 0,
+        "evidence": [
+          "fraude"
+        ]
+      },
+      {
+        "target_id": "person_020",
+        "target_type": "person",
+        "target_name": "إدريس لشكر",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 6,
+        "editorial_segment_count": 4,
+        "reported_segment_count": 2,
+        "evidence": []
+      },
+      {
+        "target_id": "person_021",
+        "target_type": "person",
+        "target_name": "نبيل بنعبد الله",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 4,
+        "editorial_segment_count": 3,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_83c2304c4775",
+    "stance_analyzed_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  {
     "id": "79df7c7296efccf8",
     "source_id": "agadir24",
     "source_name": "أكادير24",

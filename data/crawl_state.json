@@ -31162,5 +31162,89 @@
     "title": "الصحراء على طاولة مباحثات أمريكية جزائرية في الجزائر",
     "status": "excluded",
     "checked_at": "2026-12-20T12:27:10.110147+00:00"
+  },
+  "https://www.chtoukapress.com/309577.html": {
+    "source_id": "chtoukapress",
+    "source_name": "اشتوكة بريس",
+    "title": "دراجات”الكواد” تستنفر ساكنة “تسكا أودرار” بجماعة تغازوت وشكايات الجمعيات تطالب بتدخل السلطات والدرك.",
+    "status": "excluded",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://www.hespress.com/%d8%b4%d9%88%d9%83%d9%8a-%d9%8a%d8%aa%d8%b9%d9%87%d8%af-%d8%a8%d8%a7%d9%84%d8%ad%d9%81%d8%a7%d8%b8-%d8%b9%d9%84%d9%89-%d9%88%d8%ad%d8%af%d8%a9-%d8%a7%d9%84%d8%a3%d8%ad%d8%b1%d8%a7%d8%b1-%d9%88-1859101.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "شوكي يتعهد بالحفاظ على \"وحدة الأحرار\" ويدعو إلى تجديد المشروع الحزبي",
+    "status": "excluded",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://www.hespress.com/%d8%a8%d8%b9%d8%af-%d8%aa%d8%b9%d9%8a%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d9%81%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d9%8a%d8%ac%d9%8a%d8%af%d9%8a-1859011.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "بعد تعيين السفيرة المغربية .. \"البيجيدي\" يطالب بإنهاء العلاقات مع إسرائيل",
+    "status": "excluded",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://alyaoum24.com/2065867.html": {
+    "source_id": "alyaoum24",
+    "source_name": "اليوم24",
+    "title": "بحضور وزير الصناعة.. جهة سوس ماسة تراهن على مؤهلاتها لاستقطاب استثمارات جديدة – اليوم 24",
+    "status": "excluded",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://alyaoum24.com/2065898.html": {
+    "source_id": "alyaoum24",
+    "source_name": "اليوم24",
+    "title": "ابن كيران: حزب العدالة والتنمية يرى أن عيد الأضحى «خاصو يكون» – اليوم 24",
+    "status": "excluded",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://fr.le360.ma/politique/loi-de-finances-2027-le-gouvernement-mobilise-827-milliards-de-dirhams-pour-les-chantiers-sociaux-et_V3NRRLVV7JGWXFCH3TUJBNSLFE": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Loi de finances 2027: le gouvernement mobilise 827 milliards de dirhams pour les chantiers sociaux et stratégiques",
+    "status": "excluded",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://fr.le360.ma/politique/agadir-driss-lachgar-regle-ses-comptes-avec-le-pps_H7KWGVXJV5C2JPLHSSJN6LGFWU": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "À Agadir, Driss Lachgar règle ses comptes avec le PPS",
+    "status": "accepted",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://fr.le360.ma/politique/archives-du-quai-dorsay-ep-10-larrivee-en-1896-dun-nouveau-gouverneur-marocain-au-touat_U52MYZP6JZFE7EMI4JZJZE346E": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Archives du Quai d’Orsay. Ep. 10. L’arrivée en 1896 d’un nouveau gouverneur marocain au Touat",
+    "status": "excluded",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211159/benkirane-s-oppose-suppression-sacrifice-l-aid.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Benkirane s’oppose à la suppression du sacrifice de l’Aïd al-Adha",
+    "status": "excluded",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211131/tunisie-quatre-marocaines-denoncent-condamnations.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Tunisie : quatre ONG marocaines dénoncent les condamnations politiques",
+    "status": "excluded",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211157/بنكيران-يرفض-إلغاء-أضحية-العيد.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "بنكيران يرفض إلغاء أضحية العيد: المغاربة غير ملزمين بالاتفاق مع الملك في كل ما يقوله",
+    "status": "excluded",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211133/تونس-أربع-منظمات-غير-حكومية.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "تونس: أربع منظمات غير حكومية مغربية تندد بأحكام قضائية ذات دوافع سياسية",
+    "status": "excluded",
+    "checked_at": "2026-12-20T21:40:29.428083+00:00"
   }
 }
