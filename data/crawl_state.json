@@ -31120,5 +31120,47 @@
     "title": "Libération anticipée : Ouahbi appelle à renforcer le suivi des détenus libérés",
     "status": "excluded",
     "checked_at": "2026-12-19T21:24:56.264123+00:00"
+  },
+  "https://www.hespress.com/%d8%aa%d8%b1%d8%a7%d8%b4%d9%82-%d9%82%d9%8a%d8%a7%d8%af%d8%a7%d8%aa-%d8%ad%d8%b2%d8%a8%d9%8a%d8%a9-%d9%8a%d8%b6%d8%b9-%d8%aa%d9%85%d8%a7%d8%b3%d9%83-%d8%a7%d9%84%d8%a3%d8%ba%d9%84%d8%a8%d9%8a%d8%a9-1858785.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "تراشق قيادات حزبية يضع تماسك الأغلبية الحكومية أمام اختبار مبكر",
+    "status": "accepted",
+    "checked_at": "2026-12-20T12:27:10.110147+00:00"
+  },
+  "https://www.hespress.com/%d8%a8%d9%86%d9%83%d9%8a%d8%b1%d8%a7%d9%86-%d9%8a%d8%b3%d8%aa%d8%a8%d9%82-%d8%a7%d9%84%d9%85%d9%88%d9%82%d9%81-%d8%a7%d9%84%d9%85%d9%84%d9%83%d9%8a-%d8%a8%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad%d8%a7%d8%aa-1858759.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "بنكيران يستبق الموقف الملكي بتصريحات مثيرة للجدل حول الأضحية",
+    "status": "excluded",
+    "checked_at": "2026-12-20T12:27:10.110147+00:00"
+  },
+  "https://www.hespress.com/%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d8%b3%d9%86%d8%a8%d9%84%d8%a9-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d9%84%d9%85%d8%a4%d8%aa%d9%85%d8%b1-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-1858573.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "\"حزب السنبلة\" يستعد للمؤتمر الوطني",
+    "status": "excluded",
+    "checked_at": "2026-12-20T12:27:10.110147+00:00"
+  },
+  "https://www.hespress.com/%d8%b4%d8%a8%d9%8a%d8%a8%d8%a7%d8%aa-%d8%ad%d8%b2%d8%a8%d9%8a%d8%a9-%d8%aa%d8%b7%d9%84%d9%82-%d8%ad%d9%85%d9%84%d8%a7%d8%aa-%d9%84%d8%a7%d8%b3%d8%aa%d9%82%d8%b7%d8%a7%d8%a8-%d8%a7%d9%84%d8%b4%d8%a8-1857662.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "شبيبات حزبية تطلق حملات لاستقطاب الشباب إلى اللوائح الانتخابية العامة",
+    "status": "excluded",
+    "checked_at": "2026-12-20T12:27:10.110147+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211120/sahara-programme-discussions-americano-algeriennes-alger.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le Sahara au programme des discussions américano-algériennes à Alger",
+    "status": "excluded",
+    "checked_at": "2026-12-20T12:27:10.110147+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211118/الصحراء-على-طاولة-مباحثات-أمريكية.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "الصحراء على طاولة مباحثات أمريكية جزائرية في الجزائر",
+    "status": "excluded",
+    "checked_at": "2026-12-20T12:27:10.110147+00:00"
   }
 }

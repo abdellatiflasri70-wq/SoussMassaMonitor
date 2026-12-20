@@ -1,5 +1,216 @@
 [
   {
+    "id": "76eefc80f0a54c7e",
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "تراشق قيادات حزبية يضع تماسك الأغلبية الحكومية أمام اختبار مبكر",
+    "url": "https://www.hespress.com/%D8%AA%D8%B1%D8%A7%D8%B4%D9%82-%D9%82%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8%D9%8A%D8%A9-%D9%8A%D8%B6%D8%B9-%D8%AA%D9%85%D8%A7%D8%B3%D9%83-%D8%A7%D9%84%D8%A3%D8%BA%D9%84%D8%A8%D9%8A%D8%A9-1858785.html",
+    "author": "هسبريس",
+    "published_at": "2026-12-20",
+    "first_seen_at": "2026-12-20T12:27:10.110147+00:00",
+    "last_checked_at": "2026-12-20T12:27:10.110147+00:00",
+    "language": "ar",
+    "excerpt": "هاجمت قيادات في الأغلبية الحكومية بعضها بعضاً بتصريحات سياسية متبادلة، عكست بوادر لتصاعد حدة “الخلافات” بين مكونات التحالف الحكومي، على خلفية تباين المواقف بشأن الوزن",
+    "word_count": 589,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [
+        "اشتوكة أيت باها"
+      ],
+      "secondary_places": [
+        "ماسة"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "USFP",
+          "name": "الاتحاد الاشتراكي للقوات الشعبية"
+        },
+        {
+          "id": "PAM",
+          "name": "حزب الأصالة والمعاصرة"
+        },
+        {
+          "id": "PPS",
+          "name": "حزب التقدم والاشتراكية"
+        }
+      ],
+      "secondary": [
+        {
+          "id": "PI",
+          "name": "حزب الاستقلال"
+        }
+      ]
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_020",
+          "name": "إدريس لشكر",
+          "tier": "priority"
+        }
+      ],
+      "secondary": [
+        {
+          "id": "person_021",
+          "name": "نبيل بنعبد الله",
+          "tier": "priority"
+        }
+      ]
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "الأغلبية الحكومية"
+          ]
+        },
+        {
+          "id": "results_polls",
+          "name": "النتائج والاستطلاعات الانتخابية",
+          "hits": [
+            "نتائج الانتخابات"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "party_activity",
+          "name": "الأنشطة والتنظيمات الحزبية",
+          "hits": [
+            "لقاء تواصلي"
+          ]
+        },
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 6,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: الاتحاد الاشتراكي للقوات الشعبية, حزب الأصالة والمعاصرة, حزب التقدم والاشتراكية",
+        "شخصيات رئيسية: إدريس لشكر",
+        "مواضيع سياسية: السياسات والحصيلة الحكومية, النتائج والاستطلاعات الانتخابية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "USFP",
+        "target_type": "party",
+        "target_name": "الاتحاد الاشتراكي للقوات الشعبية",
+        "label": "unclear",
+        "label_ar": "غير واضح",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 1,
+        "mention_count": 6,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 5,
+        "evidence": [
+          "هاجم"
+        ]
+      },
+      {
+        "target_id": "PAM",
+        "target_type": "party",
+        "target_name": "حزب الأصالة والمعاصرة",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "PPS",
+        "target_type": "party",
+        "target_name": "حزب التقدم والاشتراكية",
+        "label": "unclear",
+        "label_ar": "غير واضح",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 1,
+        "mention_count": 4,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 3,
+        "evidence": [
+          "هاجم"
+        ]
+      },
+      {
+        "target_id": "PI",
+        "target_type": "party",
+        "target_name": "حزب الاستقلال",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 1,
+        "evidence": []
+      },
+      {
+        "target_id": "person_020",
+        "target_type": "person",
+        "target_name": "إدريس لشكر",
+        "label": "unclear",
+        "label_ar": "غير واضح",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 1,
+        "mention_count": 5,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 4,
+        "evidence": [
+          "هاجم"
+        ]
+      },
+      {
+        "target_id": "person_021",
+        "target_type": "person",
+        "target_name": "نبيل بنعبد الله",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 2,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_76eefc80f0a5",
+    "stance_analyzed_at": "2026-12-20T12:27:10.110147+00:00"
+  },
+  {
     "id": "79df7c7296efccf8",
     "source_id": "agadir24",
     "source_name": "أكادير24",
