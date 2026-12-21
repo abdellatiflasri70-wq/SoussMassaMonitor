@@ -31246,5 +31246,19 @@
     "title": "تونس: أربع منظمات غير حكومية مغربية تندد بأحكام قضائية ذات دوافع سياسية",
     "status": "excluded",
     "checked_at": "2026-12-20T21:40:29.428083+00:00"
+  },
+  "https://al3omk.com/1220893.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "حين تضيق مقرات الاتحاد الاشتراكي بأبنائه: رسالة جواد شفيق إلى اختبار الاستقالة السياسية لإدريس لشكر",
+    "status": "excluded",
+    "checked_at": "2026-12-21T05:47:26.964282+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/86959/histoire-samuel-sumbal-puissant-conseiller.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Histoire : Samuel Sumbal, puissant conseiller juif et bras droit de Mohammed III",
+    "status": "excluded",
+    "checked_at": "2026-12-21T05:47:26.964282+00:00"
   }
 }
