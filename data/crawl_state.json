@@ -31260,5 +31260,145 @@
     "title": "Histoire : Samuel Sumbal, puissant conseiller juif et bras droit de Mohammed III",
     "status": "excluded",
     "checked_at": "2026-12-21T05:47:26.964282+00:00"
+  },
+  "https://agadir24.info/%d8%a7%d9%84%d8%aa%d8%b4%d9%83%d9%8a%d9%84%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%84%d9%85%d9%83%d8%aa%d8%a8-%d9%85%d8%ac%d9%84%d8%b3-%d8%a3%d9%83%d8%a7%d8%af%d9%8a%d8%b1-%d8%a8%d8%b9.html": {
+    "source_id": "agadir24",
+    "source_name": "أكادير24",
+    "title": "التشكيلة الكاملة لمكتب مجلس أكادير بعد انتخاب بودرقة رئيسا مكان أخنوش | agadir24.info",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://www.chtoukapress.com/309590.html": {
+    "source_id": "chtoukapress",
+    "source_name": "اشتوكة بريس",
+    "title": "انتخاب مصطفى بودرقة رئيساً للمجلس الجماعي لأكادير خلفاً لأخنوش",
+    "status": "accepted",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://www.hespress.com/%d9%84%d9%81%d8%aa%d9%8a%d8%aa-%d9%8a%d9%83%d8%b4%d9%81-%d8%a5%d8%b5%d9%84%d8%a7%d8%ad-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d8%a7%d8%b1%d9%8a%d9%86-1859356.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "لفتيت يكشف إصلاح انتخابات المستشارين .. شروط مشددة ومساطر رقمية",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://tiznit24.com/?p=197524": {
+    "source_id": "tiznit24",
+    "source_name": "تيزنيت24",
+    "title": "مصطفى بودرقة رئيسا جديدا لجماعة أكادير خلفا لعزيز أخنوش",
+    "status": "accepted",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://snrtnews.com/fr/article/reforme-electorale-laftit-detaille-les-nouvelles-conditions-de-candidature-et-la-protection": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Réforme électorale : Laftit détaille les nouvelles conditions de candidature et la protection des deniers publics",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://fr.le360.ma/politique/apres-la-sante-dautres-ministeres-preparent-des-changements-de-responsables_BB5WAUR6XNBRRFJJZ2DDAKO35E": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Après la santé, d’autres ministères préparent des changements de responsables",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://www.assahifa.com/%d9%88%d9%81%d8%a7%d8%a9-%d9%85%d8%ad%d9%85%d8%af-%d9%85%d9%86%d9%8a%d8%b1-%d8%b9%d9%86-%d8%b9%d9%85%d8%b1-%d9%86%d8%a7%d9%87%d8%b2-72-%d8%b9%d8%a7%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%b5%d8%b1%d8%a7": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "وفاة الفنان المصري محمد منير عن عمر ناهز 72 عاما بعد صراع مع المرض",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://al3omk.com/1221093.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "بودرقة: مهمة المكتب الجديد استكمال إرث أخنوش.. ومصلحة أكادير فوق كل اعتبار حزبي",
+    "status": "accepted",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://al3omk.com/1221034.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "ساكنة بوعادل ترفع شعار “لا لتعليب الماء” تزامنا مع تأجيل محاكمة 7 من أبنائها بتاونات",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://al3omk.com/1220986.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "بنكيران وإمارة المؤمنين… الأضحية منصة للمزايدة السياسية",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://thepress.ma/%d8%a3%d9%83%d8%a7%d8%af%d9%8a%d8%b1-%d8%a8%d9%88%d8%af%d8%b1%d9%82%d8%a9-%d9%8a%d8%aa%d8%b3%d9%84%d9%85-%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d8%af%d8%a9-%d9%88%d8%b1%d9%87%d8%a7%d9%86-%d8%a7%d9%84%d8%a7": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "أكادير.. بودرقة يتسلم القيادة ورهان الاستمرارية في أفق 2027",
+    "status": "accepted",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://thepress.ma/%d8%a3%d9%88%d8%ac%d8%a7%d8%b1-%d9%8a%d9%86%d8%aa%d9%82%d8%af-%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad%d8%a7%d8%aa-%d8%a8%d9%86%d9%83%d9%8a%d8%b1%d8%a7%d9%86-%d8%a8%d8%b4%d8%a3%d9%86-%d8%b9%d9%8a%d8%af-%d8%a7": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "أوجار ينتقد تصريحات بنكيران بشأن عيد الأضحى ويحذر من تسييس مؤسسة إمارة المؤمنين",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://thepress.ma/%d8%a7%d9%84%d8%b9%d8%af%d8%a7%d9%84%d8%a9-%d9%88%d8%a7%d9%84%d8%aa%d9%86%d9%85%d9%8a%d8%a9-%d9%8a%d9%81%d8%aa%d8%ad-%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d8%b9-%d9%88": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "العدالة والتنمية يفتح ملفات التطبيع والانتخابات والصحة والتقاعد",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://fr.thepress.ma/agadir-mustapha-bouderka-dans-le-sillage-daziz-akhannouch-cap-sur-2027": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "Agadir : Mustapha Bouderka dans le sillage d’Aziz Akhannouch, cap sur 2027",
+    "status": "accepted",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211223/l-ancien-president-federation-nigeriane-football.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "L’ancien président de la Fédération nigériane de football rejoint le conseil consultatif de la Fondation Maroc 2030",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211212/migrants-senegalais-maroc-rentreront-bord.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Les migrants sénégalais au Maroc rentreront à bord du dernier vol au départ de Dakhla",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211202/maroc-etats-unis-jusqu-a-dollars-projet.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Maroc et États-Unis jusqu’à 50 000 dollars par projet pour célébrer 250 ans de relations",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211197/securite-l-espagne-maroc-reste-partenaire.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Sécurité de l’Espagne : le Maroc reste un partenaire essentiel selon un institut espagnol",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211187/meir-cohen-essaouira-nomme-premier.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Meir Cohen, né à Essaouira, nommé premier ambassadeur d’Israël au Maroc",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211224/تعيين-الرئيس-السابق-للاتحاد-النيجيري.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "تعيين الرئيس السابق للاتحاد النيجيري لكرة القدم عضوا بالمجلس الاستشاري لمؤسسة المغرب 2030",
+    "status": "excluded",
+    "checked_at": "2026-12-21T15:34:21.746770+00:00"
   }
 }
