@@ -1,5 +1,75 @@
 [
   {
+    "id": "5bfde56f1dac4913",
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le Maroc lance son premier championnat de boxe professionnelle par équipes",
+    "url": "https://www.yabiladi.com/articles/details/211319/maroc-lance-premier-championnat-boxe.html",
+    "author": "Yabiladi com; La rédaction",
+    "published_at": "2026-12-22",
+    "first_seen_at": "2026-12-22T14:10:55.617350+00:00",
+    "last_checked_at": "2026-12-22T14:10:55.617350+00:00",
+    "language": "fr",
+    "excerpt": "La Ligue nationale de boxe professionnelle (LNBP) du Maroc a annoncé le lancement de la National Boxing League (NBL). Dans un communiqué daté du 22",
+    "word_count": 322,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "communiqué"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "régionales"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: التصريحات والمواقف السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_5bfde56f1dac",
+    "stance_analyzed_at": "2026-12-22T14:10:55.617350+00:00"
+  },
+  {
     "id": "d453f18aa82aa66a",
     "source_id": "chtoukapress",
     "source_name": "اشتوكة بريس",
