@@ -31750,5 +31750,131 @@
     "title": "قبيل تشكيل الحكومة الإسبانية.. نواب فوكس يحذفون منشورات معادية للمغرب",
     "status": "excluded",
     "checked_at": "2026-12-22T14:10:55.617350+00:00"
+  },
+  "https://www.chtoukapress.com/309648.html": {
+    "source_id": "chtoukapress",
+    "source_name": "اشتوكة بريس",
+    "title": "بلاغ للقيادة العامة للقوات المسلحة الملكية",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://www.chtoukapress.com/309625.html": {
+    "source_id": "chtoukapress",
+    "source_name": "اشتوكة بريس",
+    "title": "أمحضار يتوسع باشتوكة أيت باها.. مؤسسة “فاعل خير” تفتتح كُتّاباً قرآنياً جديداً بجماعة وادي الصفاء",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://snrtnews.com/fr/article/reforme-de-la-sante-le-ministre-repond-aux-deputes-par-six-axes-prioritaires-et-un": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Réforme de la santé : Le ministre répond aux députés par six axes prioritaires et un calendrier de suivi",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://snrtnews.com/fr/article/systeme-de-sante-les-deputes-dressent-devant-le-ministre-linventaire-des-defaillances-et": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Système de santé : Les députés dressent devant le ministre l'inventaire des défaillances et des attentes des territoires",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://snrtnews.com/fr/article/inflation-finances-publiques-et-ia-ont-alimente-les-tensions-sur-le-marche-obligataire": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Inflation, finances publiques et IA ont alimenté les tensions sur le marché obligataire",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://al3omk.com/1221422.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "برلماني من “البام” يحذر من توظيف المساجد والمرشدات الدينيات في الانتخابات",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211355/essaouira-candidatures-ouvertes-pour-programme.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Essaouira : les candidatures ouvertes pour le programme Berklee du Festival Gnaoua",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211346/taounate-manifestants-marchent-pour-reclamer.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Taounate : des manifestants marchent pour réclamer un meilleur accès à neuf villages enclavés",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211332/crise-migratoire-ceuta-aina-calvo.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Crise migratoire à Ceuta : Aina Calvo nie toute consigne de saluer le Maroc",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://thepress.ma/%d9%84%d9%81%d8%aa%d9%8a%d8%aa-%d9%8a%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%aa%d8%a3%d8%b7%d9%8a%d8%b1-%d8%a7%d9%86%d8%aa": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "لفتيت يكشف عن تعديلات جديدة لتأطير انتخابات 2027",
+    "status": "accepted",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://thepress.ma/%d9%84%d9%81%d8%aa%d9%8a%d8%aa-%d9%8a%d9%83%d8%b4%d9%81-%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d9%85%d8%ac": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "لفتيت يكشف تعديلات جديدة لانتخابات مجلس المستشارين 2027.. تشديد الترشح ورقمنة الاقتراع",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://ar.le360.ma/politique/LESQDRTUUJAOTPFIGJMYR64VDI": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "الرميد لبنكيران: قرار عيد الأضحى 2027 اختصاص ملكي",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://fr.le360.ma/politique/retraites-lekjaa-promet-de-ne-pas-reporter-la-reforme-quoi-quil-en-coute_DQIHT4DNDVAZTJZZGH44ZL4CBM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Retraites: Lekjaa promet de ne pas reporter la réforme, quoi qu’il en coûte",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://fr.le360.ma/politique/fautes-medicales-abdellatif-ouahbi-plaide-pour-la-primaute-du-civil-sur-le-penal_4VQAOWHPGNDDLOIUXGENTTIC6I": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Fautes médicales: Abdellatif Ouahbi plaide pour la primauté du civil sur le pénal",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://fr.le360.ma/politique/aid-al-adha-2027-mustapha-ramid-recadre-abdelilah-benkirane_76BZKO34NBFZRHE5BQTPTGXJEA": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Aïd al-Adha 2027: Mustapha Ramid recadre Abdelilah Benkirane",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://fr.le360.ma/politique/bulletin-officiel-un-nouveau-moteur-de-recherche-pour-explorer-plus-dun-siecle-darchives_SSF5T5EFY5EP5K5FSJESOY5FGA": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Bulletin officiel: un nouveau moteur de recherche pour explorer plus d’un siècle d’archives",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://fr.le360.ma/politique/renseignement-rabat-permet-dagir-un-think-tank-espagnol-met-en-garde-feijoo-et-abascal_3D7T2SPSDZBTLA53764BW6WCCQ": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Renseignement: «Rabat permet d’agir», un think tank espagnol met en garde Feijóo et Abascal",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  "https://fr.le360.ma/politique/quand-le-mae-algerien-laisse-entendre-quavant-la-conquete-francaise-lalgerie-nexistait-pas-comme_OIXQUK5SORA7NIVVJZZO67AGZA": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Quand le MAE algérien laisse entendre qu’avant la conquête française l’Algérie n’existait pas comme État",
+    "status": "excluded",
+    "checked_at": "2026-12-22T23:12:13.181767+00:00"
   }
 }

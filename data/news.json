@@ -70,6 +70,109 @@
     "stance_analyzed_at": "2026-12-22T14:10:55.617350+00:00"
   },
   {
+    "id": "c8b17f3deb25bd4b",
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "لفتيت يكشف عن تعديلات جديدة لتأطير انتخابات 2027",
+    "url": "https://thepress.ma/%D9%84%D9%81%D8%AA%D9%8A%D8%AA-%D9%8A%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%AA%D8%A3%D8%B7%D9%8A%D8%B1-%D8%A7%D9%86%D8%AA",
+    "author": "فرح بجدير",
+    "published_at": "2026-12-22",
+    "first_seen_at": "2026-12-22T23:12:13.181767+00:00",
+    "last_checked_at": "2026-12-22T23:12:13.181767+00:00",
+    "language": "ar",
+    "excerpt": "كشف وزير الداخلية، عبد الوافي لفتيت، في كلمته خلال اجتماع لجنة الداخلية والجماعات الترابية والسكنى وسياسة المدينة والشؤون الإدارية بمجلس النواب، أمس الاثنين، عن حزمة",
+    "word_count": 238,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_027",
+          "name": "عبد الوافي لفتيت",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "انتخابات",
+            "التصويت",
+            "استحقاقات",
+            "الاستحقاقات الانتخابية",
+            "اللوائح الانتخابية"
+          ]
+        },
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "الترشح"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "legal_accountability",
+          "name": "المتابعات والعزل والمحاسبة",
+          "hits": [
+            "عزل"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 5,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عبد الوافي لفتيت",
+        "مواضيع سياسية: الانتخابات والاقتراع, الترشح والتزكية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_027",
+        "target_type": "person",
+        "target_name": "عبد الوافي لفتيت",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_c8b17f3deb25",
+    "stance_analyzed_at": "2026-12-22T23:12:13.181767+00:00"
+  },
+  {
     "id": "d453f18aa82aa66a",
     "source_id": "chtoukapress",
     "source_name": "اشتوكة بريس",
