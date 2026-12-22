@@ -810,6 +810,847 @@
     "stance_analyzed_at": "2026-12-21T15:34:21.746770+00:00"
   },
   {
+    "id": "8e881c20dbc6dfad",
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "لفتيت: مشاريع القوانين المؤطرة لانتخابات 2027 تروم تعزيز آليات تخليق العمليات الانتخابية - أكادير انفو - Agadir info",
+    "url": "https://agadirinfo.ma/137031.html",
+    "author": "اكادير انفو",
+    "published_at": "2026-12-21",
+    "first_seen_at": "2026-12-22T00:42:06.283833+00:00",
+    "last_checked_at": "2026-12-22T00:42:06.283833+00:00",
+    "language": "ar",
+    "excerpt": "خبار بلاديلفتيت: مشاريع القوانين المؤطرة لانتخابات 2027 تروم تعزيز آليات تخليق العمليات الانتخابية أكد وزير الداخلية، عبد الوافي لفتيت، اليوم الاثنين بمجلس النواب، أن مشاريع",
+    "word_count": 1029,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_027",
+          "name": "عبد الوافي لفتيت",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "انتخابات",
+            "الاستحقاقات",
+            "استحقاقات",
+            "الاستحقاقات الانتخابية",
+            "اقتراع"
+          ]
+        },
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد",
+            "بيان"
+          ]
+        },
+        {
+          "id": "legal_accountability",
+          "name": "المتابعات والعزل والمحاسبة",
+          "hits": [
+            "عزل",
+            "إدانة",
+            "ربط المسؤولية بالمحاسبة"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "results_polls",
+          "name": "النتائج والاستطلاعات الانتخابية",
+          "hits": [
+            "عدد الأصوات",
+            "المقاعد"
+          ]
+        },
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "الترشح"
+          ]
+        },
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "مجلس الجهة"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 5,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عبد الوافي لفتيت",
+        "مواضيع سياسية: الانتخابات والاقتراع, التصريحات والمواقف السياسية, المتابعات والعزل والمحاسبة"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_027",
+        "target_type": "person",
+        "target_name": "عبد الوافي لفتيت",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_8e881c20dbc6",
+    "stance_analyzed_at": "2026-12-22T00:42:06.283833+00:00"
+  },
+  {
+    "id": "e97a80ff1c24e221",
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "M. Laftit: Les projets de loi régissant les élections de 2027 visent à renforcer les mécanismes de moralisation du processus électoral",
+    "url": "https://snrtnews.com/fr/article/m-laftit-les-projets-de-loi-regissant-les-elections-de-2027-visent-a-renforcer-les",
+    "author": "MAP Publié le",
+    "published_at": "2026-12-21",
+    "first_seen_at": "2026-12-22T00:42:06.283833+00:00",
+    "last_checked_at": "2026-12-22T00:42:06.283833+00:00",
+    "language": "fr",
+    "excerpt": "Lors de la présentation des cinq projets de loi devant la Commission de l'intérieur, des collectivités territoriales, de l'habitat, de la politique de la ville",
+    "word_count": 1366,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "élections",
+            "électoral",
+            "électorales",
+            "électorale",
+            "scrutin"
+          ]
+        },
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "collectivités territoriales",
+            "conseil communal",
+            "conseil régional"
+          ]
+        },
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "candidat",
+            "candidature",
+            "candidatures"
+          ]
+        },
+        {
+          "id": "legal_accountability",
+          "name": "المتابعات والعزل والمحاسبة",
+          "hits": [
+            "révocation",
+            "reddition des comptes",
+            "incompatibilité"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "internal_party_election",
+          "name": "انتخاب المسؤولين والهياكل الحزبية",
+          "hits": [
+            "renouvellement des instances"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "projet de loi",
+            "ministre"
+          ]
+        },
+        {
+          "id": "results_polls",
+          "name": "النتائج والاستطلاعات الانتخابية",
+          "hits": [
+            "sièges"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 4,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: الانتخابات والاقتراع, المجالس المنتخبة والتدبير المحلي, الترشح والتزكية, المتابعات والعزل والمحاسبة"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_e97a80ff1c24",
+    "stance_analyzed_at": "2026-12-22T00:42:06.283833+00:00"
+  },
+  {
+    "id": "1212e3c9304a36dc",
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Hausse des prix : le gouvernement dresse le bilan de ses mesures d'urgence et annonce de nouveaux chantiers",
+    "url": "https://snrtnews.com/fr/article/hausse-des-prix-le-gouvernement-dresse-le-bilan-de-ses-mesures-durgence-et-annonce-de",
+    "author": "Malak Zougagh",
+    "published_at": "2026-12-21",
+    "first_seen_at": "2026-12-22T00:42:06.283833+00:00",
+    "last_checked_at": "2026-12-22T00:42:06.283833+00:00",
+    "language": "fr",
+    "excerpt": "Interpellée sur l'érosion du pouvoir d'achat et le risque que l'État social ne reste qu'un slogan, la cheffe du gouvernement a d'abord posé le cadre",
+    "word_count": 934,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أيت باها"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "gouvernement",
+            "programme gouvernemental",
+            "projet de loi"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "alliances_conflicts",
+          "name": "التحالفات والخلافات السياسية",
+          "hits": [
+            "tensions"
+          ]
+        },
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "régionales"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_1212e3c9304a",
+    "stance_analyzed_at": "2026-12-22T00:42:06.283833+00:00"
+  },
+  {
+    "id": "90b96c2081e825a4",
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "بودرقة يخلف أخنوش على رأس جماعة أكادير",
+    "url": "https://ar.le360.ma/politique/FTYMF7LARVF2HIWBLAGSQOCYUQ",
+    "author": "سعيد قدري",
+    "published_at": "2026-12-21",
+    "first_seen_at": "2026-12-22T00:42:06.283833+00:00",
+    "last_checked_at": "2026-12-22T00:42:06.283833+00:00",
+    "language": "ar",
+    "excerpt": "وجرت عملية الانتخاب خلال جلسة احتضنها مقر الجماعة، تقدم خلالها بودرقة عن حزب «التجمع الوطني للأحرار» مرشحا وحيدا. وجاء ذلك إثر انتهاء الآجال القانونية لإيداع",
+    "word_count": 180,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "ماسة"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        },
+        {
+          "id": "person_017",
+          "name": "سعيد أمزازي",
+          "tier": "priority"
+        },
+        {
+          "id": "person_032",
+          "name": "مصطفى بودرقة",
+          "tier": "secondary"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي",
+            "رئيس المجلس"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "انتخابات",
+            "استحقاقات"
+          ]
+        },
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "مرشحا"
+          ]
+        },
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالته"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 5,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: عزيز أخنوش, سعيد أمزازي, مصطفى بودرقة",
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 2,
+        "evidence": []
+      },
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 5,
+        "editorial_segment_count": 5,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_017",
+        "target_type": "person",
+        "target_name": "سعيد أمزازي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_032",
+        "target_type": "person",
+        "target_name": "مصطفى بودرقة",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_90b96c2081e8",
+    "stance_analyzed_at": "2026-12-22T00:42:06.283833+00:00"
+  },
+  {
+    "id": "faf24927299029b3",
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Comptes de campagne, incompatibilités, âge d’éligibilité... Le détail des réformes électorales",
+    "url": "https://fr.le360.ma/politique/comptes-de-campagne-incompatibilites-age-deligibilite-le-detail-des-reformes-electorales_YLOCKAKD6BCFRFQD4JPCLIHBPY",
+    "author": "La Rédaction",
+    "published_at": "2026-12-21",
+    "first_seen_at": "2026-12-22T00:42:06.283833+00:00",
+    "last_checked_at": "2026-12-22T00:42:06.283833+00:00",
+    "language": "fr",
+    "excerpt": "Selon le quotidien Al Ahdath Al Maghribia,dans son édition du 22 décembre, le ministre de l’Intérieur, Abdelouafi Laftit, a présenté, lundi, devant une commission parlementaire,",
+    "word_count": 805,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_027",
+          "name": "عبد الوافي لفتيت",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "électorales",
+            "élections",
+            "scrutin",
+            "vote",
+            "élection"
+          ]
+        },
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "candidat",
+            "candidature",
+            "candidats"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "ministre",
+            "projet de loi"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "commune",
+            "collectivités territoriales"
+          ]
+        },
+        {
+          "id": "legal_accountability",
+          "name": "المتابعات والعزل والمحاسبة",
+          "hits": [
+            "incompatibilité"
+          ]
+        },
+        {
+          "id": "results_polls",
+          "name": "النتائج والاستطلاعات الانتخابية",
+          "hits": [
+            "sièges"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 5,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عبد الوافي لفتيت",
+        "مواضيع سياسية: الانتخابات والاقتراع, الترشح والتزكية, السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_027",
+        "target_type": "person",
+        "target_name": "عبد الوافي لفتيت",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_faf249272990",
+    "stance_analyzed_at": "2026-12-22T00:42:06.283833+00:00"
+  },
+  {
+    "id": "f33fc5c87d563917",
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Agadir: Mostafa Bouderka succède à Aziz Akhannouch à la tête du conseil communal",
+    "url": "https://fr.le360.ma/politique/agadir-mostafa-bouderka-succede-a-aziz-akhannouch-a-la-tete-du-conseil-communal_UU56ITYP4ZB7RMBKX76Z52VI5I",
+    "author": "La Rédaction",
+    "published_at": "2026-12-21",
+    "first_seen_at": "2026-12-22T00:42:06.283833+00:00",
+    "last_checked_at": "2026-12-22T00:42:06.283833+00:00",
+    "language": "fr",
+    "excerpt": "Selon le quotidien Al Ahdath Al Maghribia, Mustapha Boudarka, du Rassemblement national des indépendants, a été élu lundi nouveau président du conseil de la commune",
+    "word_count": 221,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "ماسة"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        },
+        {
+          "id": "person_017",
+          "name": "سعيد أمزازي",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "conseil communal",
+            "commune",
+            "président du conseil"
+          ]
+        },
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "élections",
+            "élection"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "candidatures"
+          ]
+        },
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "démission"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 7,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: عزيز أخنوش, سعيد أمزازي",
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي, الانتخابات والاقتراع"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      },
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_017",
+        "target_type": "person",
+        "target_name": "سعيد أمزازي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_f33fc5c87d56",
+    "stance_analyzed_at": "2026-12-22T00:42:06.283833+00:00"
+  },
+  {
+    "id": "0f638d59d44412c6",
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Tomates, oignons, viandes rouges: ce qui se perd, ce qui a été fait et ce qu’El Mansouri promet",
+    "url": "https://fr.le360.ma/politique/tomates-oignons-viandes-rouges-ce-qui-se-perd-ce-qui-a-ete-fait-et-ce-quel-mansouri-promet_OO7TWOWUNZHLVOJVLB7AGBSE4I",
+    "author": "Hajar Kharroubi",
+    "published_at": "2026-12-21",
+    "first_seen_at": "2026-12-22T00:42:06.283833+00:00",
+    "last_checked_at": "2026-12-22T00:42:06.283833+00:00",
+    "language": "fr",
+    "excerpt": "La cheffe du gouvernement a d’abord dressé la liste des faiblesses communes à toutes les filières. On apprend que les producteurs sont peu organisés. Les",
+    "word_count": 804,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أيت باها"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "gouvernement"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "régionales"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_0f638d59d444",
+    "stance_analyzed_at": "2026-12-22T00:42:06.283833+00:00"
+  },
+  {
     "id": "76eefc80f0a54c7e",
     "source_id": "hespress",
     "source_name": "هسبريس",
