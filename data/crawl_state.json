@@ -32030,5 +32030,89 @@
     "title": "بجيجو: لا تساهل مع فرض شيكات الضمان.. وعمليات تفتيش مرتقبة بالمصحات الخاصة",
     "status": "excluded",
     "checked_at": "2026-12-23T13:55:39.860381+00:00"
+  },
+  "https://www.hespress.com/%d9%83%d9%88%d9%83%d9%88%d8%b3-%d8%aa%d8%b9%d9%81%d9%8a-%d8%a7%d9%84%d9%83%d8%a7%d8%aa%d8%a8-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%b3%d8%b1%d8%a9-1860687.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "كوكوس تعفي الكاتب العام لوزارة الأسرة المحسوب على حزب الاستقلال",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
+  },
+  "https://snrtnews.com/fr/article/enseignement-superieur-le-ministre-detaille-les-objectifs-et-les-enjeux-du-temps-amenage": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Enseignement supérieur : Le ministre détaille les objectifs et les enjeux du temps aménagé",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
+  },
+  "https://ar.le360.ma/politique/SI3TXBJJEZD7HE762Q54GG3ZCM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "رئيسة الحكومة: حماية القدرة الشرائية مسؤولية جماعية وأولوية مشتركة",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
+  },
+  "https://al3omk.com/1221790.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "وزارة الاقتصاد: وفاء بالتزامات البرنامج الحكومي.. 10,6 ملايير درهم لتحسين القدرة الشرائية للمتقاعدين",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
+  },
+  "https://thepress.ma/%d9%84%d9%81%d8%aa%d9%8a%d8%aa-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d8%af%d9%82%d8%a9-%d8%b9%d9%84%d9%89-%d9%82%d9%88%d8%a7%d9%86%d9%8a%d9%86-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-2027-%d9%82": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "لفتيت: المصادقة على قوانين انتخابات 2027 قبل منتصف يناير المقبل",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
+  },
+  "https://www.assahifa.com/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%88%d8%b1%d9%8a%d8%aa%d8%a7%d9%86%d9%8a-%d9%8a%d8%ad%d8%a7%d9%83%d9%85-%d8%ac%d9%86%d8%b1%d8%a7%d9%84%d8%a7-%d9%85%d8%aa%d9%82%d8%a7%d8%b9": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "القضاء الموريتاني يحاكم جنرالا متقاعدا سبق أن انتقد مطالب ضم الكويرة",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
+  },
+  "https://www.assahifa.com/%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%aa%d8%b1%d9%81%d8%b6-%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d9%8a%d8%ac%d9%8a%d8%af%d9%8a-%d8%a8%d8%ae%d8%b5%d9%88%d8%b5": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "الحكومة ترفض تعديلات البيجيدي بخصوص معاشات الأرامل والأيتام",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/91566/epidemies-catastrophes-quand-sultans-populations.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Epidémies et catastrophes : Quand sultans et populations s'accusaient mutuellement",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211442/bresil-saisit-cocaine-bord-d-un.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le Brésil saisit de la cocaïne à bord d’un navire à destination du Maroc",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211430/espagne-feijoo-denonce-l-absence-d-informations.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Espagne : Feijóo dénonce l’absence d’informations sur le Maroc et Ceuta",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211435/mort-blesses-dans-grave-accident.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Un mort et 17 blessés dans un grave accident de la route à Guercif",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211443/البرازيل-تضبط-كوكايين-على-متن.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "البرازيل تضبط كوكايين على متن سفينة متجهة إلى المغرب",
+    "status": "excluded",
+    "checked_at": "2026-12-23T23:03:59.541314+00:00"
   }
 }
