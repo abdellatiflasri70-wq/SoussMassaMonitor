@@ -9464,6 +9464,72 @@
     "stance_analyzed_at": "2026-10-30T22:25:07.137995+00:00"
   },
   {
+    "id": "6be1a2b9bf705680",
+    "source_id": "lesiteinfo",
+    "source_name": "LeSiteInfo",
+    "title": "أطر المستشفى الجامعي بأكادير تحتج -فيديو",
+    "url": "https://ar.lesiteinfo.com/maroc/%D8%A3%D8%B7%D8%B1-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A-%D8%A8%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-%D8%AA%D8%AD%D8%AA%D8%AC-%D9%81%D9%8A%D8%AF-1029245.html",
+    "author": "أميمة الزموري",
+    "published_at": "2026-10-29",
+    "first_seen_at": "2026-12-23T13:55:39.860381+00:00",
+    "last_checked_at": "2026-12-23T13:55:39.860381+00:00",
+    "language": "ar",
+    "excerpt": "احتجت الأطر الصحية والإدارية والتقنية بمستشفى أكادير الجامعي، للمطالبة بتحسين ظروف العمل ومعالجة الاختلالات، إذ أكد ياسين كاظيم، الكاتب الجامعي للنقابة المستقلة للممرضين وتقنيي الصحة،",
+    "word_count": 199,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "ماسة"
+      ]
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد",
+            "صرح"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: التصريحات والمواقف السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_6be1a2b9bf70",
+    "stance_analyzed_at": "2026-12-23T13:55:39.860381+00:00"
+  },
+  {
     "id": "f20c72d6cd7553f3",
     "source_id": "agadirinfo",
     "source_name": "أكادير أنفو",
