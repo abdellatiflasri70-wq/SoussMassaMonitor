@@ -1,5 +1,82 @@
 [
   {
+    "id": "0991aa36fb633fd0",
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "نقابة تضع اختلالات قطاع الصحة بتارودانت على طاولة عامل الإقليم",
+    "url": "https://al3omk.com/1222242.html",
+    "author": "إسماعيل الأداريسي",
+    "published_at": "2026-12-24",
+    "first_seen_at": "2026-12-24T22:59:49.933015+00:00",
+    "last_checked_at": "2026-12-24T22:59:49.933015+00:00",
+    "language": "ar",
+    "excerpt": "وضعت الجامعة الوطنية لقطاع الصحة بتارودانت عددا من الاختلالات التي يشهدها القطاع الصحي بالإقليم على طاولة عامل الإقليم، خلال لقاء خصص لمناقشة إشكالات تدبير الموارد",
+    "word_count": 260,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "تارودانت"
+      ],
+      "primary_places": [
+        "تارودانت"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "party_activity",
+          "name": "الأنشطة والتنظيمات الحزبية",
+          "hits": [
+            "المكتب الإقليمي"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "بلاغ"
+          ]
+        },
+        {
+          "id": "legal_accountability",
+          "name": "المتابعات والعزل والمحاسبة",
+          "hits": [
+            "ربط المسؤولية بالمحاسبة"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: الأنشطة والتنظيمات الحزبية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_0991aa36fb63",
+    "stance_analyzed_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  {
     "id": "5bfde56f1dac4913",
     "source_id": "yabiladi",
     "source_name": "Yabiladi",

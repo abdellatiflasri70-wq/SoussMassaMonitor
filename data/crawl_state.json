@@ -32233,5 +32233,117 @@
     "title": "وفاة لاعب الفتح الرباطي هلال الفردوسي في حادثة سير عن عمر ناهز 27 سنة",
     "status": "excluded",
     "checked_at": "2026-12-24T14:02:54.117764+00:00"
+  },
+  "https://agadirinfo.ma/137080.html": {
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "مؤسسة المغرب 2030 تعقد اجتماع مجلسها التنفيذي برئاسة فوزي لقجع - أكادير انفو - Agadir info",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://tiznit24.com/?p=197589": {
+    "source_id": "tiznit24",
+    "source_name": "تيزنيت24",
+    "title": "أكادير..مجلس جهة سوس ماسة يصادق على إحداث الشركة الجهوية لتنفيذ المشاريع",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://al3omk.com/1222242.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "نقابة تضع اختلالات قطاع الصحة بتارودانت على طاولة عامل الإقليم",
+    "status": "accepted",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://al3omk.com/1222265.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "لشكر يدخل على خط أزمة قطاع المغاربة المقيمين بالخارج ويعلن دعمه لمطالب الموظفين",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://ar.le360.ma/politique/SFWTA4NOWFEXLIKA47LDZH3O7I": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "بأزيد من 10 ملايير درهم.. تفاصيل الزيادة المرتقبة في معاشات قرابة مليون متقاعد وأرملة",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://fr.le360.ma/politique/crise-migratoire-a-sebta-le-cndh-appelle-le-maroc-et-lespagne-a-adopter-une-approche-commune-sur_V3I5YIPUTNE3TPG6JVAEI4JNKA": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Crise migratoire à Sebta: le CNDH appelle le Maroc et l’Espagne à adopter une approche commune sur l’immigration",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://fr.le360.ma/politique/hicham-balaoui-la-criminalite-financiere-gagne-du-terrain-sur-internet_ESUJ7U2L4FAARO75IAY7OK4EJI": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Hicham Balaoui: la criminalité financière gagne du terrain sur Internet",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://fr.le360.ma/politique/sante-bjijou-devoile-son-plan-pour-combler-les-failles-du-systeme_P5YM2W2LAFDHTDL6GIW25VG6XI": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Santé: Bjijou dévoile son plan pour combler les failles du système",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://www.assahifa.com/%d8%a7%d9%86%d8%b9%d9%82%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%aa%d9%86%d9%81%d9%8a%d8%b0%d9%8a-%d9%84%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-2": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "انعقاد المجلس التنفيذي لمؤسسة المغرب 2030 برئاسة لقجع وحضور بنسعيد",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211536/technopark-morocco-prepare-strategie-pour.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Technopark Morocco prépare une stratégie pour mieux accompagner les startups",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211538/fondation-maroc-2030-examine-l-avancement.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "La Fondation Maroc 2030 examine l’avancement des préparatifs du Mondial",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211532/ceuta-cndh-denonce-violences-contre.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Ceuta : le CNDH dénonce des violences contre les migrants et les mineurs",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211525/izza-edery-genini-reunit-films-traditions.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Izza Edéry-Genini réunit 19 films sur les traditions du Maroc dans un coffret DVD",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211515/suspect-meurtre-franco-marocain-arrete-pres.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Un suspect de meurtre franco-marocain arrêté près de Marrakech",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211517/geant-chinois-s-interesse-projet-marocain.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Un géant chinois du BTP s’intéresse au projet marocain de transfert d’eau",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211518/عملاق-صيني-في-قطاع-البناء.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "عملاق صيني في قطاع البناء يبدي اهتمامه بمشروع مغربي لنقل المياه",
+    "status": "excluded",
+    "checked_at": "2026-12-24T22:59:49.933015+00:00"
   }
 }
