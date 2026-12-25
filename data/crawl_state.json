@@ -32352,5 +32352,124 @@
     "title": "حزب الاستقلال \"يأخذ مسافة\" من إعفاء الوزيرة كوكوس لمسؤولين ومدراء",
     "status": "excluded",
     "checked_at": "2026-12-25T06:12:37.584364+00:00"
+  },
+  "https://www.lesiteinfo.com/politique/689725-rni-mohamed-chouki-frappe-fort-et-dissout-la-commission-presidee-par-talbi-alami.html": {
+    "source_id": "lesiteinfo",
+    "source_name": "LeSiteInfo",
+    "title": "RNI: Mohamed Chouki frappe fort et dissout la commission présidée par Talbi Alami",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://alyaoum24.com/2067084.html": {
+    "source_id": "alyaoum24",
+    "source_name": "اليوم24",
+    "title": "أكادير تدخل عصر الشرطة الذكية.. «أمان» و«مدار» تعززان المراقبة الميدانية بالذكاء الاصطناعي – اليوم 24",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://thepress.ma/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%aa%d8%ac%d9%85%d8%b9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%84%d8%a3%d8%ad%d8%b1%d8%a7%d8%b1-%d9%8a%d8%ad%d9%84-%d8%a7%d9%84%d9%84%d8%ac%d9%86%d8%a9": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "رئيس التجمع الوطني للأحرار يحل اللجنة التحضيرية للمؤتمر الوطني الثامن",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://ar.le360.ma/politique/Z3A5ZTLQGNBDRDA5Z73EY6ZUPU": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "محمد شوكي يحل اللجنة التحضيرية لمؤتمر «التجمع الوطني للأحرار» التي يرأسها رشيد الطالبي العلمي",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://ar.le360.ma/politique/EMLT2UTEWNCVDCTPK2YPDGGWJY": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "«حرب» المحاضر تفجر مواجهة ساخنة بين لفتيت «بيجيدي»",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://fr.le360.ma/politique/rni-mohamed-chouki-dissout-la-commission-preparatoire-du-congres-presidee-par-rachid-talbi-alami_3EEMTDAHXZDIPGOPVIVNB4XN44": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "RNI: Mohamed Chouki dissout la commission préparatoire du congrès présidée par Rachid Talbi Alami",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211584/crise-direction-dissout-commission-preparatoire.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Crise au RNI : la direction dissout la commission préparatoire du congrès",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211588/marrakech-hebergements-d-urgence-reclames-pour.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Marrakech : des hébergements d’urgence réclamés pour les sans-abri face au froid",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211558/morocco-fintech-center-lance-rencontres.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le Morocco Fintech Center lance ses rencontres régionales à Marrakech",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211550/mortalite-maternelle-recule-pres-d-un.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "La mortalité maternelle a reculé de près d’un tiers au Maroc en moins de dix ans",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211554/l-algerie-remet-migrants-maroc-poste-frontiere.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "L’Algérie remet 49 migrants au Maroc au poste-frontière de Zouj Bghal",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211582/أزمة-القيادة-تتصاعد-داخل-الأحرار.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "أزمة القيادة تتصاعد داخل الأحرار.. شوكي يحل لجنة الطالبي العلمي التحضيرية",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211586/حقوقيون-يطالبون-بإنقاذ-المشردين-من.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "حقوقيون يطالبون بإنقاذ المشردين من البرد القارس في شوارع مراكش",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211542/مؤسسة-المغرب-2030-تستعرض-تقدم.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "مؤسسة المغرب 2030 تستعرض تقدم الاستعدادات لكأس العالم",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211569/شركة-إيرلندية-تعلن-توقيع-اتفاق.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "شركة إيرلندية تعلن توقيع اتفاق مبدئي للاستحواذ على مشروع للتنقيب عن النحاس والذهب والفضة بإقليم الحوز",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211559/ملك-إسبانيا-يشدد-على-صون.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "ملك إسبانيا يشدد على صون كرامة المهاجرين ويحذر من المساس بالتعايش",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211551/الجزائر-تسلم-المغرب-مهاجرا-عبر.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "الجزائر تسلم المغرب 49 مهاجرا عبر معبر زوج بغال",
+    "status": "excluded",
+    "checked_at": "2026-12-25T13:56:56.001822+00:00"
   }
 }
