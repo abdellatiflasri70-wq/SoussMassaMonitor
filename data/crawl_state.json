@@ -32471,5 +32471,103 @@
     "title": "الجزائر تسلم المغرب 49 مهاجرا عبر معبر زوج بغال",
     "status": "excluded",
     "checked_at": "2026-12-25T13:56:56.001822+00:00"
+  },
+  "https://www.chtoukapress.com/309755.html": {
+    "source_id": "chtoukapress",
+    "source_name": "اشتوكة بريس",
+    "title": "حزب الاحرار يعلن حل اللجنة التحضيرية للمؤتمر الوطني الثامن",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://agadirinfo.ma/137108.html": {
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "لقجع يترأس مراسيم تدشين المتحف الجديد لإدارة الجمارك والضرائب غير المباشرة - أكادير انفو - Agadir info",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://al3omk.com/1222531.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "انتخابات المحامين بالدار البيضاء تفرز 30 فائزا وتكشف خريطة مجلس الهيئة الجديد",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://thepress.ma/%d8%aa%d9%88%d8%aa%d8%b1-%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a-%d8%a2%d8%a8%d9%8a-%d8%a3%d8%ad%d9%85%d8%af-%d9%8a%d8%b9%d9%84%d9%86-%d8%a5%d8%a8%d8%b9%d8%a7%d8%af": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "توتر سوداني إثيوبي.. آبي أحمد يعلن إبعاد الدعم السريع عن الحدود والخرطوم تلوح بالرد",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://www.assahifa.com/%d8%a7%d9%84%d8%aa%d8%ac%d9%85%d8%b9%d9%8a%d9%88%d9%86-%d8%a8%d8%b9%d8%af-%d8%a3%d8%ae%d9%86%d9%88%d8%b4-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%aa%d9%86%d8%b8%d9%8a%d9%85%d9%8a%d8%a9-%d9%85%d9%8f": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "التجمعيون بعد أخنوش.. مواجهة تنظيمية مُعلنة بين شوكي والطالبي العلمي للظفر بمفاتيح القرار داخل حزب لم يتعود على المعارضة",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/86845/elie-azagury-l-architecte-faconne-visage.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Elie Azagury, l’architecte qui a façonné le visage moderne des villes marocaines",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211614/moulay-idriss-zerhoun-trois-eleves.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Moulay Idriss Zerhoun : trois élèves blessés au lycée Al Khawarizmy",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211605/pologne-veut-participer-investissements-maroc.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "La Pologne veut participer aux investissements du Maroc en vue du Mondial 2030",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211612/إصابة-ثلاثة-تلاميذ-إثر-مواجهات.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "إصابة ثلاثة تلاميذ إثر مواجهات عنيفة بثانوية الخوارزمي بمولاي إدريس زرهون",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://ar.le360.ma/politique/3DVR4LWHRJHPRN427Z6H7Q4MWI": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "من «حزب الله» إلى «البوليساريو».. ما الذي تكشفه تجربة الجليل للمغرب في مواجهة المحور الإيراني؟",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://ar.le360.ma/politique/F5K5PPAFHFCGHCRIL7NR2DJGPM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "بلفقيه يستعجل بفاس خطة تدخل لإنهاء معاناة ساكنة «الدور الآيلة للسقوط»",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://fr.le360.ma/politique/tetouan-des-fonctionnaires-communaux-convoques-dans-une-affaire-dirregularites-electorales_NI3HBSYK5RG3PCFTGXBOPB6ID4": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Tétouan: des fonctionnaires communaux convoqués dans une affaire d’irrégularités électorales",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://fr.le360.ma/politique/le-maroc-a-achete-la-moitie-de-lhemicycle-reste-au-tribun-tertsch-a-retrouver-le-recu_BBKM24HCTRA7TEKNRIYVYL75KM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Le Maroc a «acheté la moitié de l’hémicycle»: reste au tribun Tertsch à retrouver le reçu…",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
+  },
+  "https://fr.le360.ma/politique/la-chambre-des-representants-adopte-le-relevement-des-pensions-minimales-et-des-pensions-de-veuves_5VYFY6VZ75ESXP3KMCHMSLIORM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "La Chambre des représentants adopte le relèvement des pensions minimales et des pensions de veuves",
+    "status": "excluded",
+    "checked_at": "2026-12-25T22:59:30.059108+00:00"
   }
 }
