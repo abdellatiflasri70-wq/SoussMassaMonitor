@@ -1,5 +1,184 @@
 [
   {
+    "id": "3b0853f3644d628e",
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "\"العدالة والتنمية\" يحذر من توجيه 6 مليارات درهم لتأهيل \"سياسات لا ثقافية\"",
+    "url": "https://www.hespress.com/%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-6-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-1861816.html",
+    "author": "هسبريس",
+    "published_at": "2026-12-26",
+    "first_seen_at": "2026-12-26T13:15:17.697841+00:00",
+    "last_checked_at": "2026-12-26T13:15:17.697841+00:00",
+    "language": "ar",
+    "excerpt": "قال إدريس الأزمي الإدريسي، القيادي في حزب العدالة والتنمية رئيس فريقه البرلماني المصطف في المعارضة، إن “الحكومة لا تملك برنامجا لتنزيل برنامج تخصيص 6 مليارات",
+    "word_count": 426,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "PJD",
+          "name": "حزب العدالة والتنمية"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_029",
+          "name": "إدريس الأزمي",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: حزب العدالة والتنمية",
+        "شخصيات رئيسية: إدريس الأزمي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "PJD",
+        "target_type": "party",
+        "target_name": "حزب العدالة والتنمية",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 3,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 2,
+        "evidence": []
+      },
+      {
+        "target_id": "person_029",
+        "target_type": "person",
+        "target_name": "إدريس الأزمي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_3b0853f3644d",
+    "stance_analyzed_at": "2026-12-26T13:15:17.697841+00:00"
+  },
+  {
+    "id": "874d96ff4fcc9621",
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Plafonnement des tarifs et affichage quotidien : Comment le gouvernement prépare la régulation des prix du poisson",
+    "url": "https://snrtnews.com/fr/article/plafonnement-des-tarifs-et-affichage-quotidien-comment-le-gouvernement-prepare-la",
+    "author": "Widad Benmoumen",
+    "published_at": "2026-12-26",
+    "first_seen_at": "2026-12-26T13:15:17.697841+00:00",
+    "last_checked_at": "2026-12-26T13:15:17.697841+00:00",
+    "language": "fr",
+    "excerpt": "Ces dispositions visent à faciliter l’accès des citoyens à ces produits à des tarifs abordables, à travers le plafonnement des prix, le contrôle des circuits",
+    "word_count": 914,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "gouvernement"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "exclusion"
+          ]
+        },
+        {
+          "id": "party_activity",
+          "name": "الأنشطة والتنظيمات الحزبية",
+          "hits": [
+            "coordination"
+          ]
+        },
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "déclaration"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_874d96ff4fcc",
+    "stance_analyzed_at": "2026-12-26T13:15:17.697841+00:00"
+  },
+  {
     "id": "0991aa36fb633fd0",
     "source_id": "al3omk",
     "source_name": "العمق المغربي",
