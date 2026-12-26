@@ -179,6 +179,603 @@
     "stance_analyzed_at": "2026-12-26T13:15:17.697841+00:00"
   },
   {
+    "id": "0b3d4116a6e10615",
+    "source_id": "agadir24",
+    "source_name": "أكادير24",
+    "title": "أكادير : تجديد هياكل منظمتي الشباب والمرأة التجمعيتين بجهة سوس ماسة: بنعيلات وحميدو على رأس القيادة الجهوية بأكادير | agadir24.info",
+    "url": "https://agadir24.info/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D9%87%D9%8A%D8%A7%D9%83%D9%84-%D9%85%D9%86%D8%B8%D9%85%D8%AA%D9%8A-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D9%85.html",
+    "author": "أكادير",
+    "published_at": "2026-12-26",
+    "first_seen_at": "2026-12-26T21:56:18.239084+00:00",
+    "last_checked_at": "2026-12-26T21:56:18.239084+00:00",
+    "language": "ar",
+    "excerpt": "في محطة تنظيمية تعكس حرص حزب التجمع الوطني للأحرار على ضخ دماء جديدة في ذراعيه الشبابي والنسائي، احتضنت مدينة أكادير، يوم السبت 26 دجنبر 2026،",
+    "word_count": 256,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أكادير",
+        "ماسة"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_003",
+          "name": "كريم أشنكلي",
+          "tier": "priority"
+        },
+        {
+          "id": "person_006",
+          "name": "لحسن السعدي",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [],
+      "secondary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "مجموعة الجماعات"
+          ]
+        },
+        {
+          "id": "party_activity",
+          "name": "الأنشطة والتنظيمات الحزبية",
+          "hits": [
+            "تجديد الهياكل"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: كريم أشنكلي, لحسن السعدي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_003",
+        "target_type": "person",
+        "target_name": "كريم أشنكلي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_006",
+        "target_type": "person",
+        "target_name": "لحسن السعدي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_0b3d4116a6e1",
+    "stance_analyzed_at": "2026-12-26T21:56:18.239084+00:00"
+  },
+  {
+    "id": "4ec2a48b394fd1e3",
+    "source_id": "chtoukapress",
+    "source_name": "اشتوكة بريس",
+    "title": "الأحرار يعيدون ترتيب أوراقهم التنظيمية بسوس ماسة",
+    "url": "https://www.chtoukapress.com/309791.html",
+    "author": "Chtouka",
+    "published_at": "2026-12-26",
+    "first_seen_at": "2026-12-26T21:56:18.239084+00:00",
+    "last_checked_at": "2026-12-26T21:56:18.239084+00:00",
+    "language": "ar",
+    "excerpt": "احتضنت مدينة أكادير، يوم السبت 26 دجنبر 2026، أشغال الجمعين العامين الجهويين الاستثنائيين لمنظمتي المرأة والشبيبة التجمعيتين بجهة سوس ماسة، في إطار إعادة ترتيب هياكلهما",
+    "word_count": 209,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "ماسة"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "أكادير"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_003",
+          "name": "كريم أشنكلي",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [],
+      "secondary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "مجموعة الجماعات"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: كريم أشنكلي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 3,
+        "editorial_segment_count": 3,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_003",
+        "target_type": "person",
+        "target_name": "كريم أشنكلي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_4ec2a48b394f",
+    "stance_analyzed_at": "2026-12-26T21:56:18.239084+00:00"
+  },
+  {
+    "id": "b24454e2159a6419",
+    "source_id": "agadirino",
+    "source_name": "أكاديرينو",
+    "title": "أكادير.. انتخاب كليلة بنعيلات وعزيز حميدو على رأس منظمتي المرأة والشبيبة التجمعيتين بسوس ماسة - agadirino.ma",
+    "url": "https://agadirino.ma/2026/12/26/%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D9%83%D9%84%D9%8A%D9%84%D8%A9-%D8%A8%D9%86%D8%B9%D9%8A%D9%84%D8%A7%D8%AA-%D9%88%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AD%D9%85%D9%8A%D8%AF%D9%88-%D8%A8%D8%B3%D9%88%D8%B3",
+    "author": "Driss Driss",
+    "published_at": "2026-12-26",
+    "first_seen_at": "2026-12-26T21:56:18.239084+00:00",
+    "last_checked_at": "2026-12-26T21:56:18.239084+00:00",
+    "language": "ar",
+    "excerpt": "احتضنت قاعة غرفة التجارة والصناعة والخدمات لجهة سوس ماسة بمدينة أكادير، يوم السبت 26 دجنبر 2026، أشغال الجمعين العامين الجهويين لمنظمتي الشبيبة التجمعية والمرأة التجمعية،",
+    "word_count": 290,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أكادير",
+        "ماسة"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_003",
+          "name": "كريم أشنكلي",
+          "tier": "priority"
+        },
+        {
+          "id": "person_006",
+          "name": "لحسن السعدي",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [],
+      "secondary": [
+        {
+          "id": "party_activity",
+          "name": "الأنشطة والتنظيمات الحزبية",
+          "hits": [
+            "تجديد الهياكل"
+          ]
+        },
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "مجموعة الجماعات"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: كريم أشنكلي, لحسن السعدي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_003",
+        "target_type": "person",
+        "target_name": "كريم أشنكلي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_006",
+        "target_type": "person",
+        "target_name": "لحسن السعدي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_b24454e2159a",
+    "stance_analyzed_at": "2026-12-26T21:56:18.239084+00:00"
+  },
+  {
+    "id": "5a0dc877a8bf090e",
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "وجوه شابة ونسائية من سوس ماسة لتمثيل الجهة داخل الهيئات الوطنية لحزب “الأحرار”",
+    "url": "https://al3omk.com/1222739.html",
+    "author": "العمق المغربي",
+    "published_at": "2026-12-26",
+    "first_seen_at": "2026-12-26T21:56:18.239084+00:00",
+    "last_checked_at": "2026-12-26T21:56:18.239084+00:00",
+    "language": "ar",
+    "excerpt": "أسفرت عملية تجديد هياكل منظمتي الشباب والمرأة التجمعيتين بجهة سوس ماسة عن انتخاب قيادات جهوية جديدة، من بينها وجوه شابة ونسائية ستمثل الجهة داخل الهيئات",
+    "word_count": 201,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "تارودانت"
+      ],
+      "primary_places": [
+        "تارودانت"
+      ],
+      "secondary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "secondary_places": [
+        "ماسة",
+        "أكادير"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_006",
+          "name": "لحسن السعدي",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [],
+      "secondary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: لحسن السعدي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 3,
+        "editorial_segment_count": 3,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_006",
+        "target_type": "person",
+        "target_name": "لحسن السعدي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_5a0dc877a8bf",
+    "stance_analyzed_at": "2026-12-26T21:56:18.239084+00:00"
+  },
+  {
+    "id": "ac076b344276b374",
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "التجمع الوطني للأحرار يجدد هياكل منظمتي المرأة والشبيبة بسوس ماسة",
+    "url": "https://al3omk.com/1222715.html",
+    "author": "العمق المغربي",
+    "published_at": "2026-12-26",
+    "first_seen_at": "2026-12-26T21:56:18.239084+00:00",
+    "last_checked_at": "2026-12-26T21:56:18.239084+00:00",
+    "language": "ar",
+    "excerpt": "انتخب حزب التجمع الوطني للأحرار، السبت 26 دجنبر 2026، الفنانة والبرلمانية السابقة كليلة بونعيلات رئيسة للمنظمة الجهوية للمرأة التجمعية بسوس ماسة، فيما انتخب البرلماني السابق",
+    "word_count": 204,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "ماسة"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "أكادير"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_006",
+          "name": "لحسن السعدي",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [],
+      "secondary": [
+        {
+          "id": "party_activity",
+          "name": "الأنشطة والتنظيمات الحزبية",
+          "hits": [
+            "تجديد الهياكل"
+          ]
+        },
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "مجموعة الجماعات"
+          ]
+        },
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: لحسن السعدي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 2,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_006",
+        "target_type": "person",
+        "target_name": "لحسن السعدي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_ac076b344276",
+    "stance_analyzed_at": "2026-12-26T21:56:18.239084+00:00"
+  },
+  {
     "id": "0991aa36fb633fd0",
     "source_id": "al3omk",
     "source_name": "العمق المغربي",
