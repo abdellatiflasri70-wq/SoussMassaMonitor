@@ -32730,5 +32730,26 @@
     "title": "كوسومار تفوت حصتها البالغة 45 في المائة في ويلماكو لفائدة ويلمار مقابل 107 ملايين درهم",
     "status": "excluded",
     "checked_at": "2026-12-26T21:56:18.239084+00:00"
+  },
+  "https://ar.le360.ma/politique/H5TVN56E45HMTMKYRBFZ5P2T4Y": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "دون أن يقنع.. بنكيران يُبرر تصريحاته بشأن إلغاء عيد الأضحى",
+    "status": "excluded",
+    "checked_at": "2026-12-27T05:52:36.567198+00:00"
+  },
+  "https://al3omk.com/1222748.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "بعد معركة قضائية حول أهليته للترشح.. محمد صباري نقيبا لمحامي لهيئة مراكش بـ367 صوتا",
+    "status": "excluded",
+    "checked_at": "2026-12-27T05:52:36.567198+00:00"
+  },
+  "https://thepress.ma/%d8%a8%d8%b1%d9%86%d9%8a%d8%a7%d8%b9-%d9%8a%d9%83%d8%b4%d9%81-%d9%83%d9%88%d8%a7%d9%84%d9%8a%d8%b3-%d8%b9%d9%85%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d9%8a%d8%ac%d8%b1-%d9%83%d9%8a": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "برنياع يكشف كواليس عملية “البيجر”.. كيف خدع الموساد حزب الله؟",
+    "status": "excluded",
+    "checked_at": "2026-12-27T05:52:36.567198+00:00"
   }
 }
