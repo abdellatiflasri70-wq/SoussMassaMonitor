@@ -1,5 +1,111 @@
 [
   {
+    "id": "6877f10e27f40438",
+    "source_id": "alyaoum24",
+    "source_name": "اليوم24",
+    "title": "بعد حل اللجنة التحضيرية للمؤتمر الثامن.. التجمع الوطني للأحرار يجدد هياكله الجهوية بسوس ماسة – اليوم 24",
+    "url": "https://alyaoum24.com/2067402.html",
+    "author": "Alyaoum",
+    "published_at": "2026-12-27",
+    "first_seen_at": "2026-12-27T22:21:48.763575+00:00",
+    "last_checked_at": "2026-12-27T22:21:48.763575+00:00",
+    "language": "ar",
+    "excerpt": "انتخب حزب التجمع الوطني للأحرار، أمس السبت بأكادير، الفنانة والنائبة البرلمانية السابقة كليلة بونعيلات رئيسة للمنظمة الجهوية للمرأة التجمعية بجهة سوس ماسة، والبرلماني السابق عزيز",
+    "word_count": 156,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "ماسة"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": [
+        "أكادير"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_003",
+          "name": "كريم أشنكلي",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [],
+      "secondary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "بلاغ"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: كريم أشنكلي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 3,
+        "editorial_segment_count": 3,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_003",
+        "target_type": "person",
+        "target_name": "كريم أشنكلي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_6877f10e27f4",
+    "stance_analyzed_at": "2026-12-27T22:21:48.763575+00:00"
+  },
+  {
     "id": "3b0853f3644d628e",
     "source_id": "hespress",
     "source_name": "هسبريس",

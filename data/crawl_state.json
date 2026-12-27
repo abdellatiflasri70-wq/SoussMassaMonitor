@@ -32772,5 +32772,61 @@
     "title": "صراع القيادة يتجدد داخل البوليساريو.. البشير مصطفى السيد يعلن ترشحه لمنافسة إبراهيم غالي",
     "status": "excluded",
     "checked_at": "2026-12-27T13:27:24.717644+00:00"
+  },
+  "https://www.hespress.com/%d8%a7%d9%84%d8%b9%d8%ab%d9%85%d8%a7%d9%86%d9%8a-%d9%8a%d8%ad%d8%b0%d8%b1-%d9%85%d9%86-%d8%b9%d8%ac%d8%a7%d8%a6%d8%a8-%d8%a7%d9%84%d9%83%d9%84%d8%a7%d9%85-%d8%ba%d8%af%d8%a7%d8%a9-%d8%a7%d9%86%d8%aa-1862367.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "العثماني يحذر من عجائب الكلام غداة انتقادات بنكيران بشأن التطبيع",
+    "status": "excluded",
+    "checked_at": "2026-12-27T22:21:48.763575+00:00"
+  },
+  "https://alyaoum24.com/2067402.html": {
+    "source_id": "alyaoum24",
+    "source_name": "اليوم24",
+    "title": "بعد حل اللجنة التحضيرية للمؤتمر الثامن.. التجمع الوطني للأحرار يجدد هياكله الجهوية بسوس ماسة – اليوم 24",
+    "status": "accepted",
+    "checked_at": "2026-12-27T22:21:48.763575+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211679/delegation-militaire-marocaine-israel-pour.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Une délégation militaire marocaine en Israël pour renforcer la coopération médicale",
+    "status": "excluded",
+    "checked_at": "2026-12-27T22:21:48.763575+00:00"
+  },
+  "https://www.assahifa.com/%d8%ae%d9%85%d8%b3%d8%a9-%d8%a3%d8%ad%d8%b2%d8%a7%d8%a8-%d8%aa%d8%b1%d9%81%d8%b6-%d9%84%d9%82%d8%a7%d8%a1-%d9%85%d9%84%d9%83-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a7-%d9%88%d9%81%d9%8a%d9%8a%d8%ae": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "خمسة أحزاب ترفض لقاء ملك إسبانيا.. وفييخو يصف موقفها بـقلة الأدب في أول اختبار سياسي لطموح الحزب الشعبي برئاسة الحكومة",
+    "status": "excluded",
+    "checked_at": "2026-12-27T22:21:48.763575+00:00"
+  },
+  "https://fr.le360.ma/politique/elections-communales-98-amendements-et-des-partis-divises-sur-leligibilite-le-seuil-et-les-sanctions_6MZKEIMQO5C3JIFGTDOI54MXAE": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Élections communales: 98 amendements et des partis divisés sur l’éligibilité, le seuil et les sanctions",
+    "status": "excluded",
+    "checked_at": "2026-12-27T22:21:48.763575+00:00"
+  },
+  "https://fr.le360.ma/politique/conseil-communal-de-casablanca-les-projets-phares-eclipses-par-les-frictions-entre-le-rni-et-le-pam_CEHOBWN5ZJBM3CGIAGA36MLVCI": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Conseil communal de Casablanca: les projets phares éclipsés par les frictions entre le RNI et le PAM?",
+    "status": "excluded",
+    "checked_at": "2026-12-27T22:21:48.763575+00:00"
+  },
+  "https://fr.le360.ma/politique/lutte-contre-la-corruption-2027-lannee-de-verite-pour-les-engagements-du-gouvernement_CNTUH2BODJB3POS66YRX3YWRFM": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Lutte contre la corruption: 2027, l’année de vérité pour les engagements du gouvernement",
+    "status": "excluded",
+    "checked_at": "2026-12-27T22:21:48.763575+00:00"
+  },
+  "https://fr.le360.ma/politique/prix-et-pouvoir-dachat-fatima-ezzahra-el-mansouri-devoile-un-dispositif-de-regulation-renforce_V7DLYPFYANCVVBCFOUFEOI2Y34": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Prix et pouvoir d’achat: Fatima Ezzahra El Mansouri dévoile un dispositif de régulation renforcé",
+    "status": "excluded",
+    "checked_at": "2026-12-27T22:21:48.763575+00:00"
   }
 }
