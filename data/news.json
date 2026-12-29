@@ -1,5 +1,286 @@
 [
   {
+    "id": "9e5309f1e3b11f49",
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "لجنة الداخلية بمجلس النواب تصادق على النصوص المؤطرة للمنظومة الانتخابية لاستحقاقات 2027 - أكادير انفو - Agadir info",
+    "url": "https://agadirinfo.ma/137167.html",
+    "author": "اكادير انفو",
+    "published_at": "2026-12-29",
+    "first_seen_at": "2026-12-29T20:01:50.864230+00:00",
+    "last_checked_at": "2026-12-29T20:01:50.864230+00:00",
+    "language": "ar",
+    "excerpt": "خبار بلاديلجنة الداخلية بمجلس النواب تصادق على النصوص المؤطرة للمنظومة الانتخابية لاستحقاقات 2027 صادقت لجنة الداخلية والجماعات الترابية والسكنى وسياسة المدينة والشؤون الإدارية بمجلس النواب،",
+    "word_count": 633,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        },
+        {
+          "id": "MP",
+          "name": "الحركة الشعبية"
+        },
+        {
+          "id": "PJD",
+          "name": "حزب العدالة والتنمية"
+        }
+      ]
+    },
+    "persons": {
+      "primary": [],
+      "secondary": [
+        {
+          "id": "person_027",
+          "name": "عبد الوافي لفتيت",
+          "tier": "priority"
+        }
+      ]
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "استحقاقات",
+            "التصويت",
+            "اللوائح الانتخابية"
+          ]
+        },
+        {
+          "id": "alliances_conflicts",
+          "name": "التحالفات والخلافات السياسية",
+          "hits": [
+            "أغلبية",
+            "تحالف",
+            "معارضة"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "مترشح"
+          ]
+        },
+        {
+          "id": "legal_accountability",
+          "name": "المتابعات والعزل والمحاسبة",
+          "hits": [
+            "إدانة"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 4,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: الانتخابات والاقتراع, التحالفات والخلافات السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 4,
+        "editorial_segment_count": 4,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "MP",
+        "target_type": "party",
+        "target_name": "الحركة الشعبية",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 6,
+        "editorial_segment_count": 6,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "PJD",
+        "target_type": "party",
+        "target_name": "حزب العدالة والتنمية",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 6,
+        "editorial_segment_count": 5,
+        "reported_segment_count": 1,
+        "evidence": []
+      },
+      {
+        "target_id": "person_027",
+        "target_type": "person",
+        "target_name": "عبد الوافي لفتيت",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_9e5309f1e3b1",
+    "stance_analyzed_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  {
+    "id": "b6a601cc2a06cf18",
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "\"الداخلية\" تستعين بالرقمنة والصرامة لضبط الاستحقاقات الانتخابية لـ2027",
+    "url": "https://www.hespress.com/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%86%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%B1%D8%A7%D9%85%D8%A9-%D9%84%D8%B6-1863623.html",
+    "author": "هسبريس من الرباط",
+    "published_at": "2026-12-29",
+    "first_seen_at": "2026-12-29T20:01:50.864230+00:00",
+    "last_checked_at": "2026-12-29T20:01:50.864230+00:00",
+    "language": "ar",
+    "excerpt": "كشف عبد الوافي لفتيت، وزير الداخلية، أن مشاريع النصوص الانتخابية التي خضعت للمناقشة بمجلس النواب تستهدف، بالدرجة الأولى، تحصين وتخليق العمليات الانتخابية المقبلة في كافة",
+    "word_count": 433,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_027",
+          "name": "عبد الوافي لفتيت",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "الاستحقاقات الانتخابية",
+            "الاستحقاقات",
+            "انتخابات",
+            "التصويت",
+            "استحقاقات"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "الترشح"
+          ]
+        },
+        {
+          "id": "legal_accountability",
+          "name": "المتابعات والعزل والمحاسبة",
+          "hits": [
+            "ربط المسؤولية بالمحاسبة"
+          ]
+        },
+        {
+          "id": "results_polls",
+          "name": "النتائج والاستطلاعات الانتخابية",
+          "hits": [
+            "نسبة المشاركة"
+          ]
+        },
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 4,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عبد الوافي لفتيت",
+        "مواضيع سياسية: الانتخابات والاقتراع"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_027",
+        "target_type": "person",
+        "target_name": "عبد الوافي لفتيت",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_b6a601cc2a06",
+    "stance_analyzed_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  {
     "id": "ac5aae029c132af0",
     "source_id": "agadirinfo",
     "source_name": "أكادير أنفو",
@@ -5384,6 +5665,109 @@
     "stances": [],
     "event_id": "evt_c1e542b24255",
     "stance_analyzed_at": "2026-12-10T22:54:42.144166+00:00"
+  },
+  {
+    "id": "543749ea856cbf45",
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "لفتيت يرسم ملامح انتخابات 2027.. تشديد الخناق على التجاوزات الانتخابية وإخضاع الحملات الرقمية للرقابة وتوسيع دائرة محاسبة المنتخبين",
+    "url": "https://www.assahifa.com/%D9%84%D9%81%D8%AA%D9%8A%D8%AA-%D9%8A%D8%B1%D8%B3%D9%85-%D9%85%D9%84%D8%A7%D9%85%D8%AD-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-2027-%D8%AA%D8%B4%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AE%D9%86",
+    "author": null,
+    "published_at": "2026-12-10",
+    "first_seen_at": "2026-12-29T20:01:50.864230+00:00",
+    "last_checked_at": "2026-12-29T20:01:50.864230+00:00",
+    "language": "ar",
+    "excerpt": "لفتيت يرسم ملامح انتخابات 2027.. تشديد الخناق على التجاوزات الانتخابية وإخضاع الحملات الرقمية للرقابة وتوسيع دائرة محاسبة المنتخبين كشف وزير الداخلية، عبد الوافي لفتيت، اليوم",
+    "word_count": 575,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_027",
+          "name": "عبد الوافي لفتيت",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "انتخابات",
+            "التصويت",
+            "استحقاقات",
+            "الاستحقاقات الانتخابية",
+            "اللوائح الانتخابية"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "ترشح"
+          ]
+        },
+        {
+          "id": "results_polls",
+          "name": "النتائج والاستطلاعات الانتخابية",
+          "hits": [
+            "نسبة المشاركة"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 4,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: عبد الوافي لفتيت",
+        "مواضيع سياسية: الانتخابات والاقتراع"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_027",
+        "target_type": "person",
+        "target_name": "عبد الوافي لفتيت",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_543749ea856c",
+    "stance_analyzed_at": "2026-12-29T20:01:50.864230+00:00"
   },
   {
     "id": "12a6cf2bdebb1ebd",

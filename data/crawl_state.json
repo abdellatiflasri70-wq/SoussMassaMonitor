@@ -33164,5 +33164,229 @@
     "title": "طاطا.. احتجاجات بسبب تأخر أجور عاملات النظافة لأربعة أشهر",
     "status": "excluded",
     "checked_at": "2026-12-29T07:15:37.074996+00:00"
+  },
+  "https://agadir24.info/%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-2027-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%84%d8%ac%d9%86%d8%a9-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d8%aa%d8%b5%d8%a7%d8%af.html": {
+    "source_id": "agadir24",
+    "source_name": "أكادير24",
+    "title": "انتخابات 2027 بالمغرب.. لجنة الداخلية تصادق على خمسة مشاريع قوانين بعد تقديم 193 تعديلا | agadir24.info",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://agadirinfo.ma/137167.html": {
+    "source_id": "agadirinfo",
+    "source_name": "أكادير أنفو",
+    "title": "لجنة الداخلية بمجلس النواب تصادق على النصوص المؤطرة للمنظومة الانتخابية لاستحقاقات 2027 - أكادير انفو - Agadir info",
+    "status": "accepted",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://www.hespress.com/%d8%b4%d9%85%d8%a7%d8%b9%d8%a9-%d9%85%d8%ad%d8%a7%d8%b6%d8%b1-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%aa%d8%b4%d8%af-%d8%a7%d9%84%d8%ad%d8%a8%d9%84-%d8%a8%d9%8a%d9%86-1863692.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "\"شماعة محاضر الانتخابات\" تشد الحبل بين وزير الداخلية وفريق العدالة والتنمية",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://www.hespress.com/%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d9%88%d8%a7%d9%84%d8%b5%d8%b1%d8%a7%d9%85%d8%a9-%d9%84%d8%b6-1863623.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "\"الداخلية\" تستعين بالرقمنة والصرامة لضبط الاستحقاقات الانتخابية لـ2027",
+    "status": "accepted",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://snrtnews.com/fr/article/les-grands-patrons-de-lia-auditionnes-par-le-congres-americain-le-9-fevrier-washington": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Les grands patrons de l'IA auditionnés par le Congrès américain le 9 février Washington, États-Unis",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://snrtnews.com/fr/article/chambre-des-representants-la-commission-de-linterieur-adopte-a-la-majorite-le-projet-de-loi": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Chambre des représentants: la Commission de l'Intérieur adopte à la majorité le projet de loi organique relative à la Chambre des conseillers",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://snrtnews.com/fr/article/chambre-des-representants-la-commission-de-linterieur-adopte-les-textes-regissant-les": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Chambre des représentants : la Commission de l'Intérieur adopte les textes régissant les élections de 2027",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://alyaoum24.com/2067849.html": {
+    "source_id": "alyaoum24",
+    "source_name": "اليوم24",
+    "title": "انتخابات نقيب المحامين بالرباط: كيف ينتج نظام انتخابي باطل فوزا مشروعا؟ – اليوم 24",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://al3omk.com/1223311.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "انتخابات نقيب المحامين بالرباط: كيف ينتج نظام انتخابي باطل فوزا مشروعا؟",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://al3omk.com/1223317.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "بنكيران… من الفودكا إلى غزوة الصناديق",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://www.assahifa.com/%d9%84%d9%81%d8%aa%d9%8a%d8%aa-%d9%8a%d8%b1%d8%b3%d9%85-%d9%85%d9%84%d8%a7%d9%85%d8%ad-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-2027-%d8%aa%d8%b4%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d8%ae%d9%86": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "لفتيت يرسم ملامح انتخابات 2027.. تشديد الخناق على التجاوزات الانتخابية وإخضاع الحملات الرقمية للرقابة وتوسيع دائرة محاسبة المنتخبين",
+    "status": "accepted",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://www.assahifa.com/%d9%84%d9%82%d8%ac%d8%b9-%d8%b1%d8%a6%d9%8a%d8%b3%d8%a7-%d9%84%d9%85%d8%ac%d9%84%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "لقجع رئيسا لمجلس إدارة اتصالات المغرب.. و7 إماراتيين في التشكيلة",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://ar.le360.ma/politique/Z5JR2AFNFVCW5CKPVLVWD65PCI": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "مجلس النواب يُصادق على النصوص المؤطرة للمنظومة الانتخابية لاستحقاقات 2027",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://fr.le360.ma/politique/lancien-ambassadeur-de-russie-a-rabat-dement-avoir-offert-de-la-vodka-a-benkirane-et-laccuse-de_WGL5KAAIYJAABNHBY7VAMSW3FY": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "L’ancien ambassadeur de Russie à Rabat dément avoir offert de la vodka à Benkirane et l’accuse de mensonge",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://fr.le360.ma/politique/50000-affaires-par-an-la-cour-de-cassation-sous-pression-selon-le-ministre-de-la-justice_V4N2HT2F7NBKHO2UJ54HSDQEXE": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "50.000 affaires par an: la Cour de cassation sous pression, selon le ministre de la Justice",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://fr.le360.ma/politique/limogeages-au-ministere-de-la-famille-abdelmajid-fassi-fihri-interpelle-la-direction-de-listiqlal_HF4M4NVVNFCGHH7H36V5MTYXSA": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Limogeages au ministère de la Famille: Abdelmajid Fassi Fihri interpelle la direction de l’Istiqlal",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://fr.le360.ma/politique/abdellatif-ouahbi-des-discussions-sont-toujours-en-cours-sur-labolition-du-mariage-des-mineurs_LGNMZMW6E5GIZICU5Q5MDPRD2E": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Abdellatif Ouahbi: des discussions sont «toujours en cours» sur l’abolition du mariage des mineurs",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://thepress.ma/%d9%85%d8%b7%d8%a7%d9%84%d8%a8-%d8%ad%d9%82%d9%88%d9%82%d9%8a%d8%a9-%d8%a8%d8%aa%d8%b9%d8%af%d9%8a%d9%84-%d8%ae%d9%85%d8%b3%d8%a9-%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d9%82%d9%88%d8%a7%d9%86%d9%8a": {
+    "source_id": "thepress",
+    "source_name": "ThePress",
+    "title": "مطالب حقوقية بتعديل خمسة مشاريع قوانين انتخابية قبل استحقاقات 2027",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211813/l-approche-congres-polisario-peine-mobiliser.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "À l’approche de son 17e congrès, le Polisario peine à mobiliser dans les camps et au-delà",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211800/camps-tindouf-alerte-restrictions-circulation.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Camps de Tindouf : une ONG alerte sur les restrictions de circulation et les arrestations",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211809/forafric-finalise-l-acquisition-l-entreprise-marocaine.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Forafric finalise l’acquisition de l’entreprise marocaine de défense Al Nasr",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211797/partis-marocains-soutiennent-cuba-denoncent.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Des partis marocains soutiennent Cuba et dénoncent «l’agression américaine»",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211802/maroc-commande-sept-trains-intercity.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Le Maroc commande sept trains Intercity supplémentaires à un constructeur espagnol",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211783/apres-polemique-parquet-d-agadir-ouvre.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Après la polémique, le parquet d’Agadir ouvre une enquête sur le rappeur Toto",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/211776/triathlon-badr-siwane-vise-angeles.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Triathlon : Badr Siwane vise les JO de Los Angeles 2028",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/210337/قتلة-المغرب-المتسلسلون-عبد-الحق.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "قتلة المغرب المتسلسلون #7: عبد الحق التومي.. سفاح أكادير الذي قتل ضحاياه خنقا",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211824/مراكش-إدانة-ناشط-حقوقي-بالسجن.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "مراكش: إدانة ناشط حقوقي بالسجن موقوف التنفيذ والغرامة بسبب تقاسم تدوينة على فيسبوك",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211814/إدانة-متهما-في-قضية-الغش.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "إدانة 13 متهما في قضية الغش والتلاعب بمباراة التعليم بتازة",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211798/منظمة-حقوقية-دولية-تحذر-من.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "منظمة حقوقية دولية تحذر من تقييد الحريات في مخيمات تندوف وتطالب الجزائر بالوفاء بالتزاماتها",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211795/أحزاب-مغربية-تتضامن-مع-كوبا.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "أحزاب مغربية تتضامن مع كوبا وتندد بـالعدوان الأمريكي",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211777/المغربي-بدر-سيوان-يطمح-إلى.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "المغربي بدر سيوان يطمح إلى حجز بطاقة التأهل لأولمبياد لوس أنجلوس",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211779/بعد-الجدل-النيابة-العامة-بأكادير.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "بعد الجدل.. النيابة العامة بأكادير تفتح بحثا قضائيا بشأن مغني الراب طوطو",
+    "status": "excluded",
+    "checked_at": "2026-12-29T20:01:50.864230+00:00"
   }
 }
