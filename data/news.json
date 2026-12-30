@@ -84,6 +84,90 @@
     "stance_analyzed_at": "2026-12-30T06:38:35.880570+00:00"
   },
   {
+    "id": "4b5898e18e15b95b",
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "المغرب يتوفر على مخزون مائي يكفي لتأمين مياه الشرب لسنتين في المتوسط",
+    "url": "https://ar.yabiladi.com/articles/details/211861/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%AA%D9%88%D9%81%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D9%85%D8%A7%D8%A6%D9%8A.html",
+    "author": "Yabiladi com; هيئة التحرير",
+    "published_at": "2026-12-30",
+    "first_seen_at": "2026-12-30T19:37:57.000277+00:00",
+    "last_checked_at": "2026-12-30T19:37:57.000277+00:00",
+    "language": "ar",
+    "excerpt": "أكد وزير التجهيز والماء والغابات، نزار بركة، أمس الثلاثاء، بمجلس المستشارين، أن المخزونات المائية المتاحة حاليا في السدود تتيح ضمان ما لا يقل عن سنتين",
+    "word_count": 189,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "ماسة"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_019",
+          "name": "نزار بركة",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "أكد"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: نزار بركة",
+        "مواضيع سياسية: التصريحات والمواقف السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_019",
+        "target_type": "person",
+        "target_name": "نزار بركة",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_4b5898e18e15",
+    "stance_analyzed_at": "2026-12-30T19:37:57.000277+00:00"
+  },
+  {
     "id": "9e5309f1e3b11f49",
     "source_id": "agadirinfo",
     "source_name": "أكادير أنفو",
@@ -615,6 +699,90 @@
     ],
     "event_id": "evt_dfa85dc1f781",
     "stance_analyzed_at": "2026-12-30T06:38:35.880570+00:00"
+  },
+  {
+    "id": "ec41f55a697a4871",
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Ressources hydriques: le Maroc a creusé 5.000 puits depuis 2021, dont 1.000 en 2026",
+    "url": "https://fr.le360.ma/politique/ressources-hydriques-le-maroc-a-creuse-5000-puits-depuis-2021-dont-1000-en-2026_QS4WCDOANBGMBDEDUADRXMYR5Q",
+    "author": "Mohamed Chakir Alaoui; Yassine Mannan",
+    "published_at": "2026-12-29",
+    "first_seen_at": "2026-12-30T19:37:57.000277+00:00",
+    "last_checked_at": "2026-12-30T19:37:57.000277+00:00",
+    "language": "fr",
+    "excerpt": "S’exprimant lors de la séance des questions orales à la Chambre des conseillers, Nizar Baraka a indiqué que le Maroc comptait 130 nappes souterraines, dont",
+    "word_count": 203,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "أيت باها"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_019",
+          "name": "نزار بركة",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "ministre"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: نزار بركة",
+        "مواضيع سياسية: السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_019",
+        "target_type": "person",
+        "target_name": "نزار بركة",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_ec41f55a697a",
+    "stance_analyzed_at": "2026-12-30T19:37:57.000277+00:00"
   },
   {
     "id": "ac5aae029c132af0",
