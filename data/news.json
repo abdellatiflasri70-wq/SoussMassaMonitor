@@ -1,5 +1,89 @@
 [
   {
+    "id": "2cbba9c6c3f31514",
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Maroc : Les barrages assurent en moyenne au moins deux ans d’eau potable",
+    "url": "https://www.yabiladi.com/articles/details/211845/maroc-barrages-assurent-moyenne-moins.html",
+    "author": "Yabiladi com; La rédaction",
+    "published_at": "2026-12-30",
+    "first_seen_at": "2026-12-30T06:38:35.880570+00:00",
+    "last_checked_at": "2026-12-30T06:38:35.880570+00:00",
+    "language": "fr",
+    "excerpt": "Les réserves des barrages permettent d’assurer, en moyenne, au moins deux ans d’approvisionnement en eau potable dans les régions du Maroc, a déclaré mardi 29",
+    "word_count": 193,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "اشتوكة أيت باها"
+      ],
+      "primary_places": [
+        "ماسة"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_019",
+          "name": "نزار بركة",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "ministre"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "شخصيات رئيسية: نزار بركة",
+        "مواضيع سياسية: السياسات والحصيلة الحكومية"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_019",
+        "target_type": "person",
+        "target_name": "نزار بركة",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_2cbba9c6c3f3",
+    "stance_analyzed_at": "2026-12-30T06:38:35.880570+00:00"
+  },
+  {
     "id": "9e5309f1e3b11f49",
     "source_id": "agadirinfo",
     "source_name": "أكادير أنفو",
@@ -279,6 +363,258 @@
     ],
     "event_id": "evt_b6a601cc2a06",
     "stance_analyzed_at": "2026-12-29T20:01:50.864230+00:00"
+  },
+  {
+    "id": "351e2ee901d92858",
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "La Chambre des représentants adopte à la majorité les textes législatifs régissant les échéances électorales de 2027",
+    "url": "https://snrtnews.com/fr/article/la-chambre-des-representants-adopte-a-la-majorite-les-textes-legislatifs-regissant-les",
+    "author": "MAP Publié le",
+    "published_at": "2026-12-29",
+    "first_seen_at": "2026-12-30T06:38:35.880570+00:00",
+    "last_checked_at": "2026-12-30T06:38:35.880570+00:00",
+    "language": "fr",
+    "excerpt": "Il s’agit du projet de loi organique N°075.26 modifiant et complétant la loi organique N°28.11 relative à la Chambre des conseillers, adopté par 214 voix",
+    "word_count": 1084,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": [
+        {
+          "id": "person_027",
+          "name": "عبد الوافي لفتيت",
+          "tier": "priority"
+        }
+      ]
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "électorales",
+            "élection",
+            "élections",
+            "électoral",
+            "électorale"
+          ]
+        },
+        {
+          "id": "alliances_conflicts",
+          "name": "التحالفات والخلافات السياسية",
+          "hits": [
+            "majorité",
+            "opposition"
+          ]
+        },
+        {
+          "id": "government_politics",
+          "name": "السياسات والحصيلة الحكومية",
+          "hits": [
+            "projet de loi",
+            "ministre"
+          ]
+        },
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "collectivités territoriales"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "candidature",
+            "candidatures"
+          ]
+        },
+        {
+          "id": "legal_accountability",
+          "name": "المتابعات والعزل والمحاسبة",
+          "hits": [
+            "reddition des comptes",
+            "incompatibilité"
+          ]
+        },
+        {
+          "id": "results_polls",
+          "name": "النتائج والاستطلاعات الانتخابية",
+          "hits": [
+            "taux de participation",
+            "résultats du scrutin"
+          ]
+        },
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "exclusion"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 4,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: الانتخابات والاقتراع, التحالفات والخلافات السياسية, السياسات والحصيلة الحكومية, المجالس المنتخبة والتدبير المحلي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "person_027",
+        "target_type": "person",
+        "target_name": "عبد الوافي لفتيت",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_351e2ee901d9",
+    "stance_analyzed_at": "2026-12-30T06:38:35.880570+00:00"
+  },
+  {
+    "id": "dfa85dc1f781e4cc",
+    "source_id": "tiznit24",
+    "source_name": "تيزنيت24",
+    "title": "عامل إقليم تيزنيت ورئيس المجلس الإقليمي يشاركان في اجتماع اللجنة الجهوية للتنمية البشرية بجهة سوس ماسة",
+    "url": "https://tiznit24.com/?p=197711",
+    "author": null,
+    "published_at": "2026-12-29",
+    "first_seen_at": "2026-12-30T06:38:35.880570+00:00",
+    "last_checked_at": "2026-12-30T06:38:35.880570+00:00",
+    "language": "ar",
+    "excerpt": "في إطار تعزيز التنسيق المؤسساتي وتكريس الالتقائية بين مختلف المتدخلين في مجال التنمية البشرية، شارك عبد الرحمان الجوهري، عامل إقليم تيزنيت، ومحمد الشيخ بلا، رئيس",
+    "word_count": 317,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [
+        "اشتوكة أيت باها"
+      ],
+      "secondary_places": [
+        "ماسة"
+      ]
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "PPS",
+          "name": "حزب التقدم والاشتراكية"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_017",
+          "name": "سعيد أمزازي",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الإقليمي",
+            "رئيس المجلس",
+            "مجلس الجهة"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "strong",
+      "geographic_score": 4,
+      "political_score": 5,
+      "decision_reason": "صلة جغرافية وسياسية قوية",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: حزب التقدم والاشتراكية",
+        "شخصيات رئيسية: سعيد أمزازي",
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "PPS",
+        "target_type": "party",
+        "target_name": "حزب التقدم والاشتراكية",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 0,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 0,
+        "evidence": []
+      },
+      {
+        "target_id": "person_017",
+        "target_type": "person",
+        "target_name": "سعيد أمزازي",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 0,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_dfa85dc1f781",
+    "stance_analyzed_at": "2026-12-30T06:38:35.880570+00:00"
   },
   {
     "id": "ac5aae029c132af0",
