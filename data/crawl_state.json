@@ -33682,5 +33682,47 @@
     "title": "فوزي لقجع رئيسا لمجلس إدارة اتصالات المغرب",
     "status": "excluded",
     "checked_at": "2026-12-30T19:37:57.000277+00:00"
+  },
+  "https://snrtnews.com/fr/article/marrakech-le-conseil-communal-approuve-une-convention-de-partenariat-pour-renforcer-le": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "Marrakech : Le Conseil communal approuve une convention de partenariat pour renforcer le système de vidéosurveillance dans l’espace public",
+    "status": "excluded",
+    "checked_at": "2026-12-31T06:33:47.906059+00:00"
+  },
+  "https://ar.le360.ma/politique/EKBGMTQISBGPBKAK7YELFWZRUI": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "«الأحرار» يمدد مهلة تدبير البيت الداخلي ويرحل مؤتمره الثامن إلى نهاية 2027",
+    "status": "excluded",
+    "checked_at": "2026-12-31T06:33:47.906059+00:00"
+  },
+  "https://www.hespress.com/%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d8%a3%d8%ad%d8%b1%d8%a7%d8%b1-%d9%8a%d8%ac%d8%af%d8%af-%d9%87%d9%8a%d8%a7%d9%83%d9%84-%d8%a8%d8%ac%d9%87%d8%a9-%d8%b7%d9%86%d8%ac%d8%a9-1864496.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "حزب الأحرار يجدد هياكل بجهة طنجة",
+    "status": "excluded",
+    "checked_at": "2026-12-31T06:33:47.906059+00:00"
+  },
+  "https://www.hespress.com/%d8%a7%d9%84%d9%86%d9%8a%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d8%a8%d8%a3%d9%83%d8%a7%d8%af%d9%8a%d8%b1-%d8%aa%d8%ad%d9%8a%d9%84-%d9%85%d9%84%d9%81-%d8%b7%d9%88%d8%b7%d9%88-1863750.html": {
+    "source_id": "hespress",
+    "source_name": "هسبريس",
+    "title": "النيابة العامة بأكادير تحيل ملف \"طوطو\" على الفرقة الوطنية للشرطة القضائية",
+    "status": "excluded",
+    "checked_at": "2026-12-31T06:33:47.906059+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/87607/quand-l-armee-americaine-sauvait-marocains.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Quand l'armée américaine sauvait les Marocains de confession juive des nazis",
+    "status": "excluded",
+    "checked_at": "2026-12-31T06:33:47.906059+00:00"
+  },
+  "https://ar.yabiladi.com/articles/details/211914/عودة-غامبيا-كانوا-عالقين-في.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "عودة 371 غامبيا كانوا عالقين في المغرب إلى بلادهم",
+    "status": "excluded",
+    "checked_at": "2026-12-31T06:33:47.906059+00:00"
   }
 }
