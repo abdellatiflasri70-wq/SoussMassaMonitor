@@ -1,5 +1,201 @@
 [
   {
+    "id": "9c7364f5ec31a1b0",
+    "source_id": "agadir24",
+    "source_name": "أكادير24",
+    "title": "يوسف بغور يخلف عزيز أخنوش في مجلس جماعة أكادير: قراءة قانونية ومؤسساتية في قرار التعويض | agadir24.info",
+    "url": "https://agadir24.info/%D9%8A%D9%88%D8%B3%D9%81-%D8%A8%D8%BA%D9%88%D8%B1-%D9%8A%D8%AE%D9%84%D9%81-%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D8%AE%D9%86%D9%88%D8%B4-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%AC%D9%85%D8%A7%D8%B9%D8%A9.html",
+    "author": "أكادير",
+    "published_at": "2026-12-31",
+    "first_seen_at": "2026-12-31T19:55:20.929687+00:00",
+    "last_checked_at": "2026-12-31T19:55:20.929687+00:00",
+    "language": "ar",
+    "excerpt": "كرست وثيقة «قرار التعويض» الصادرة عن رئاسة المنطقة الحضرية لأكادير المحيط، والمُستندة إلى مقتضيات المادة 60 من القانون التنظيمي رقم 113.14 المتعلق بالجماعات والمواد 98",
+    "word_count": 191,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "أكادير إداوتنان"
+      ],
+      "primary_places": [
+        "أكادير"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [
+        {
+          "id": "RNI",
+          "name": "التجمع الوطني للأحرار"
+        }
+      ],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [
+        {
+          "id": "person_001",
+          "name": "عزيز أخنوش",
+          "tier": "priority"
+        }
+      ],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [],
+      "secondary": [
+        {
+          "id": "elections",
+          "name": "الانتخابات والاقتراع",
+          "hits": [
+            "اقتراع"
+          ]
+        },
+        {
+          "id": "candidacy_nomination",
+          "name": "الترشح والتزكية",
+          "hits": [
+            "وكيل اللائحة"
+          ]
+        },
+        {
+          "id": "resignation_defection",
+          "name": "الاستقالة وتغيير الانتماء",
+          "hits": [
+            "استقالة"
+          ]
+        },
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "مجلس الجماعة",
+            "رئيس الجماعة"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 3,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "أحزاب رئيسية: التجمع الوطني للأحرار",
+        "شخصيات رئيسية: عزيز أخنوش"
+      ],
+      "accepted": true
+    },
+    "stances": [
+      {
+        "target_id": "RNI",
+        "target_type": "party",
+        "target_name": "التجمع الوطني للأحرار",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "low",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 1,
+        "editorial_segment_count": 0,
+        "reported_segment_count": 1,
+        "evidence": []
+      },
+      {
+        "target_id": "person_001",
+        "target_type": "person",
+        "target_name": "عزيز أخنوش",
+        "label": "neutral",
+        "label_ar": "محايد أو إخباري",
+        "confidence": "medium",
+        "positive_score": 0,
+        "negative_score": 0,
+        "mention_count": 2,
+        "editorial_segment_count": 1,
+        "reported_segment_count": 1,
+        "evidence": []
+      }
+    ],
+    "event_id": "evt_9c7364f5ec31",
+    "stance_analyzed_at": "2026-12-31T19:55:20.929687+00:00"
+  },
+  {
+    "id": "fb43f9e6dd0264c8",
+    "source_id": "chtoukapress",
+    "source_name": "اشتوكة بريس",
+    "title": "سيدي بيبي.. بلاغ من الشركة متعددة الخدمات لساكنة دوار درايد",
+    "url": "https://www.chtoukapress.com/309907.html",
+    "author": "Amikkk",
+    "published_at": "2026-12-31",
+    "first_seen_at": "2026-12-31T19:55:20.929687+00:00",
+    "last_checked_at": "2026-12-31T19:55:20.929687+00:00",
+    "language": "ar",
+    "excerpt": "تُخبر الشركة الجهوية متعددة الخدمات سوس ماسة زبناءها الكرام أنه على إثر عطب مفاجئ أصاب كابلاً كهربائياً أرضياً متوسط الجهد، على مستوى منطقة درايد بجماعة",
+    "word_count": 174,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "تزنيت"
+      ],
+      "primary_places": [
+        "تزنيت"
+      ],
+      "secondary_provinces": [
+        "أكادير إداوتنان",
+        "اشتوكة أيت باها"
+      ],
+      "secondary_places": [
+        "سيدي بيبي",
+        "أكادير",
+        "أيت عميرة",
+        "بيوكرى",
+        "ماسة"
+      ]
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "political_statements",
+          "name": "التصريحات والمواقف السياسية",
+          "hits": [
+            "بلاغ"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: التصريحات والمواقف السياسية"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_fb43f9e6dd02",
+    "stance_analyzed_at": "2026-12-31T19:55:20.929687+00:00"
+  },
+  {
     "id": "2cbba9c6c3f31514",
     "source_id": "yabiladi",
     "source_name": "Yabiladi",
