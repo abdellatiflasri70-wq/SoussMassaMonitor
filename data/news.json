@@ -196,6 +196,69 @@
     "stance_analyzed_at": "2026-12-31T19:55:20.929687+00:00"
   },
   {
+    "id": "15a65900644fcc35",
+    "source_id": "tiznit24",
+    "source_name": "تيزنيت24",
+    "title": "جماعة أملن تحتفي بموظفها طارق العزيزي بعد انتقاله إلى عمله الجديد بجماعة أولاد تايمة",
+    "url": "https://tiznit24.com/?p=197776",
+    "author": null,
+    "published_at": "2026-12-31",
+    "first_seen_at": "2027-01-01T07:02:33.745090+00:00",
+    "last_checked_at": "2027-01-01T07:02:33.745090+00:00",
+    "language": "ar",
+    "excerpt": "في أجواء طبعتها مشاعر التقدير والامتنان، نظم رئيس المجلس الجماعي لأملن السيد عبد الرحمان حجي، لقاء تكريميا على شرف طارق العزيزي الموظف التقني بالجماعة، بمناسبة",
+    "word_count": 89,
+    "geography": {
+      "region": "سوس ماسة",
+      "primary_provinces": [
+        "تارودانت"
+      ],
+      "primary_places": [
+        "أولاد تايمة"
+      ],
+      "secondary_provinces": [],
+      "secondary_places": []
+    },
+    "parties": {
+      "primary": [],
+      "secondary": []
+    },
+    "persons": {
+      "primary": [],
+      "secondary": []
+    },
+    "topics": {
+      "primary": [
+        {
+          "id": "elected_councils",
+          "name": "المجالس المنتخبة والتدبير المحلي",
+          "hits": [
+            "المجلس الجماعي",
+            "رئيس المجلس"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    "relevance": {
+      "level": "medium",
+      "geographic_score": 4,
+      "political_score": 2,
+      "decision_reason": "صلة جغرافية وسياسية مقبولة",
+      "geographic_reasons": [
+        "إقليم رئيسي داخل سوس ماسة",
+        "مدينة أو مكان رئيسي داخل سوس ماسة"
+      ],
+      "political_reasons": [
+        "مواضيع سياسية: المجالس المنتخبة والتدبير المحلي"
+      ],
+      "accepted": true
+    },
+    "stances": [],
+    "event_id": "evt_15a65900644f",
+    "stance_analyzed_at": "2027-01-01T07:02:33.745090+00:00"
+  },
+  {
     "id": "2cbba9c6c3f31514",
     "source_id": "yabiladi",
     "source_name": "Yabiladi",
