@@ -33885,5 +33885,68 @@
     "title": "خيرون: السفير الروسي السابق أهدى قنينات فودكا لوزراء مغاربة من حزب العدالة والتنمية",
     "status": "excluded",
     "checked_at": "2027-01-01T07:02:33.745090+00:00"
+  },
+  "https://www.chtoukapress.com/309961.html": {
+    "source_id": "chtoukapress",
+    "source_name": "اشتوكة بريس",
+    "title": "ترقية العميد الإقليمي يوسف اعبودو، رئيس منطقة أمن إنزكان، إلى درجة مراقب عام.. مسار مهني حافل بالعطاء والكفاءة في خدمة المؤسسة الأمنية",
+    "status": "excluded",
+    "checked_at": "2027-01-01T19:55:58.895587+00:00"
+  },
+  "https://snrtnews.com/fr/article/sm-le-roi-felicite-le-president-du-conseil-souverain-de-transition-de-la-republique-du-0": {
+    "source_id": "snrtnews",
+    "source_name": "SNRTnews",
+    "title": "SM le Roi félicite le président du Conseil souverain de transition de la République du Soudan à l'occasion de la fête nationale de son pays",
+    "status": "excluded",
+    "checked_at": "2027-01-01T19:55:58.895587+00:00"
+  },
+  "https://fr.le360.ma/politique/sebta-la-machine-etatique-espagnole-mise-a-nu-et-le-maroc-erige-en-bouc-emissaire_OQO5XXLIY5AUNMMBYRZCWSFIAI": {
+    "source_id": "le360",
+    "source_name": "Le360",
+    "title": "Sebta: la machine étatique espagnole mise à nu et le Maroc érigé en bouc émissaire",
+    "status": "excluded",
+    "checked_at": "2027-01-01T19:55:58.895587+00:00"
+  },
+  "https://www.assahifa.com/%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d8%aa-%d9%88%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%88%d8%b5%d8%b1%d8%a7%d8%b9-%d8%ae%d9%84%d8%a7%d9%81%d8%a9-%d8%ba%d8%a7%d9%84%d9%8a-%d9%85": {
+    "source_id": "assahifa",
+    "source_name": "الصحيفة",
+    "title": "احتجاجات واعتقالات وصراع خلافة غالي.. مؤتمر البوليساريو السابع عشر ينعقد وسط أزمة داخلية.. وقيادي سابق للجبهة يقول لـالصحيفة إن مستقبلها بات رهينا بقرار الجزائر",
+    "status": "excluded",
+    "checked_at": "2027-01-01T19:55:58.895587+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/212059/police-maroc-fonctionnaires-promus-titre.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "Police au Maroc : 14.412 fonctionnaires promus au titre de l’exercice 2026",
+    "status": "excluded",
+    "checked_at": "2027-01-01T19:55:58.895587+00:00"
+  },
+  "https://www.yabiladi.com/articles/details/212043/l-as-pedro-goncalves-separent-l-amiable.html": {
+    "source_id": "yabiladi",
+    "source_name": "Yabiladi",
+    "title": "L’AS FAR et Pedro Gonçalves se séparent à l’amiable, Younes Abdelhamid prend l’intérim",
+    "status": "excluded",
+    "checked_at": "2027-01-01T19:55:58.895587+00:00"
+  },
+  "https://al3omk.com/1224119.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "سجال التأويل في انتخاب النقيب",
+    "status": "excluded",
+    "checked_at": "2027-01-01T19:55:58.895587+00:00"
+  },
+  "https://al3omk.com/1224117.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "من قنينة الفودكا إلى امتحان المصداقية: بنكيران وفوروبيوف وتعدد السفراء أمام سؤال الحقيقة وعبء الإثبات",
+    "status": "excluded",
+    "checked_at": "2027-01-01T19:55:58.895587+00:00"
+  },
+  "https://al3omk.com/1224114.html": {
+    "source_id": "al3omk",
+    "source_name": "العمق المغربي",
+    "title": "البوناني في المغرب.. سنة جديدة، وعود قديمة، وسياسة لم تدفع فاتورة الحصيلة!",
+    "status": "excluded",
+    "checked_at": "2027-01-01T19:55:58.895587+00:00"
   }
 }
